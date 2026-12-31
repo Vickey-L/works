@@ -1,0 +1,54 @@
+/* The camera selector is part of the finder header, even deep in a thread. */
+.identity,.modelSwitch{display:flex;align-items:center;white-space:nowrap}
+.identity{gap:clamp(18px,2.15vw,40px)}
+.modelSwitch{font-family:var(--sans);gap:clamp(13px,1.6vw,26px)}
+.modelSwitch button{display:inline-flex;align-items:center;padding:12px 0;position:relative;letter-spacing:-.018em;font:650 14px/1.3 var(--sans);color:inherit;opacity:.66;transition:opacity .22s}
+.modelSwitch button[aria-pressed=true],.modelSwitch button:hover{opacity:1;color:inherit}
+.modelSwitch button[aria-pressed=true]:after{content:'';position:absolute;bottom:5px;width:100%;left:0;border-bottom:2px solid var(--red)}
+body[data-model=dji] .hero{--pos:68% 29%;background:#0d131c}
+body[data-model=dji] .foc{left:69.5%;top:21%}
+body[data-model=dji] [data-shot="1"]{--pos:66% 46%}
+body[data-model=dji] [data-shot="1"] .foc{left:67%;top:41%}
+body[data-model=dji] [data-shot="2"] .foc{left:63.5%;top:47%}
+body[data-model=dji] .hero .scrim{background:linear-gradient(180deg,#080d17be 0%,#080d171c 23%,transparent 50%,#070e1710 70%,#070c16da),linear-gradient(90deg,#040d1ed1,#0a172e82 37%,#09122009 64%,transparent)}
+body[data-model=dji] .hero .scene img{object-position:54% 48%}
+.actionScores{display:grid;grid-template-columns:repeat(3,1fr);padding:26px 0;border-block:1px solid var(--line);gap:12px}
+.actionScores b{font:680 clamp(30px,4vw,60px)/1.2 var(--sans);letter-spacing:-.045em;display:block}
+.actionScores span{color:var(--muted);font-size:.45em;letter-spacing:0}
+.actionReview>div{display:grid;grid-template-columns:44px 1fr max-content;align-items:baseline;gap:14px;padding:20px 0;border-top:1px solid var(--line)}
+.actionReview p{font:14px/1.7 var(--sans);color:var(--muted);margin:5px 0 0}
+.actionReview b{overflow-wrap:anywhere}
+.actionScores+.muted{margin:1.4em 0 2em}
+@media(min-width:721px) and (max-width:1030px){
+ .top{grid-template-columns:max-content 1fr auto;gap:14px}.top nav{gap:clamp(14px,2.5vw,24px)}
+ .top .modelSwitch button{font-size:13px}.identity{gap:16px}
+ .top .status{font-size:11px}
+}
+@media(min-width:721px) and (max-width:1000px){
+ body[data-model=dji] .hero[data-shot="0"] .foc{left:70%;top:27%}
+}
+@media(max-width:720px){
+ :root{--top:91px}
+ .top{grid-template-rows:49px 42px;row-gap:0;position:relative}
+ .modelSwitch{position:absolute;bottom:3px;left:50%;transform:translateX(-50%);gap:32px}
+ .modelSwitch button{padding:8px 0 10px;font-size:13px}
+ .hero{height:clamp(625px,146vw,785px)}
+ body[data-model=dji] .hero .scene img{object-position:69% 50%}
+ body[data-model=dji] .hero[data-shot="1"] .scene img{object-position:55% 50%}
+ body[data-model=dji] .hero[data-shot="2"] .scene img{object-position:50% 50%}
+ body[data-model=dji] .hero .foc{left:68%;top:16%;width:54px}
+ body[data-model=dji] .hero[data-shot="1"] .foc{left:76%;top:23%}
+ body[data-model=dji] .hero[data-shot="2"] .foc{left:52%;top:27%}
+ body[data-model=dji] .hero .scrim{background:linear-gradient(180deg,#070e18ed,#080e177d 21%,transparent 36%,#0d131c94 54%,#0d131c 74%)}
+ .actionScores{gap:6px;padding:16px 0}.actionScores small{font:11px var(--sans)}
+ .actionReview>div{grid-template-columns:1fr auto;gap:4px}.actionReview small{grid-column:1/-1}
+ .actionReview .link{white-space:nowrap}.actionReview p{font-size:12px}.actionReview b{font-size:15px}
+}
+.auditNav{display:flex;flex-wrap:wrap;gap:8px 24px;padding-block:12px;border-block:1px solid var(--line)}
+.auditNav button{font:650 14px var(--sans);padding:5px 0}
+.auditTitle{scroll-margin-top:82px;margin:32px 0 4px;font:700 22px/1.5 var(--sans);letter-spacing:-.04em}
+.auditSkip section{padding-block:12px 20px;border-bottom:1px solid var(--line)}
+.auditSkip small,.auditSkip a{font-size:13px}
+.auditSkip section h3{font-size:17px;margin:8px 0}
+.auditSkip section p{font-size:15px}
+@media(max-width:520px){.auditNav{gap:6px 14px}.auditNav button{font-size:12px}.auditTitle{font-size:19px}}

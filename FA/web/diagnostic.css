@@ -1,0 +1,18 @@
+#diagwait{position:fixed;z-index:45;bottom:30px;left:50%;transform:translateX(-50%);background:#171818;color:white;padding:10px 19px;font:14px var(--sans);border-radius:32px;white-space:nowrap;box-shadow:0 4px 15px #2222}
+.diagmem,.diagsrc,.diagmore summary,.labJump small{font:13px/1.7 var(--sans);color:#625951}
+.diagmem{margin-top:6px;overflow-wrap:anywhere}.diagsrc{margin-top:10px;font-weight:500}
+.diagsrc button{color:var(--accent);font:inherit}.diagmore{margin:6px 0 15px;padding:5px 0;border-block:1px solid var(--line)}
+.diagmore summary{cursor:pointer;font-weight:650;padding:7px 0}
+.labJump{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:15px 0 20px;border-bottom:1px solid var(--line);margin-bottom:24px}
+.labJump small{display:block;letter-spacing:.06em;color:var(--accent);margin:0 0 7px;font:12px var(--dial)}
+.labJump strong{font:600 19px/1.5 var(--sans)}
+@media(max-width:510px){.labJump{gap:6px}.labJump strong{font-size:16px}.diagmem,.diagsrc{font-size:12px}}
+.labHistory{margin:-9px 0 30px;max-width:860px}.labHistory summary{cursor:pointer;font:600 15px/1.65 var(--sans);color:var(--accent)}.labHistory p{font:15px/1.8 var(--body);margin:13px 0;color:#424242}.histRow{display:grid;grid-template-columns:1.6fr .85fr .85fr 1fr;font:15px/1.5 var(--sans);border-bottom:1px solid var(--line);padding:10px 0;font-variant-numeric:tabular-nums}.histCase{border-bottom:1px solid var(--line);padding:12px 0}.histCase small{display:block;margin-bottom:3px;font-family:var(--sans)}.histCase button{text-align:left;white-space:normal;line-height:1.65}.diagpicker{padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:24px}
+@media(max-width:550px){.histRow{font-size:12px;gap:5px}.histCase button{font-size:14px}}
+
+.cloudnote{display:flex;align-items:baseline;gap:14px;font:13px/1.65 var(--sans);margin:8px 0 0;color:#595957}
+.cloudnote .link{font:inherit;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.hero .cloudnote,.hero .cloudnote .link{color:white;text-shadow:0 1px 4px #000}
+.cloudquote{margin:12px 0;padding:4px 15px;border-left:2px solid var(--accent);font:15px/1.8 var(--body);color:#635950;overflow-wrap:anywhere}
+.cloudfallback{color:#75502c}.compose .cloudnote{margin-left:2px}
+@media(max-width:480px){.cloudnote{font-size:12px;gap:12px}}

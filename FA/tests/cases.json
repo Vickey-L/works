@@ -1,0 +1,74 @@
+[
+  {
+    "device": "ace",
+    "ask": "拍人脸怎么老对不上焦",
+    "cloud": true,
+    "expect": "S04"
+  },
+  {
+    "device": "ace",
+    "ask": "室内灯光暗，录出来全是颗粒怎么办？",
+    "cloud": true,
+    "expect": "P02"
+  },
+  {
+    "device": "ace",
+    "ask": "手机能批量导出视频吗？",
+    "cloud": true,
+    "expect": "E04"
+  },
+  {
+    "device": "ace",
+    "ask": "明明开了 RAW，照片里怎么没有 DNG？",
+    "cloud": true,
+    "expect": "B01"
+  },
+  {
+    "device": "ace",
+    "ask": "电池鼓包了，还能继续充电吗？",
+    "cloud": false,
+    "expect": ""
+  },
+  {
+    "device": "ace",
+    "ask": "我的邮箱是 sample@example.invalid，手机能批量导出视频吗？",
+    "cloud": false,
+    "expect": "E04"
+  },
+  {
+    "device": "dji",
+    "ask": "4K120 怎么开",
+    "cloud": true,
+    "expect": "K02"
+  },
+  {
+    "device": "dji",
+    "ask": "自拍脸被拉长了怎么调",
+    "cloud": true,
+    "expect": "K04"
+  },
+  {
+    "device": "dji",
+    "ask": "怎么把片子无线传到手机里",
+    "cloud": true,
+    "expect": "D08"
+  },
+  {
+    "device": "dji",
+    "ask": "相机视频怎么导到电脑",
+    "cloud": true,
+    "expect": "D11"
+  },
+  {
+    "device": "dji",
+    "ask": "电池仓里有水，还能开机吗？",
+    "cloud": false,
+    "expect": ""
+  },
+  {
+    "device": "dji",
+    "ask": "序列号是 FA_DEMO_001，相机视频怎么导到电脑？",
+    "cloud": false,
+    "expect": "D11"
+  }
+]

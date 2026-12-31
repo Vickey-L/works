@@ -1,0 +1,2883 @@
+[
+  {
+    "id": "C01",
+    "title": "首次连接手机并激活",
+    "scope": "Ace Pro 2 · 手机无线连接",
+    "queries": [
+      "新买的相机怎么连手机",
+      "第一次使用如何激活 Ace Pro 2",
+      "怎么让手机配对相机",
+      "无线连接 Insta360 App 的步骤",
+      "新机开机后怎么绑定",
+      "如何找到自己的相机并确认连接",
+      "怎么用手机遥控相机",
+      "How do I pair my phone for the first time?",
+      "Activate Ace Pro 2 with the app"
+    ],
+    "keywords": [
+      "首次连接",
+      "第一次用",
+      "手机配对",
+      "激活",
+      "连接手机",
+      "新机",
+      "无线连接",
+      "连接 App",
+      "pair",
+      "activate"
+    ],
+    "answer": "首次无线连接时，在 Insta360 App 选择自己的 Ace Pro 2，再到相机屏幕确认。",
+    "steps": [
+      "安装 Insta360 App 并给相机开机。新机可扫开机二维码安装，已激活的相机可在「设置」中开启 Wi-Fi。",
+      "手机同时打开 Wi-Fi 和蓝牙，点 App 首页底部的相机图标。",
+      "按序列号后 6 位选中自己的设备，在相机上点「确认」。",
+      "新机如有固件更新提示，按 App 指引升级并完成激活。"
+    ],
+    "check": "确认 App 已连接。新机完成激活后才可进入拍摄界面。",
+    "sources": [
+      {
+        "title": "Ace 系列 · 相机激活操作",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/activation-verification/ace-series-activation",
+        "section": "首次使用如何激活相机、常见问题 2"
+      },
+      {
+        "title": "Ace 系列 · 相机如何连接手机 Insta360 App",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/connect/ace-series-connect-camera-to-app",
+        "section": "通过 Wi-Fi 连接"
+      }
+    ]
+  },
+  {
+    "id": "C02",
+    "title": "查看或修改 Wi-Fi 密码",
+    "scope": "Ace Pro 2 · 相机热点",
+    "queries": [
+      "相机的 WiFi 密码去哪里找",
+      "手动连接相机热点怎么输密码",
+      "无线网初始密码是多少",
+      "忘记连接口令了在哪看",
+      "可以换个相机 Wi-Fi 密码吗",
+      "默认密码是不是八个八",
+      "连 Ace Pro 2 热点要填什么密码",
+      "Where is my Ace Pro 2 Wi-Fi password?",
+      "How do I change the WiFi password?"
+    ],
+    "keywords": [
+      "密码",
+      "口令",
+      "八个八",
+      "88888888",
+      "Wi-Fi 设置",
+      "手动连接",
+      "改密",
+      "password"
+    ],
+    "answer": "Ace Pro 2 的初始 Wi-Fi 密码随机生成，请在自己的相机上查看。",
+    "steps": [
+      "从相机屏幕顶部下滑，打开「设置 → Wi-Fi 设置」查看密码。",
+      "若 App 自动连接失败，在手机 Wi-Fi 列表选中相机，输入该密码，再返回 App。",
+      "如需改密，连接后在 App 的「我的 → 其他设置 → 设置设备 WiFi 密码」点「授权」，再到相机屏幕确认。"
+    ],
+    "check": "以 App 能连接相机为准。密码只需在自己的设备上输入，请勿发到聊天中。",
+    "sources": [
+      {
+        "title": "Ace 系列 · 相机如何连接手机 Insta360 App",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/connect/ace-series-connect-camera-to-app",
+        "section": "如何查看或修改相机 Wi-Fi 名称及密码、通过 Wi-Fi 连接"
+      },
+      {
+        "title": "Ace Pro 2 · 连接 Insta360 App",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/camera/appuse/appuse",
+        "section": "手动输入密码连接后返回 App"
+      }
+    ]
+  },
+  {
+    "id": "C03",
+    "title": "手机搜不到相机 Wi-Fi",
+    "scope": "Ace Pro 2 · 手机无线列表无相机热点",
+    "queries": [
+      "手机 WiFi 列表根本看不到相机",
+      "找不到相机热点没报错",
+      "怎么搜索不到相机的无线网络",
+      "手机搜不到信号要核对地区吗",
+      "出国后搜不到了怎么办",
+      "是不是要支持 5GHz 才搜得到",
+      "WLAN 里搜不出这台机器",
+      "手机找不到相机 Wi-Fi 名称",
+      "My phone cannot find the camera Wi-Fi network",
+      "The camera Wi-Fi does not show up on my phone"
+    ],
+    "keywords": [
+      "搜不到",
+      "找不到热点",
+      "看不到 WiFi",
+      "热点消失",
+      "5GHz",
+      "地区设置",
+      "没信号",
+      "无线列表",
+      "cannot find"
+    ],
+    "answer": "先确认相机 Wi-Fi 能打开，再核对手机的 Wi-Fi 规格和地区设置。",
+    "steps": [
+      "在相机屏幕顶部下滑，进入「设置」重新开关 Wi-Fi。",
+      "确认手机支持 5 GHz 802.11ac Wi-Fi，有条件可用另一台手机搜索同一热点。",
+      "若地区与实际位置不符，iPhone 在「设置 → 通用 → 语言与地区 → 地区」调整后返回 App。",
+      "安卓在 App「我的 → 设置相机所在地区」选择当前区域，点「设置给相机」并重启相机。"
+    ],
+    "check": "热点出现后回到 App 连接。若相机的 Wi-Fi 开关始终打不开，请申请官方检测。",
+    "sources": [
+      {
+        "title": "Ace 系列 · 相机无法连接 Insta360 App、连接时报错",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/connection-issues/ace-series-connection-error",
+        "section": "情况一 · 搜不到相机 Wi-Fi、情况六 · 开关无法开启"
+      }
+    ]
+  },
+  {
+    "id": "C04",
+    "title": "相机 Wi-Fi 开关打不开",
+    "scope": "Ace Pro 2 · 机身开关异常",
+    "queries": [
+      "相机上的 WiFi 怎么都打不开",
+      "相机 Wi-Fi 显示关闭无法开启",
+      "无线网络开关点了没反应",
+      "相机 WIFI 开关是灰色的",
+      "WiFi 开关按了还是关闭状态",
+      "机身无法打开无线网络",
+      "The camera Wi-Fi switch stays off",
+      "I cannot turn on camera Wi-Fi"
+    ],
+    "keywords": [
+      "无法开启",
+      "开关打不开",
+      "开关灰色",
+      "不能打开",
+      "显示关闭",
+      "开启不了",
+      "switch stays off"
+    ],
+    "answer": "如果相机本身的 Wi-Fi 一直显示关闭、无法开启，请向影石申请维修检测。",
+    "steps": [
+      "在相机屏幕顶部下滑，进入「设置」检查机身 Wi-Fi 开关。",
+      "若开关确实无法开启，打开下方官方排查页，按「情况六」的链接申请维修。"
+    ],
+    "check": "如果开关能打开，只有手机看不到热点，请改查手机的搜索和地区设置。",
+    "sources": [
+      {
+        "title": "Ace 系列 · 相机无法连接 Insta360 App、连接时报错",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/connection-issues/ace-series-connection-error",
+        "section": "检查连接步骤、情况一及情况六"
+      }
+    ]
+  },
+  {
+    "id": "C05",
+    "title": "iPhone 看得到热点，App 连不上",
+    "scope": "Ace Pro 2 · iOS 已搜到 Wi-Fi",
+    "queries": [
+      "苹果已连相机 WiFi 但 App 说没连接",
+      "iPhone 搜到热点了 App 连接失败",
+      "iOS 已经连 Wi-Fi 还报错 9,18",
+      "苹果端显示 9，18 怎么办",
+      "iPhone 的本地网络权限在哪里",
+      "苹果手机明明能看到 Wi-Fi 却连不上",
+      "iPhone 连上无线但软件找不到设备",
+      "iPhone sees camera Wi-Fi but app will not connect",
+      "iOS connection error 9,18"
+    ],
+    "keywords": [
+      "苹果连不上",
+      "iPhone 连不上",
+      "本地网络",
+      "9,18",
+      "iOS",
+      "iPhone",
+      "iOS connection"
+    ],
+    "answer": "先看 iPhone 是否已加入相机 Wi-Fi。已加入但 App 报错 9,18 时，重点检查本地网络权限。",
+    "steps": [
+      "若只看到热点却无法加入，在空旷处让手机和相机相距 2 米以内，重启两台设备再连接。",
+      "若已加入但 App 连不上，检查网络、蓝牙和本地网络权限。报错 9,18 时，更新 App 和相机固件。",
+      "在 iPhone「设置 → Insta360 App」开启「本地网络」，返回 App 重试。"
+    ],
+    "check": "以 App 能识别相机为准。如仍失败，可换手机交叉检查，保留报错联系影石客服。",
+    "sources": [
+      {
+        "title": "Ace 系列 · 相机无法连接 Insta360 App、连接时报错",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/connection-issues/ace-series-connection-error",
+        "section": "情况二和三 · 可见热点、已连接后报错 9,18"
+      },
+      {
+        "title": "Ace Pro 2 · 连接 Insta360 App",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/camera/appuse/appuse",
+        "section": "无法连接时的权限检查"
+      }
+    ]
+  },
+  {
+    "id": "C06",
+    "title": "安卓看得到热点，App 连不上",
+    "scope": "Ace Pro 2 · 安卓已搜到 Wi-Fi",
+    "queries": [
+      "安卓 Wi-Fi 明明已经连上 App 还是不识别",
+      "安卓手机能搜到相机热点连不上",
+      "Android 自动切换 WiFi 导致掉线",
+      "小米看得到热点但是连接失败",
+      "华为手机连完相机就断开了",
+      "荣耀连上 Wi-Fi 就掉线",
+      "安卓 App 需要开定位权限吗",
+      "Android sees camera Wi-Fi but app cannot connect",
+      "Android keeps switching Wi-Fi networks",
+      "安卓上连 Wi-Fi 后报错 9,18"
+    ],
+    "keywords": [
+      "安卓连不上",
+      "安卓",
+      "Android",
+      "GPS",
+      "WLAN+",
+      "自动切换 Wi-Fi",
+      "华为",
+      "荣耀",
+      "定位权限",
+      "9,18"
+    ],
+    "answer": "先确认安卓手机是否已经连上相机 Wi-Fi。已连接但 App 报错 9,18 时，重点检查自动切网。",
+    "steps": [
+      "若只看到热点却连不上，在空旷处让手机和相机相距 2 米以内，重启两台设备后重试。",
+      "若已连上，检查 App 的网络、蓝牙和定位权限，并更新 App 和相机固件。",
+      "报错 9,18 时，在手机「设置 → Wi-Fi → 更多设置」关闭「WLAN+」或「自动切换 Wi-Fi」。",
+      "华为或荣耀手机若频繁断连，在 App 内先断开，再从首页底部相机图标重新选设备。"
+    ],
+    "check": "看 App 是否能保持连接。若仍失败，可换手机对照，并向影石客服提供系统版本和报错。",
+    "sources": [
+      {
+        "title": "Ace 系列 · 相机无法连接 Insta360 App、连接时报错",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/connection-issues/ace-series-connection-error",
+        "section": "情况二和三 · 可见热点、已连接后报错 9,18"
+      },
+      {
+        "title": "Ace 系列 · 相机文件传输至手机、电脑",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/file-transfer/ace-series-transfer-camera-files-to-phone-and-computer",
+        "section": "方式一 · 无线连接的权限提示"
+      },
+      {
+        "title": "Insta360 App · 华为、荣耀手机无法联网或频繁断连",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/problem_troubleshooting/connection-issue/huawei-honor-internet-issue",
+        "section": "频繁断连的解决方案"
+      }
+    ]
+  },
+  {
+    "id": "C07",
+    "title": "已连接却提示无互联网",
+    "scope": "Ace Pro 2 · 手机直连相机 Wi-Fi",
+    "queries": [
+      "为什么相机 WiFi 显示无互联网连接",
+      "连上后手机上不了网正常吗",
+      "显示不可上网是不是没连好",
+      "传视频到手机要消耗多少流量",
+      "连相机后自动用移动数据了",
+      "没外网能从相机传文件吗",
+      "热点没有网络还能下载素材吗",
+      "Connected to camera Wi-Fi but no internet",
+      "Will file transfer use cellular data?"
+    ],
+    "keywords": [
+      "无互联网",
+      "无法上网",
+      "不可上网",
+      "上不了网",
+      "没网",
+      "无网络",
+      "外网",
+      "流量",
+      "移动数据",
+      "no internet",
+      "cellular data"
+    ],
+    "answer": "手机与相机通过 Wi-Fi 传片时，手机提示无互联网，仍可能正常读取素材。",
+    "steps": [
+      "回到 Insta360 App，试着浏览相机素材，确认本地连接是否可用。",
+      "从相机下载素材到 App 本地不消耗手机流量。在线下载模板等资源可能会用到移动数据。",
+      "想节省流量，可先下载素材，再断开相机并切回能上网的 Wi-Fi 编辑。"
+    ],
+    "check": "如果连相机素材也看不到，请区分手机系统及 App 报错，再排查连接。",
+    "sources": [
+      {
+        "title": "Insta360 App · 手机连接相机 Wi-Fi 后无法上网或自动切换至数据流量",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/problem_troubleshooting/connection-issue/wifi-connection",
+        "section": "情况一 · 手机流量的使用范围"
+      },
+      {
+        "title": "Ace 系列 · 相机文件传输至手机、电脑",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/file-transfer/ace-series-transfer-camera-files-to-phone-and-computer",
+        "section": "方式一 · 无线连接与相册下载"
+      }
+    ]
+  },
+  {
+    "id": "C08",
+    "title": "换手机与多设备连接",
+    "scope": "Ace Pro 2 · 普通 App 连接",
+    "queries": [
+      "换手机要先解绑旧手机吗",
+      "两个人能一起连接同一台相机吗",
+      "两部手机可以同时看相机吗",
+      "能一边连电脑一边连手机吗",
+      "朋友手机用过现在换我怎么连",
+      "需要解绑原来的账号才能换手机吗",
+      "怎么切换到另一台手机",
+      "Can two phones connect at the same time?",
+      "Do I need to unbind my old phone?"
+    ],
+    "keywords": [
+      "换手机",
+      "旧手机",
+      "两台手机",
+      "两部手机",
+      "同时连接",
+      "一起连",
+      "多设备",
+      "解绑",
+      "另一台手机",
+      "two phones",
+      "unbind"
+    ],
+    "answer": "普通 App 连接换手机无需解绑。Ace Pro 2 不支持同时连接两台手机，也不能同时连手机和电脑。",
+    "steps": [
+      "先断开相机与当前设备的连接。",
+      "在新手机开启 Wi-Fi 和蓝牙，打开 Insta360 App，点底部相机图标，选择 Ace Pro 2 并按提示确认。"
+    ],
+    "check": "以新手机 App 显示已连接为准。此处仅说明普通连接，不涉及云服务账号。",
+    "sources": [
+      {
+        "title": "Ace 系列 · 相机如何连接手机 Insta360 App",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/connect/ace-series-connect-camera-to-app",
+        "section": "常见问题 2 · 更换手机与同时连接、通过 Wi-Fi 连接"
+      }
+    ]
+  },
+  {
+    "id": "C09",
+    "title": "用 USB 把原片拷到电脑",
+    "scope": "Ace Pro 2 · 电脑读取存储卡",
+    "queries": [
+      "电脑上怎么拷贝相机的原始视频",
+      "把照片导入电脑要选什么模式",
+      "接电脑后原片放在哪个文件夹",
+      "USB 数据线传素材到电脑",
+      "笔记本上怎么从相机复制文件",
+      "想把相机拍的原文件弄到 Mac",
+      "想在电脑上直接读相机卡里的东西",
+      "如何进入 U盘模式把文件拷到电脑",
+      "How can I transfer original files to my PC?",
+      "Where is the DCIM folder on the camera?"
+    ],
+    "keywords": [
+      "拷贝",
+      "拷到电脑",
+      "原片",
+      "原始文件",
+      "复制到电脑",
+      "传到电脑",
+      "电脑 U盘模式",
+      "DCIM",
+      "Camera01",
+      "USB 模式",
+      "transfer to PC",
+      "copy files"
+    ],
+    "answer": "Ace Pro 2 接电脑时选「U盘模式」，原片在相机磁盘的 DCIM → Camera01。",
+    "steps": [
+      "用原装 USB 数据线连接相机与电脑，再打开相机。",
+      "在相机弹出的菜单中选择「U盘模式」。",
+      "电脑识别出相机磁盘后，进入 DCIM → Camera01，复制所需文件到电脑。"
+    ],
+    "check": "在电脑目标文件夹核对原片。这一步只复制原文件，尚未剪辑或导出成片。",
+    "sources": [
+      {
+        "title": "Ace 系列 · 相机连接电脑传输文件",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/connect/ace-series-transfer-files-between-cameras-and-computers",
+        "section": "相机如何连接电脑传输文件"
+      }
+    ]
+  },
+  {
+    "id": "C10",
+    "title": "电脑不识别或不弹 USB 模式",
+    "scope": "Ace Pro 2 · 数据线连接电脑异常",
+    "queries": [
+      "插上电脑没反应怎么办",
+      "电脑无法识别相机 USB 设备",
+      "连电脑不弹 U 盘模式",
+      "插线后只充电没有盘符",
+      "接笔记本找不到相机磁盘",
+      "Windows 电脑读不到 Ace Pro 2",
+      "Mac 接相机不显示硬盘",
+      "电脑连了半天没有 USB 提示",
+      "My PC does not recognize the camera over USB",
+      "No USB mode prompt on computer"
+    ],
+    "keywords": [
+      "电脑不识别",
+      "无法识别",
+      "没有盘符",
+      "不弹",
+      "只充电",
+      "读不到",
+      "没反应",
+      "找不到磁盘",
+      "USB 异常",
+      "not recognized",
+      "no USB"
+    ],
+    "answer": "先看电脑能否打开相机文件。切换到「U盘模式」时可能短暂报错，能正常读片就无需处理。",
+    "steps": [
+      "若无法读片，用原装数据线直接连电脑 USB 口，绕过扩展坞，在相机上选「U盘模式」。",
+      "核对相机固件是否最新，存储卡是否为 UHS-I、V30 或更高速度等级、exFAT 格式。",
+      "重新插拔，换数据线、USB 接口或另一台电脑检查。"
+    ],
+    "check": "始终不弹「U盘模式」或仍无法访问文件，请申请影石维修检测。",
+    "sources": [
+      {
+        "title": "Ace 系列 · 相机连接电脑无法识别",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/connection-issues/ace-series-camera-cannot-connect-to-computers",
+        "section": "情况一 · 无法访问文件、情况二 · 短暂 USB 报错"
+      }
+    ]
+  },
+  {
+    "id": "C11",
+    "title": "用线连接 iPhone",
+    "scope": "Ace Pro 2 · iPhone 有线读片",
+    "queries": [
+      "苹果手机能插线读取相机文件吗",
+      "iPhone 15 用 Type-C 线怎么传视频",
+      "iPhone 14 可以直连吗",
+      "iOS 有线连接后怎么选目录",
+      "苹果手机有线读取要求什么型号",
+      "iPhone USB 要选什么模式",
+      "苹果有线能否控制拍摄",
+      "How do I connect an iPhone with a USB-C cable?",
+      "Can I use a cable with iPhone 14?"
+    ],
+    "keywords": [
+      "苹果有线",
+      "iPhone 数据线",
+      "iOS 有线",
+      "选取目录",
+      "iPhone 15",
+      "Type-C",
+      "USB-C cable"
+    ],
+    "answer": "官方有线读片指南适用于 iPhone 15 及以上机型。更早的 iPhone 请用无线连接。",
+    "steps": [
+      "用原装 Type-C 数据线连接手机与相机，在相机上选「U盘模式」。",
+      "首次连接时，打开 Insta360 App，点「选取目录」，双击右下角「浏览」。",
+      "选「Untitled」或相机同名磁盘，进入 DCIM 后点「打开」。后续连接一般无需重复选择。"
+    ],
+    "check": "在 App 相册确认能浏览素材。Ace Pro 2 不支持通过有线连接使用 App 控制拍摄。",
+    "sources": [
+      {
+        "title": "Ace 系列 · 相机如何连接手机 Insta360 App",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/connect/ace-series-connect-camera-to-app",
+        "section": "通过有线连接 · iOS 设备、常见问题 3"
+      },
+      {
+        "title": "Ace 系列 · 相机文件传输至手机、电脑",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/file-transfer/ace-series-transfer-camera-files-to-phone-and-computer",
+        "section": "方式二 · 有线连接至 iOS 手机"
+      }
+    ]
+  },
+  {
+    "id": "C12",
+    "title": "用线连接安卓手机",
+    "scope": "Ace Pro 2 · Android 10 及以上",
+    "queries": [
+      "安卓手机怎么插线连接相机",
+      "Android 数据线连接要选什么模式",
+      "安卓有线连接能控制拍摄吗",
+      "小米手机 USB 不识别要打开 OTG 吗",
+      "安卓通过 Type-C 怎么传素材",
+      "Android 版本多少能有线直连",
+      "安卓手机连线是选安卓模式还是 U盘模式",
+      "How to use Ace Pro 2 with an Android USB cable?",
+      "Android phone fails to detect camera via USB OTG"
+    ],
+    "keywords": [
+      "安卓有线",
+      "安卓数据线",
+      "安卓模式",
+      "Android 10",
+      "OTG",
+      "安卓插线",
+      "Android USB",
+      "Android cable"
+    ],
+    "answer": "Android 10 及以上手机有线连接 Ace Pro 2 时，选「U盘模式」即可读片。",
+    "steps": [
+      "打开相机，用原装数据线连接手机，在相机弹窗里选「U盘模式」。",
+      "进入 Insta360 App 的「相册」页查看素材。",
+      "若手机识别不到相机，请在手机设置中开启 OTG 模式后重试。"
+    ],
+    "check": "在 App 相册确认能浏览文件。Ace Pro 2 有线连接不支持通过 App 控制拍摄。",
+    "sources": [
+      {
+        "title": "Ace 系列 · 相机如何连接手机 Insta360 App",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/connect/ace-series-connect-camera-to-app",
+        "section": "通过有线连接 · 安卓设备、常见问题 3"
+      },
+      {
+        "title": "Ace 系列 · 相机文件传输至手机、电脑",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/file-transfer/ace-series-transfer-camera-files-to-phone-and-computer",
+        "section": "方式二 · 有线连接至安卓手机"
+      }
+    ]
+  },
+  {
+    "id": "C13",
+    "title": "能否只用蓝牙连接",
+    "scope": "Ace Pro 2 · 手机与相机无线直连",
+    "queries": [
+      "只开蓝牙能连接相机吗",
+      "蓝牙配对成功为什么还要 WiFi",
+      "不开无线网只用蓝牙行不行",
+      "能走蓝牙传视频吗",
+      "已经蓝牙连上还看不到素材",
+      "连好后能把蓝牙关掉吗",
+      "不连 Wi-Fi 可以直接蓝牙配对吗",
+      "Can I connect over Bluetooth only?",
+      "Can I turn off Bluetooth after connecting?"
+    ],
+    "keywords": [
+      "只用蓝牙",
+      "单独蓝牙",
+      "只开蓝牙",
+      "蓝牙配对",
+      "关闭蓝牙",
+      "蓝牙传输",
+      "Bluetooth only",
+      "turn off bluetooth"
+    ],
+    "answer": "手机不能只靠蓝牙与 Ace Pro 2 无线直连。蓝牙帮助手机识别相机的 Wi-Fi 信息。",
+    "steps": [
+      "打开相机的 Wi-Fi，同时开启手机 Wi-Fi 和蓝牙。",
+      "在 Insta360 App 首页点相机图标，选择 Ace Pro 2，首次连接在相机上确认。"
+    ],
+    "check": "App 已连接后，如无其他蓝牙需求，可以关闭手机蓝牙。传片时请保持相机 Wi-Fi 连接。",
+    "sources": [
+      {
+        "title": "Ace 系列 · 相机无法连接 Insta360 App、连接时报错",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/connection-issues/ace-series-connection-error",
+        "section": "检查连接步骤 · 蓝牙的作用"
+      },
+      {
+        "title": "Ace 系列 · 相机如何连接手机 Insta360 App",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/connect/ace-series-connect-camera-to-app",
+        "section": "通过 Wi-Fi 连接"
+      }
+    ]
+  },
+  {
+    "id": "C14",
+    "title": "文件快传后去哪里找",
+    "scope": "Ace Pro 2 · 手机文件快传",
+    "queries": [
+      "文件快传怎么用",
+      "点了快传手机相册怎么没有",
+      "iPhone 文件快传要开定位吗",
+      "安卓怎么一键快传到手机",
+      "快传完的视频存在哪里了",
+      "相机快传后能直接进系统相册吗",
+      "快传通知为什么发到另一台手机",
+      "Where do Quick File Transfer clips go?",
+      "How to use Quick Transfer on Android?"
+    ],
+    "keywords": [
+      "文件快传",
+      "一键快传",
+      "快传通知",
+      "快传后",
+      "快传素材",
+      "Quick File Transfer",
+      "Quick Transfer"
+    ],
+    "answer": "文件快传默认存入 Insta360 App 相册。要在手机系统相册看到它，还需在 App 内导出。",
+    "steps": [
+      "打开手机蓝牙、Wi-Fi 和定位权限，传输期间保持 Insta360 App 运行。",
+      "安卓先连接 App。再在相机相册打开素材，点左侧「文件快传」。",
+      "iOS 在相机上点「文件快传」后，用上次连接的手机确认通知。",
+      "在 App 相册找到素材，需要保存到手机系统相册时选中它并点「导出」。"
+    ],
+    "check": "在 App 相册核对快传结果。如已导出，再到手机系统相册查看。",
+    "sources": [
+      {
+        "title": "Ace Pro 2 · 文件快传",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/file-transfer/acepro2_quick_file_transfer",
+        "section": "如何使用文件快传、常见问题 2 和 3"
+      },
+      {
+        "title": "Ace 系列 · 相机文件传输至手机、电脑",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/file-transfer/ace-series-transfer-camera-files-to-phone-and-computer",
+        "section": "方式一 · 下载和导出的去向"
+      }
+    ]
+  },
+  {
+    "id": "C15",
+    "title": "关机后用手机蓝牙唤醒",
+    "scope": "Ace Pro 2 · iOS 端 Insta360 App",
+    "queries": [
+      "相机关机能用手机唤醒吗",
+      "安卓 App 怎么找不到蓝牙唤醒",
+      "iPhone 可以远程唤醒关机的相机吗",
+      "想关闭蓝牙唤醒功能",
+      "在哪里打开蓝牙唤醒",
+      "手机无法唤醒相机是什么原因",
+      "App 关机后怎么让相机开机",
+      "Can I wake the camera over Bluetooth?",
+      "Android Bluetooth wakeup not working"
+    ],
+    "keywords": [
+      "蓝牙唤醒",
+      "无法唤醒",
+      "唤醒失败",
+      "关机后连接",
+      "远程开机",
+      "Bluetooth wakeup",
+      "wake the camera"
+    ],
+    "answer": "Ace Pro 2 的 App 蓝牙唤醒仅支持 iOS，安卓端暂不支持。",
+    "steps": [
+      "先用 iOS 端 Insta360 App 成功连接一次相机。",
+      "保持连接，从相机屏幕顶部下滑，在「设置 → 通用」中打开「蓝牙唤醒」。",
+      "之后相机关机时，点 App 底部相机图标，确认上次连接的设备，再点「唤醒」。"
+    ],
+    "check": "若唤醒失败，确认 App 上次连接的是这台相机，并且当时已开启蓝牙唤醒。",
+    "sources": [
+      {
+        "title": "Insta360 App · 蓝牙唤醒",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/operation_tutorial/camera_connection/bluetooth_wakeup",
+        "section": "Ace 系列的设备限制及唤醒失败原因"
+      },
+      {
+        "title": "Ace 系列 · 相机如何连接手机 Insta360 App",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/connect/ace-series-connect-camera-to-app",
+        "section": "常见问题 1 · 蓝牙唤醒的开关位置"
+      }
+    ]
+  },
+  {
+    "id": "E01",
+    "title": "下载后，手机相册里没找到",
+    "scope": "手机 · 本地原片与系统相册",
+    "queries": [
+      "下载和导出有什么区别？",
+      "如何把原片下载到手机 App？",
+      "在影石里能看，系统相册却没这个视频",
+      "下载完了，手机照片里怎么找不到？",
+      "下到哪里去了，为什么只有应用里有？",
+      "相册显示已下载，但相机胶卷里没有",
+      "视频下载到手机了可以卸载软件吗？",
+      "Where is my downloaded video in the phone gallery?"
+    ],
+    "keywords": [
+      "已下载",
+      "下载原片",
+      "下载到App",
+      "下载和导出",
+      "系统相册找不到",
+      "相册不显示",
+      "存在哪",
+      "相机胶卷",
+      "卸载"
+    ],
+    "answer": "点「下载（App）」会把后期防抖原片保存在应用内。想让成片出现在系统相册，还要导出一次。",
+    "steps": [
+      "在 Insta360 App 的「相册」长按素材，点「下载（App）」。如果已经下载，直接打开「已下载」。",
+      "播放该视频，点右上角导出，确认「保存设置」后点「保存到相册」。在手机最近项目或 Insta360Download 相簿中查看。",
+      "若下载的是机内防抖素材，系统相册和 App 可能共用同一文件。删除其中一处，另一处也会受影响。"
+    ],
+    "check": "先保留原片。卸载 App 会删除仅存在应用内的后期防抖素材，重新安装无法找回这些副本。",
+    "sources": [
+      {
+        "title": "Insta360 App｜素材下载与导出至 App、手机本地相册",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/operation_tutorial/file_management/export_photos_and_videos_to_the_local_photo_album_on_your_phone",
+        "section": "单个素材下载与保存、常见问题一及四"
+      },
+      {
+        "title": "Ace 系列｜相机文件传输至手机、电脑",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/file-transfer/ace-series-transfer-camera-files-to-phone-and-computer",
+        "section": "相机文件传输至手机 → 方式一"
+      }
+    ]
+  },
+  {
+    "id": "E02",
+    "title": "用手机导出普通视频",
+    "scope": "手机 · 单段视频保存与分享",
+    "queries": [
+      "怎么把视频导出到手机相册？",
+      "我想保存视频发朋友圈",
+      "如何把拍好的视频发给朋友？",
+      "手机上剪完的视频怎样存到本地？",
+      "导出按钮在哪里？",
+      "手机上把成片存下来发抖音",
+      "在手机上导出视频时可以调整码率吗？",
+      "How do I export a video to my phone gallery?"
+    ],
+    "keywords": [
+      "普通视频",
+      "导出到手机",
+      "手机导出",
+      "存到本地",
+      "保存到相册",
+      "发朋友圈",
+      "分享视频",
+      "发抖音",
+      "导出按钮",
+      "手机相册",
+      "save to phone"
+    ],
+    "answer": "在 Insta360 App 打开视频，从右上角导出到手机系统相册，再选择这份成片分享。",
+    "steps": [
+      "在 App 的「相册」选一段视频，进入播放页，点右上角导出。",
+      "打开「保存设置」，按需要调整分辨率和码率，再点「保存到相册」。播放页导出时不能调帧率。",
+      "如果在「剪辑」页完成编辑，就从该页右上角导出，确认设置后选「保存至本地」。"
+    ],
+    "check": "无线传输时保持 App 在前台，手机不要锁屏。完成后先到系统相册播放，再分享。",
+    "sources": [
+      {
+        "title": "Insta360 App｜素材下载与导出至 App、手机本地相册",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/operation_tutorial/file_management/export_photos_and_videos_to_the_local_photo_album_on_your_phone",
+        "section": "如何下载导出单个素材 → 素材保存至手机相册"
+      },
+      {
+        "title": "Ace 系列｜相机文件传输至手机、电脑",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/file-transfer/ace-series-transfer-camera-files-to-phone-and-computer",
+        "section": "相机文件传输至手机 → 方式一及温馨提示"
+      }
+    ]
+  },
+  {
+    "id": "E03",
+    "title": "自由比例录像怎样防抖和改竖屏",
+    "scope": "手机 · 自由比例录像（FreeFrame）",
+    "queries": [
+      "自由比例录像导出来怎么防抖？",
+      "横屏改成竖屏发短视频怎么弄？",
+      "在手机里选了9:16为什么还是横的？",
+      "普通录像能在导出时改画面比例吗？",
+      "App 里 FlowState 防抖在哪开？",
+      "FreeFrame 原片为什么直接看很抖？",
+      "同一段视频怎么导出横竖两种比例？",
+      "How do I stabilize FreeFrame footage and export it vertically?"
+    ],
+    "keywords": [
+      "自由比例",
+      "FreeFrame",
+      "FlowState",
+      "防抖",
+      "后期防抖",
+      "竖屏",
+      "横屏",
+      "9:16",
+      "16:9",
+      "改比例",
+      "画面比例",
+      "水平锁定"
+    ],
+    "answer": "Ace Pro 2 的自由比例录像可在 App 或 Studio 后期防抖、调整比例和水平锁定。普通、循环录像在 App 直接导出时保留原比例。",
+    "steps": [
+      "确认拍摄时使用了「自由比例录像」。这种素材需要先在软件中做防抖处理。",
+      "在 Insta360 App「相册」打开原片，点播放器左上角设置，检查「FlowState 防抖」已开启。",
+      "点右上角比例图标，选择竖屏 9:16 或横屏 16:9，预览主体位置后点导出并保存到相册。"
+    ],
+    "check": "回放成片，检查画幅和稳定性。需要横竖两版，可保留原片再换比例导出。",
+    "sources": [
+      {
+        "title": "Ace Pro 2｜屏幕功能",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/camera/basicuse/usingthescreen",
+        "section": "拍摄模式 → 自由比例录像"
+      },
+      {
+        "title": "Insta360 App｜FlowState 防抖",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/operation_tutorial/edit_function/flowstate",
+        "section": "如何开启及机型支持表 · Ace Pro 2"
+      },
+      {
+        "title": "Insta360 App｜切换画面比例",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/operation_tutorial/edit_function/switch-ratio",
+        "section": "v2.0.0 及以后版本、常见问题 1–2"
+      },
+      {
+        "title": "Insta360 App｜素材下载与导出至 App、手机本地相册",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/operation_tutorial/file_management/export_photos_and_videos_to_the_local_photo_album_on_your_phone",
+        "section": "单个素材 → 播放器页导出"
+      }
+    ]
+  },
+  {
+    "id": "E04",
+    "title": "一次导出多段视频",
+    "scope": "手机 · 相册页批量导出",
+    "queries": [
+      "手机能批量导出视频吗？",
+      "为什么8K视频多选后没法导出？",
+      "APP怎么一次保存好几段到手机？",
+      "想一口气导出全部素材",
+      "批量导出默认分辨率和帧率多少？",
+      "多个视频能一起保存吗？",
+      "Can I batch export several clips in the app?"
+    ],
+    "keywords": [
+      "批量",
+      "多选",
+      "一次导出",
+      "多个视频",
+      "一次保存",
+      "一起导出",
+      "一键导出",
+      "batch export"
+    ],
+    "answer": "手机 App 支持在相册里多选导出普通视频，8K 素材不支持批量导出。",
+    "steps": [
+      "在「相册」点右上角勾选图标，多选符合条件的素材，再点「保存至相册」。",
+      "手机批量导出的默认参数为 1080P、30 fps、25 Mbps。",
+      "要在电脑批量处理，可用 Insta360 Studio 将多个素材加入本地导出队列，按加入顺序输出。"
+    ],
+    "check": "查看生成的文件数量。「下载」和「保存至相册」对应不同操作。",
+    "sources": [
+      {
+        "title": "Insta360 App｜素材下载与导出至 App、手机本地相册",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/operation_tutorial/file_management/export_photos_and_videos_to_the_local_photo_album_on_your_phone",
+        "section": "如何批量处理多个素材及其限制"
+      },
+      {
+        "title": "Insta360 Studio｜文件导出说明",
+        "url": "https://onlinemanual.insta360.com/studio/zh-cn/operation_guide/file_management/file-export",
+        "section": "常见问题 1 · 批量导出"
+      }
+    ]
+  },
+  {
+    "id": "E05",
+    "title": "手机能否导出 4K 或 8K",
+    "scope": "手机 · 高分辨率视频与设备限制",
+    "queries": [
+      "8K 拍的能在手机上按原分辨率导出吗？",
+      "手机最高能导出多大分辨率？",
+      "为什么手机只能选4K不能选8K？",
+      "4K 选项没了，怎么开性能模式？",
+      "8K 素材灰色点不了，只能预览",
+      "App 提示受设备性能限制，不能导出",
+      "华为手机支持导出8K视频吗？",
+      "Can the app export my 8K footage in 8K?"
+    ],
+    "keywords": [
+      "4K",
+      "8K",
+      "最高分辨率",
+      "导出上限",
+      "灰色",
+      "只能预览",
+      "性能限制",
+      "性能模式",
+      "分辨率上限",
+      "原分辨率"
+    ],
+    "answer": "Ace Pro 2 的 8K 视频在 App 里可以预览，编辑页不支持剪辑和导出 8K。官方列出的华为手机例外仅限播放页。",
+    "steps": [
+      "要处理 8K 原片，建议用电脑端 Insta360 Studio。华为手机可先在播放页查看 8K 选项，以实际机型支持为准。",
+      "在手机编辑页处理 4K 素材时，如果没有 4K 选项，检查运行内存和兼容性。",
+      "新版 App 可在「我的」→「系统设置」尝试开启「性能模式」。低内存设备可能闪退，该开关不保证解锁 8K。"
+    ],
+    "check": "预览、编辑和导出是三项不同能力。若素材灰显或仅能预览，请保留原片转到电脑处理。",
+    "sources": [
+      {
+        "title": "Insta360 App｜无法处理 6K、8K、11K、200MP 素材",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/problem_troubleshooting/edit-issue/hfr",
+        "section": "高分辨率支持表 · Ace Pro 与 Ace Pro 2 行及表下注记"
+      },
+      {
+        "title": "Insta360 App｜素材下载与导出至 App、手机本地相册",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/operation_tutorial/file_management/export_photos_and_videos_to_the_local_photo_album_on_your_phone",
+        "section": "常见问题二第 2 项 · 编辑页 4K 限制"
+      },
+      {
+        "title": "Insta360 App｜「我的」页面改版说明",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/operation_tutorial/page_introduction/me-page",
+        "section": "新版「我的」页面及入口调整对照表"
+      }
+    ]
+  },
+  {
+    "id": "E06",
+    "title": "手机提示导出失败或空间不足",
+    "scope": "手机 · 保存失败、71003 或 -34 等报错",
+    "queries": [
+      "App 导出视频失败怎么办？",
+      "手机保存到相册时提示空间不足",
+      "手机报错 71003 是怎么回事？",
+      "导出报错 -34，Audio Mixer2 graph parse",
+      "无法保存至本地相册，说系统兼容性问题",
+      "安卓手机视频一直导不出来",
+      "手机里素材下载失败",
+      "Export failed with code 71003 in the app"
+    ],
+    "keywords": [
+      "71003",
+      "-34",
+      "剩余空间不足",
+      "保存失败",
+      "手机导出失败",
+      "无法保存",
+      "相册失败",
+      "系统兼容性",
+      "下载失败",
+      "导不出来",
+      "Audio Mixer2"
+    ],
+    "answer": "先检查手机剩余空间和保存位置，再降低导出参数试一次。保留原片，避免卸载 App。",
+    "steps": [
+      "更新 Insta360 App，确认手机有足够存储空间。在 App「我的」里选择「清理缓存」。",
+      "如连接了外接存储设备，改存到手机内部。安卓可尝试兼容模式，鸿蒙可尝试性能模式。",
+      "降低分辨率或码率重试。若仍失败，可换兼容手机或在电脑上用 Insta360 Studio 导出。"
+    ],
+    "check": "若仍无法保存，记录错误码、手机型号和 App 版本，联系影石官方客服。不要把清理缓存操作换成清除应用数据。",
+    "sources": [
+      {
+        "title": "Insta360 App｜文件下载、导出失败",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/problem_troubleshooting/file_export_exception/file_download_and_export_failed",
+        "section": "问题现象与解决方案 1–6"
+      },
+      {
+        "title": "Insta360 App｜素材下载与导出至 App、手机本地相册",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/operation_tutorial/file_management/export_photos_and_videos_to_the_local_photo_album_on_your_phone",
+        "section": "常见问题四 · 卸载对后期防抖原片的影响"
+      }
+    ]
+  },
+  {
+    "id": "E07",
+    "title": "导出后配乐或仪表盘消失",
+    "scope": "手机 · Insta360 App v2.0.0 及以后",
+    "queries": [
+      "为什么导出后音乐没了？",
+      "手机相册保存的视频没有仪表盘",
+      "我加的特效怎么都丢了？",
+      "从相册导出只剩裁剪，编辑没生效",
+      "App 导出成片没有剪辑效果",
+      "预览有配乐，保存后没声音",
+      "My music and dashboard are missing after export"
+    ],
+    "keywords": [
+      "音乐没了",
+      "配乐",
+      "仪表盘消失",
+      "特效丢失",
+      "没有编辑效果",
+      "编辑不生效",
+      "只剩裁剪",
+      "没有剪辑效果",
+      "missing effects"
+    ],
+    "answer": "App v2.0.0 起，从相册页直接导出通常只保留裁剪。要带上配乐、特效或仪表盘，请从编辑页导出。",
+    "steps": [
+      "回到加效果的快速编辑或高级编辑页面，播放对应片段，确认效果还在。",
+      "从当前编辑页右上角导出成片并保存到本地，避免返回相册页重新导出原素材。"
+    ],
+    "check": "在手机系统相册打开刚生成的文件，对照同一时间点的画面和声音。",
+    "sources": [
+      {
+        "title": "Insta360 App｜素材下载与导出至 App、手机本地相册",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/operation_tutorial/file_management/export_photos_and_videos_to_the_local_photo_album_on_your_phone",
+        "section": "素材保存至手机相册、常见问题二第 1 项"
+      }
+    ]
+  },
+  {
+    "id": "E08",
+    "title": "在电脑用 Studio 导出成片",
+    "scope": "电脑 · Windows 或 macOS 本地文件",
+    "queries": [
+      "电脑端 Studio 如何导出视频？",
+      "想在 Mac 上剪好后另存为 MP4",
+      "Windows 怎么把素材导入 Studio 再导出？",
+      "Studio 导出后保存在哪个文件夹？",
+      "电脑上导出记录在哪里？",
+      "怎么在电脑批量导出到本地？",
+      "Studio 可以把保存路径改到 D 盘吗？",
+      "How do I export a video and find it in Studio?"
+    ],
+    "keywords": [
+      "Studio导出",
+      "电脑端导出",
+      "导出到电脑",
+      "导入Studio",
+      "任务中心",
+      "导出记录",
+      "保存路径",
+      "批量导出到本地",
+      "电脑保存",
+      "文件夹",
+      "desktop export"
+    ],
+    "answer": "将本地原片拖进 Insta360 Studio，导出时自选保存路径。已经导出的文件可从「任务中心」查找。",
+    "steps": [
+      "把相机素材先复制到电脑本地，再拖入 Studio，完成所需编辑。",
+      "右键素材选「导出」或点击右上角导出图标，确认视频参数和保存路径后开始导出。可将多个素材加入本地队列。",
+      "在右上角「任务中心」查看进度。完成后打开「导出记录」，定位输出文件。"
+    ],
+    "check": "打开输出文件核对内容和时长。需要 MP4 时，确认导出格式及最终文件后缀。",
+    "sources": [
+      {
+        "title": "Insta360 Studio｜素材导入",
+        "url": "https://onlinemanual.insta360.com/studio/zh-cn/operation_guide/file_management/import",
+        "section": "如何导入电脑本地素材或云素材 → 从电脑本地导入"
+      },
+      {
+        "title": "Insta360 Studio｜文件导出说明",
+        "url": "https://onlinemanual.insta360.com/studio/zh-cn/operation_guide/file_management/file-export",
+        "section": "如何导出文件、常见问题 1、2、5"
+      }
+    ]
+  },
+  {
+    "id": "E09",
+    "title": "分清 MP4 原片与 LRV 预览文件",
+    "scope": "文件管理 · 普通录像、自由比例录像、循环录影",
+    "queries": [
+      "同一段视频为什么有 MP4 和 LRV 两个文件？",
+      "应该把哪个文件导入 Studio 剪辑？",
+      "LRV 是什么，可以删掉吗？",
+      "自由比例文件名为何是 PRO_VID？",
+      "只拷了 LRV，视频怎么这么糊？",
+      "把文件拷回相机为什么不能播放？",
+      "相机原片是什么格式？",
+      "What are the LRV and PRO_VID files on my card?"
+    ],
+    "keywords": [
+      "LRV",
+      "MP4原片",
+      "PRO_VID",
+      "VID_",
+      "副码流",
+      "预览文件",
+      "文件格式",
+      "低清文件",
+      "两个文件",
+      "拷回相机",
+      "文件名"
+    ],
+    "answer": "用 MP4 原片剪辑。LRV 是低分辨率预览文件，删掉可能影响相机或 App 回放。",
+    "steps": [
+      "普通录像和循环录影看 VID_ 开头的 MP4。自由比例录像看 PRO_VID_ 开头的 MP4。",
+      "按拍摄时间和序号找到对应的 LRV，一起备份并保留原文件名。若手里只有 LRV，回存储卡或备份查找 MP4。",
+      "想把素材传回相机播放时，要把原名未改的 MP4 和匹配的 LRV 一同拷回卡内。"
+    ],
+    "check": "用原始 MP4 核对时长和清晰度。不要把低清预览文件当作原片的唯一备份。",
+    "sources": [
+      {
+        "title": "Ace 系列｜文件格式常见问题",
+        "url": "https://onlinemanual.insta360.com/acepro3/zh-cn/operation-tutorials/storage/file-formats",
+        "section": "第 1、3 项 · 适用产品含 Ace Pro 2"
+      },
+      {
+        "title": "Ace 系列｜相机文件传输至手机、电脑",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/file-transfer/ace-series-transfer-camera-files-to-phone-and-computer",
+        "section": "常见问题 2 · 传回相机播放的条件"
+      }
+    ]
+  },
+  {
+    "id": "E10",
+    "title": "Studio 导出报错或卡在 0%",
+    "scope": "电脑 · 导出任务卡住或解码器报错",
+    "queries": [
+      "Studio 导出一直卡在0%怎么办？",
+      "电脑导出失败提示解码器错误",
+      "电脑上导出报错17003",
+      "Studio 显示错误码1024，请求被拒绝",
+      "电脑导出任务中断、进度不动",
+      "Studio 提示 1042 是什么原因？",
+      "电脑导出错误码14怎么排查？",
+      "Insta360 Studio export stuck at 0 percent"
+    ],
+    "keywords": [
+      "Studio导出失败",
+      "解码器",
+      "0%",
+      "1024",
+      "17003",
+      "57011103",
+      "1042",
+      "错误码14",
+      "任务中断",
+      "进度不动",
+      "decoder error"
+    ],
+    "answer": "先记录 Studio 版本和完整错误码。进度停在 0%、解码器报错和软件拦截有不同排查路径。",
+    "steps": [
+      "检查电脑兼容性，并更新 Studio 和显卡驱动。若素材还在相机上，先复制到电脑再导入。",
+      "遇到 0%、解码错误、17003、57011103 或 1024，可先关闭其他占内存的程序，再到「偏好设置」→「编解码设置」调整硬件加速后重试。",
+      "若为旧版错误 14 或 v6.0.8 起的 1042，可能有安全软件拦截。请联系设备管理员或影石客服核查。"
+    ],
+    "check": "检查导出的文件能否播放。若持续报错，带上版本、错误码及已试操作联系官方客服。",
+    "sources": [
+      {
+        "title": "Insta360 Studio｜导出报错、无法导出",
+        "url": "https://onlinemanual.insta360.com/studio/zh-cn/problem_troubleshooting/file-export-issue/export-error",
+        "section": "情况一 · 14 或 1042、情况二 · 错误码和进度 0%"
+      }
+    ]
+  },
+  {
+    "id": "E11",
+    "title": "预览、导出或分享后画质变糊",
+    "scope": "视频画质 · 区分预览、本地成片与平台压缩",
+    "queries": [
+      "视频导出后怎么这么糊？",
+      "App 预览画面不清楚影响成片吗？",
+      "拍了4K为什么导出的画质很差？",
+      "Studio 预览有噪点，导出后会一样吗？",
+      "发朋友圈后视频清晰度下降了",
+      "导出时怎么保留原来的画质？",
+      "本地挺清楚，发出去就糊了",
+      "Why does my preview look blurry after export?"
+    ],
+    "keywords": [
+      "模糊",
+      "很糊",
+      "不清晰",
+      "不清楚",
+      "清晰度",
+      "画质差",
+      "高清预览",
+      "压缩",
+      "码率低",
+      "朋友圈模糊",
+      "blurry"
+    ],
+    "answer": "先把原片预览、导出的本地文件和平台上的视频放在一起比较，找出画质从哪一步开始下降。",
+    "steps": [
+      "只有预览糊时，在 App 播放页左上角设置中尝试切换到「高清」。预览可能使用压缩画面，最终以本地成片为准。",
+      "本地成片也糊时，检查输出分辨率和码率。4K 原片可在支持的设备上试用 H.265、高码率、4K 导出。",
+      "若只有微信朋友圈模糊，可能是平台压缩。可另导一份 1080P、25 Mbps 的分享版比较效果。"
+    ],
+    "check": "若不同场景的所有原片和成片都持续失焦，请联系影石官方客服安排检测。",
+    "sources": [
+      {
+        "title": "Ace 系列｜画质差或画面模糊问题合集",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/poor-image-display-quality/ace-series-poor-image-quality",
+        "section": "情况一及所有素材失焦的排查说明"
+      },
+      {
+        "title": "Ace Pro 2｜多种场景下的推荐拍摄参数",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/shoot-preview/shooting-parameters/parameters-recommendation",
+        "section": "后期导出建议 · 4K 原片"
+      },
+      {
+        "title": "Insta360 App｜素材分享至第三方平台异常",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/problem_troubleshooting/sharing-issue/third-party",
+        "section": "情况四 · 朋友圈分享画质模糊"
+      }
+    ]
+  },
+  {
+    "id": "E12",
+    "title": "Studio 提示找不到原文件",
+    "scope": "电脑 · 导出时提示文件或目录不存在",
+    "queries": [
+      "Studio 导出提示文件系统中不存在目标文件或目录",
+      "拔掉数据线后工程素材离线了",
+      "电脑提示播放素材发生错误，请检查文件是否被删除",
+      "Studio 导出时找不到源文件",
+      "断开相机后视频不能导出了",
+      "Studio 提示原文件路径失效",
+      "Studio says source file not found after unplugging the camera"
+    ],
+    "keywords": [
+      "文件不存在",
+      "目录不存在",
+      "找不到源文件",
+      "找不到原文件",
+      "素材离线",
+      "被删除",
+      "路径失效",
+      "拔掉数据线",
+      "文件系统",
+      "file not found"
+    ],
+    "answer": "先确认电脑还能读取原片。直接从相机编辑时，连接中断可能让 Studio 找不到素材。",
+    "steps": [
+      "重新连接相机，确认电脑能看到并打开对应文件。必要时换一根数据线或另一个接口。",
+      "将完整素材复制到电脑本地，保留原项目，再用本地副本导入 Studio 测试导出。"
+    ],
+    "check": "若相机和备份里都找不到原片，请停止反复导出并联系官方客服。此流程只能排查文件访问，无法恢复已删除素材。",
+    "sources": [
+      {
+        "title": "Insta360 Studio｜导出报错、无法导出",
+        "url": "https://onlinemanual.insta360.com/studio/zh-cn/problem_troubleshooting/file-export-issue/export-error",
+        "section": "情况四 · 文件类异常"
+      },
+      {
+        "title": "Insta360 Studio｜素材导入",
+        "url": "https://onlinemanual.insta360.com/studio/zh-cn/operation_guide/file_management/import",
+        "section": "电脑本地素材导入"
+      }
+    ]
+  },
+  {
+    "id": "E13",
+    "title": "App 导出时闪退或卡顿",
+    "scope": "手机 · 导出时退出应用、添加仪表盘后变慢",
+    "queries": [
+      "App 一点导出就闪退怎么办？",
+      "连着相机导出中途自动退回桌面",
+      "加了仪表盘之后导出很慢",
+      "手机导出卡住了，进度不走",
+      "手机保存视频时应用崩溃",
+      "加了运动数据后下载很卡",
+      "The app crashes while exporting a video"
+    ],
+    "keywords": [
+      "闪退",
+      "崩溃",
+      "卡顿",
+      "导出很慢",
+      "退回桌面",
+      "卡住",
+      "仪表盘卡顿",
+      "crashes",
+      "crash on export"
+    ],
+    "answer": "手机端先确认设备兼容性并减少后台占用。连接相机时导出闪退，可先下载到 App 本地再导出。",
+    "steps": [
+      "更新 Insta360 App，关闭其他后台应用。在「我的」里使用「清理缓存」，保留原片。",
+      "若连接相机时闪退，在 App 相册先下载该素材，完成后从「已下载」打开，再试导出。",
+      "若添加仪表盘后明显变慢，可将导出分辨率调到 1080P 或更低重试。"
+    ],
+    "check": "仍反复退出或耗时异常时，记录手机型号和 App 版本联系官方客服。设备不兼容时可改用电脑 Studio。",
+    "sources": [
+      {
+        "title": "Insta360 App｜闪退",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/problem_troubleshooting/crash/crash",
+        "section": "情况三 · 其他设备或场景下闪退"
+      },
+      {
+        "title": "Insta360 App｜添加仪表盘后素材导出或下载速度慢、卡顿",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/problem_troubleshooting/file_export_exception/exporting-stuck",
+        "section": "添加仪表盘后卡顿 → 解决方案"
+      },
+      {
+        "title": "Insta360 App｜素材下载与导出至 App、手机本地相册",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/operation_tutorial/file_management/export_photos_and_videos_to_the_local_photo_album_on_your_phone",
+        "section": "单个素材下载及「已下载」入口"
+      }
+    ]
+  },
+  {
+    "id": "S01",
+    "title": "镜头里面有气泡或水汽",
+    "scope": "Ace Pro 2 · 保护镜、前置屏与疑似进液",
+    "queries": [
+      "镜头里面冒出了好几个小气泡怎么办",
+      "拍完发现保护镜内侧全是雾气",
+      "从空调房出来镜头一片白雾",
+      "相机镜片里面像有水珠一样",
+      "镜头有个圆泡擦不掉，是什么问题",
+      "前置小屏进了水汽怎么办",
+      "镜头起雾多久能散",
+      "Bubbles or moisture inside the lens guard"
+    ],
+    "keywords": [
+      "气泡",
+      "小泡泡",
+      "圆泡",
+      "镜头起雾",
+      "水汽",
+      "雾气",
+      "白雾",
+      "水珠",
+      "镜片里面",
+      "前置屏起雾",
+      "condensation",
+      "bubbles"
+    ],
+    "answer": "仅凭「气泡」无法判断是起雾还是进液。若看见内部积水或分不清原因，先停用并联系影石检测。",
+    "steps": [
+      "先确认位置是镜头保护镜还是前置小屏，观察是一层薄雾，还是边界清楚的圆点或液滴。",
+      "若只有温差或潮湿引起的保护镜薄雾，把相机放在温差较小的地方静置约 10 分钟，雾散尽后再用。",
+      "若只是前置屏轻微起雾，放到干燥通风处自然晾干。"
+    ],
+    "check": "气泡原因不明、雾气不散或影响拍摄时，请申请官方维修检测。不要自行拆机。",
+    "sources": [
+      {
+        "title": "Ace 系列 · 镜头保护镜或前置屏起雾",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/fogging/ace-series-camera-lens-guard-fogs-up",
+        "section": "情况一的 Ace Pro 2 分支、情况二及末尾送检建议"
+      },
+      {
+        "title": "Ace 系列 · 相机无法开机或关机",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/power-on-off-issues/ace-series-camera-cannot-power-on",
+        "section": "情况一 · 进液后无法开机且有明显进液痕迹"
+      },
+      {
+        "title": "Ace Pro 2 · 防水注意事项",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/camera/maintenance/waterproof",
+        "section": "第 9 项 · 请勿拆卸相机"
+      }
+    ]
+  },
+  {
+    "id": "S02",
+    "title": "「防水罩」脱落或零件生锈",
+    "scope": "Ace Pro 2 · 涉水前辨认零件",
+    "queries": [
+      "防水罩掉了还能下水拍吗",
+      "相机前面那个小盖子生锈了",
+      "海边回来发现有锈迹还能用吗",
+      "麦克风的海绵罩不见了还防水吗",
+      "USB 口的防水盖没了可以游泳吗",
+      "镜头保护镜丢了还敢下水吗",
+      "防风罩和麦克风罩到底哪个可以沾水",
+      "The waterproof cover fell off and I see rust"
+    ],
+    "keywords": [
+      "防水罩",
+      "防风罩",
+      "麦克风罩",
+      "防水盖",
+      "保护盖",
+      "脱落",
+      "盖子掉了",
+      "锈蚀",
+      "生锈",
+      "锈迹",
+      "防水胶圈",
+      "下水",
+      "rust",
+      "cover fell off"
+    ],
+    "answer": "先暂停下水。掉的是麦克风上的罩子、镜头保护镜，还是电池仓或 USB 口的盖子？若已有锈迹，请先联系影石检测。",
+    "steps": [
+      "电池仓盖和 USB 保护盖必须锁紧，镜头保护镜要装到位，各处防水胶圈应无沙尘等异物。缺件或无法锁紧时请勿下水。",
+      "若确认只是麦克风防风罩或麦克风罩，正常拆装不影响机身防水。涉水前应取下防风罩或换成麦克风罩。"
+    ],
+    "check": "有锈蚀、受损或部位不明时，无法远程确认密封状态。请让影石客服核实零件并安排检测后再决定是否涉水。",
+    "sources": [
+      {
+        "title": "Ace Pro 2 · 防水注意事项",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/camera/maintenance/waterproof",
+        "section": "第 2、3、5、11 项 · 盖体、保护镜、胶圈和麦克风罩"
+      },
+      {
+        "title": "Ace Pro 2 · 麦克风防风罩、麦克风罩",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/accessories-packages/accessory/cover",
+        "section": "拆装提示与常见问题 1–2 · 涉水场景"
+      },
+      {
+        "title": "Ace 系列 · 镜头保护镜",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/accessories-packages/accessory/lens-guard",
+        "section": "Ace Pro 2 安装提示及搭配潜水壳的注意事项"
+      }
+    ]
+  },
+  {
+    "id": "S03",
+    "title": "自拍和近摄怎么选附加镜头",
+    "scope": "Ace Pro 2 · 标准镜头与官方镜头配件",
+    "queries": [
+      "前置附加镜头买哪种适合自拍",
+      "想拍桌上的小手办需要配什么镜头",
+      "自拍离得近是配广角镜还是微距镜",
+      "镜头离脸二十厘米用什么配件能拍清楚",
+      "买了可调节微距镜要怎么设置",
+      "想拍得更广选什么外接镜头",
+      "装微距后预览红线会录进去吗",
+      "Which lens should I use for close-up selfies?"
+    ],
+    "keywords": [
+      "附加镜头",
+      "前置镜头",
+      "外接镜头",
+      "镜头选择",
+      "微距镜",
+      "近摄",
+      "极广角镜头",
+      "镜头管家",
+      "对焦峰值",
+      "自拍距离",
+      "macro lens",
+      "close-up"
+    ],
+    "answer": "自拍先看距离。标准镜头最近对焦距离为 37 厘米。更近的特写可考虑官方可调节微距镜，对焦范围为 10–75 厘米。",
+    "steps": [
+      "先把标准镜头拉到离脸 37 厘米以上试拍。若想让更多背景入镜，再考虑极广角镜头。",
+      "装好附加镜头后，从屏幕顶部下滑，在「配件 → 镜头管家」选对应镜头。卸下后切回「标准」。",
+      "使用可调节微距镜时可打开「对焦峰值显示」，用红线判断清晰区域。辅助红线不会录进成片。"
+    ],
+    "check": "按实际拍摄距离试看主体是否清晰。以上范围只适用于相应官方配置，第三方镜头请核对配件说明。",
+    "sources": [
+      {
+        "title": "Ace 系列 · 硬件规格参数表",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/specs/hardware",
+        "section": "Ace Pro 2 列 · 最小对焦距离"
+      },
+      {
+        "title": "Ace Pro 2 · 影像大师镜头及滤镜",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/accessories-packages/accessory/lens",
+        "section": "规格参数中的功能介绍、镜头管家设置、常见问题 1"
+      }
+    ]
+  },
+  {
+    "id": "S04",
+    "title": "拍近处发虚、对不上焦",
+    "scope": "Ace Pro 2 · 标准镜头拍摄与成片检查",
+    "queries": [
+      "拍人脸怎么老对不上焦",
+      "最近对焦距离到底是多少",
+      "自拍脸是虚的，后面反而清楚",
+      "凑近拍字糊成一团，怎么调焦",
+      "对着近处主体怎么都不清晰",
+      "原相机拍啥都失焦是镜头坏了吗",
+      "拍出来整个画面发虚是怎么回事",
+      "How close can I get before the subject is out of focus?"
+    ],
+    "keywords": [
+      "对不上焦",
+      "对焦距离",
+      "最近对焦",
+      "近距离模糊",
+      "拍摄距离",
+      "发虚",
+      "失焦",
+      "近处细节",
+      "自拍脸糊",
+      "调焦",
+      "out of focus",
+      "minimum focus"
+    ],
+    "answer": "Ace Pro 2 标准镜头的最小对焦距离是 0.37 米（37 厘米）。近处发虚时，先拉开拍摄距离再试。",
+    "steps": [
+      "用软布擦净镜头保护镜表面的污渍。把主体放在画面中央，距离超过 37 厘米后重新试拍。",
+      "对比近处和远处的成片。机内或 App 预览可能经过压缩，请用导出的本地文件判断清晰度。"
+    ],
+    "check": "若不同距离的照片和视频都持续失焦，或镜片明显磨损，请申请影石维修检测。",
+    "sources": [
+      {
+        "title": "Ace 系列 · 硬件规格参数表",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/specs/hardware",
+        "section": "Ace Pro 2 列 · 最小对焦距离"
+      },
+      {
+        "title": "Ace 系列 · 画质差或画面模糊问题合集",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/poor-image-display-quality/ace-series-poor-image-quality",
+        "section": "情况一、四、六至八 · 预览、污渍、近距、边缘与全面失焦"
+      }
+    ]
+  },
+  {
+    "id": "S05",
+    "title": "边走边拍很抖，防抖怎么调",
+    "scope": "Ace Pro 2 · 普通录像与自由比例录像",
+    "queries": [
+      "走路拍出来上下晃怎么调才稳",
+      "机内防抖等级在哪儿改",
+      "正常走着拍视频怎么抖得厉害",
+      "普通录像防抖要开到高吗",
+      "防抖效果好差，手持走动画面一直抖",
+      "拍步行 vlog 镜头一颠一颠的",
+      "自由比例模式怎么没有机内防抖等级",
+      "How can I stabilize shaky video while walking?"
+    ],
+    "keywords": [
+      "走路",
+      "行走",
+      "边走边拍",
+      "上下晃",
+      "晃动",
+      "走动",
+      "抖动",
+      "防抖效果",
+      "防抖等级",
+      "机内防抖",
+      "颠簸",
+      "shaky video",
+      "walking"
+    ],
+    "answer": "先看录像模式。普通录像可在拍摄前调机内防抖等级，自由比例录像要在 App 或 Studio 里做后期防抖。",
+    "steps": [
+      "普通录像时从屏幕底部上滑，在「防抖等级」中选「高」，配合自动曝光试拍。",
+      "走动时仍抖，若当前分辨率或帧率较高，试着适当降低，再走同一段路比较。",
+      "若已拍的是自由比例录像，在 App 或 Studio 开启 FlowState 防抖后再导出。"
+    ],
+    "check": "对比导出后的同一段画面。调整后仍异常，请记录录像模式和拍摄参数，联系影石客服。",
+    "sources": [
+      {
+        "title": "Ace 系列 · 防抖等级设置",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/shoot-preview/shooting-parameters/ace-series-stabilization-settings",
+        "section": "机内设置、支持拍摄模式表的 Ace Pro 2 行"
+      },
+      {
+        "title": "Ace 系列 · 防抖效果差、防抖异常",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/poor-image-display-quality/ace-series-poor-stabilization-effect",
+        "section": "情况一的 FlowState 后期处理、情况二的行走场景建议"
+      },
+      {
+        "title": "Ace Pro 2 · 屏幕功能",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/camera/basicuse/usingthescreen",
+        "section": "拍摄模式与参数表中的自由比例录像"
+      }
+    ]
+  },
+  {
+    "id": "P01",
+    "title": "新手拍摄，先按场景选参数",
+    "scope": "Ace Pro 2 · 日常录像、旅行和拍照入门",
+    "queries": [
+      "刚拿到手，求一套新手拍摄参数",
+      "第一次用这台相机，模式和帧率怎么选？",
+      "日常旅行录 Vlog 想拍清楚点怎么调？",
+      "白天街拍是选 4K 还是 8K？",
+      "拍风景和拍人，视场角分别选什么？",
+      "相机在哪里调拍摄规格和分辨率？",
+      "平时随手拍视频，有没有推荐设置？",
+      "普通拍照想开 HDR 怎么选档位？",
+      "What settings should I start with for a travel vlog?"
+    ],
+    "keywords": [
+      "拍摄参数",
+      "入门设置",
+      "新手",
+      "推荐设置",
+      "拍摄模式",
+      "旅行",
+      "日常录像",
+      "街拍",
+      "风景",
+      "拍摄规格",
+      "Vlog",
+      "视场角",
+      "普通拍照"
+    ],
+    "answer": "先看环境光线和运动量。白天日常录像可以从普通录像 4K@60fps 开始，夜间光线不足时试夜景录像 4K@30fps。",
+    "steps": [
+      "在相机上选「拍摄模式」，再进「拍摄规格」调整分辨率和帧率。光线充足时可配合运动 HDR。",
+      "街景或建筑可选 MEGA 自然广角，拍人脸试 LINEAR 线性，剧烈运动试 ACTION 运动广角。",
+      "光线充足且景物静止时可试普通录像 8K@30fps。这个档位可能让相机升温更快。",
+      "如果拍照片，普通拍照可选 4:3 的 12.5MP 档位，默认开启 HDR。镜头管家启用星光镜或黑柔镜时，HDR 不可用。"
+    ],
+    "check": "在相同光线下先拍几秒，回看主体细节和运动是否流畅，再决定是否换档。",
+    "sources": [
+      {
+        "title": "Ace Pro 2｜多种场景下的推荐拍摄参数",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/shoot-preview/shooting-parameters/parameters-recommendation",
+        "section": "如何设置拍摄参数、具体场景拍摄参数推荐"
+      },
+      {
+        "title": "Ace 系列｜运动 HDR",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/shoot-preview/shooting-features/ace-series-active-hdr",
+        "section": "Ace Pro 2 录像和普通拍照的 HDR 条件"
+      },
+      {
+        "title": "Ace 系列｜画质差或画面模糊问题合集",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/poor-image-display-quality/ace-series-poor-image-quality",
+        "section": "情况二 · 拍摄前测试参数效果"
+      }
+    ]
+  },
+  {
+    "id": "P02",
+    "title": "室内和夜景有噪点、拖影或偏暗",
+    "scope": "Ace Pro 2 · 弱光录像与夜景增强",
+    "queries": [
+      "室内灯光暗，录出来全是颗粒怎么办？",
+      "夜景拍视频噪点太多，怎么调参数？",
+      "晚上走着拍有拖影，还特别黑",
+      "夜景增强在哪里打开，为什么找不到？",
+      "弱光下拍摄该选抗频闪还是抖动模糊改善？",
+      "晚上拍人一动就糊，画面还暗",
+      "夜景录像能手动调快门和 ISO 吗？",
+      "夜市拍视频要用多少帧？",
+      "How do I reduce noise and motion blur indoors at night?"
+    ],
+    "keywords": [
+      "夜景录像",
+      "夜景增强",
+      "噪点",
+      "颗粒感",
+      "低光",
+      "室内暗",
+      "弱光",
+      "晚上拍",
+      "夜间",
+      "拖影",
+      "太暗",
+      "低照度",
+      "夜市",
+      "PureVideo"
+    ],
+    "answer": "室内偏暗或夜间，先试夜景录像 16:9、4K@30fps。这一规格默认开启夜景增强，夜景录像只支持自动曝光。",
+    "steps": [
+      "画面颗粒多时，先保持机身稳定，把锐度调到「中」或「低」。夜景录像里不能手动调快门。",
+      "拍静态街景或轻度走动时，从屏幕右侧向左滑，打开「曝光」，选「抗频闪」。",
+      "若移动时拖影明显，可改试「抖动模糊改善」。极暗环境下画面可能变暗，先比较亮度再决定。"
+    ],
+    "check": "回放同一场景的两小段视频，分别观察暗部颗粒、移动物体边缘和整体亮度。",
+    "sources": [
+      {
+        "title": "Ace Pro 2｜多种场景下的推荐拍摄参数",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/shoot-preview/shooting-parameters/parameters-recommendation",
+        "section": "夜晚或光线不足场景及曝光选项入口"
+      },
+      {
+        "title": "Ace 系列｜夜景录像模式",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/shoot-preview/shooting-modes/ace-series-purevideo",
+        "section": "常见问题 2–3 · 夜景增强的机型与画幅限制"
+      },
+      {
+        "title": "Ace 系列｜曝光参数设置",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/shoot-preview/shooting-parameters/ace-series-exposure-settings",
+        "section": "模式说明 · 夜景只支持自动曝光"
+      },
+      {
+        "title": "Ace 系列｜画质差或画面模糊问题合集",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/poor-image-display-quality/ace-series-poor-image-quality",
+        "section": "情况二、三 · 运动模糊与低光噪点"
+      }
+    ]
+  },
+  {
+    "id": "P03",
+    "title": "自拍人像的肤色、美颜与调色",
+    "scope": "Ace Pro 2 · 机内人像设置与 App 平面素材调色",
+    "queries": [
+      "求拍人像的参数，怎么让肤色自然点？",
+      "自拍脸发黄，白平衡怎么调？",
+      "拍人脸偏蓝，看着不像本人",
+      "美颜怎么打开，笑脸图标在哪？",
+      "为什么只有美白没有磨皮？",
+      "相机上怎么切换徕卡滤镜？",
+      "人像直出颜色不对，哪里可以调色？",
+      "拍完了在手机上怎么调肤色和饱和度？",
+      "How do I change skin tone and beauty settings for selfies?"
+    ],
+    "keywords": [
+      "人像",
+      "肤色",
+      "自拍",
+      "美颜",
+      "笑脸",
+      "美白",
+      "磨皮",
+      "偏黄",
+      "偏蓝",
+      "白平衡",
+      "WB",
+      "徕卡",
+      "滤镜",
+      "调色",
+      "色温",
+      "饱和度"
+    ],
+    "answer": "整幅画面偏黄或偏蓝时，先检查白平衡。只想调整脸部效果时，再试人像模式的美白或磨皮。",
+    "steps": [
+      "从相机屏幕右侧向左滑。白平衡（WB）若设为手动，可先改为自动，在原场景再拍一次。",
+      "拍照或录像时点参数页的笑脸图标。录像需要磨皮，可先试 16:9、4K@30fps 或更低规格，确认固件为 v2.0.17 或以上。",
+      "想换整体风格时，到参数页的「滤镜」查看当前模式可选项。机内滤镜不能叠加。",
+      "已拍好的平面视频，可在 Insta360 App 相册中打开，选「编辑」→「剪辑」→「调色」，微调色温、色调或饱和度。"
+    ],
+    "check": "人像模式下固定使用人脸优先测光，不能启用 45° 或 360° 水平矫正。若手机预览和相机有色差，再看导出的成片。",
+    "sources": [
+      {
+        "title": "Ace 系列｜相机录制的画面偏蓝、偏黄、色调突变",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/poor-image-display-quality/ace-series-camera-footage-appears-blue-yellow-or-color-tone-suddenly-changes",
+        "section": "情况一 · 白平衡与偏色"
+      },
+      {
+        "title": "Ace 系列｜人像模式",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/shoot-preview/shooting-features/ace-pro2-potrait-mode",
+        "section": "如何开启人像模式、Ace Pro 2 规格表及常见问题 6–7"
+      },
+      {
+        "title": "Ace 系列｜滤镜设置",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/shoot-preview/shooting-parameters/ace-series-filters",
+        "section": "开启滤镜、可选模式及叠加限制"
+      },
+      {
+        "title": "Insta360 App｜调色",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/operation_tutorial/edit_function/adjust",
+        "section": "播放器页的平面素材调色及可调参数"
+      }
+    ]
+  },
+  {
+    "id": "P04",
+    "title": "骑行和跑步时画面抖、动作糊",
+    "scope": "Ace Pro 2 · 运动录像与机内防抖",
+    "queries": [
+      "白天骑车录第一视角，参数怎么设置？",
+      "骑行拍出来抖得厉害，防抖开哪档？",
+      "跑步录像怎么减少运动模糊？",
+      "滑雪时镜头一晃就糊，运动广角怎么选？",
+      "夜骑有拖影，曝光选哪个好？",
+      "拍运动视频怎么选帧率和防抖等级？",
+      "骑车视频防抖不稳，能用自由比例拍吗？",
+      "夜跑怎么拍，想看清动作？",
+      "What settings work for cycling or running without shaky footage?"
+    ],
+    "keywords": [
+      "骑行",
+      "骑车",
+      "夜骑",
+      "跑步",
+      "夜跑",
+      "滑雪",
+      "剧烈运动",
+      "运动模糊",
+      "运动广角",
+      "防抖等级",
+      "机内防抖",
+      "抖动模糊改善",
+      "ACTION"
+    ],
+    "answer": "骑行或跑步时，白天用普通录像 4K@60fps，夜间试夜景录像 4K@30fps。两种场景都可选 ACTION 运动广角。",
+    "steps": [
+      "白天普通录像可开启运动 HDR。若整幅画面晃动，从屏幕底部上滑，把「防抖等级」调到「高」。",
+      "夜间移动物体拖影明显时，在夜景录像中开启夜景增强，从右侧向左滑，在「曝光」中选「抖动模糊改善」。极暗时亮度可能下降。",
+      "如果准备用软件做防抖，可改拍自由比例录像，之后在 Insta360 App 导出前检查 FlowState 防抖。"
+    ],
+    "check": "分别检查整幅画面是否晃动和移动主体是否有拖影。Ace Pro 2 夜景录像没有普通录像的防抖等级调节入口。",
+    "sources": [
+      {
+        "title": "Ace Pro 2｜多种场景下的推荐拍摄参数",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/shoot-preview/shooting-parameters/parameters-recommendation",
+        "section": "白天及夜晚的剧烈运动场景"
+      },
+      {
+        "title": "Ace 系列｜防抖效果差、防抖异常",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/poor-image-display-quality/ace-series-poor-stabilization-effect",
+        "section": "情况一 · 机内防抖与后期防抖"
+      },
+      {
+        "title": "Ace 系列｜防抖等级设置",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/shoot-preview/shooting-parameters/ace-series-stabilization-settings",
+        "section": "相机机内设置 → Ace Pro 2 支持的拍摄模式"
+      },
+      {
+        "title": "Ace 系列｜画质差或画面模糊问题合集",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/poor-image-display-quality/ace-series-poor-image-quality",
+        "section": "情况二 · 抖动模糊改善的亮度限制"
+      }
+    ]
+  },
+  {
+    "id": "P05",
+    "title": "逆光时天空过曝、暗部偏黑",
+    "scope": "Ace Pro 2 · 明暗反差、测光和曝光补偿",
+    "queries": [
+      "逆光拍人，脸黑天空白，怎么办？",
+      "一开人像模式，背后的天空就过曝了",
+      "画面亮的地方太亮，暗的地方又看不清",
+      "欠曝时曝光补偿 EV 怎么调？",
+      "人脸优先怎么切回全局测光？",
+      "室外明暗反差太大，运动 HDR 怎么开？",
+      "为什么运动 HDR 打不开？",
+      "拍出来背景白茫茫一片，怎么压高光？",
+      "How can I expose a backlit face without blowing out the sky?"
+    ],
+    "keywords": [
+      "过曝",
+      "欠曝",
+      "曝光异常",
+      "曝光补偿",
+      "逆光",
+      "天空发白",
+      "太亮",
+      "暗部偏黑",
+      "高光",
+      "人脸优先",
+      "全局测光",
+      "EV",
+      "运动HDR",
+      "明暗反差"
+    ],
+    "answer": "逆光先检查测光和曝光补偿。人像模式优先保证脸部亮度，可能让天空或背景过亮。",
+    "steps": [
+      "想保留背景细节，可先减少天空占比，或关闭人像模式，再到自动曝光里尝试全局测光。",
+      "从屏幕右侧向左滑，切到自动曝光。先把 EV 设为 0，画面过亮时适当调低，过暗时适当调高，建议在 −1 到 +1 间试拍。",
+      "录像时可用普通录像 4K@60fps 或更低规格，上滑查看运动 HDR 是否显示「支持」。镜头管家启用星光镜或黑柔镜时不可用。"
+    ],
+    "check": "对比同一构图里的人脸和天空。自动曝光、EV 为 0 时仍持续异常，可重启相机，若问题依旧请联系影石客服。",
+    "sources": [
+      {
+        "title": "Ace 系列｜相机画面曝光异常、过曝、欠曝",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/poor-image-display-quality/ace-series-camera-footage-overexposed-underexposed",
+        "section": "检查曝光模式、自动曝光与 EV 范围"
+      },
+      {
+        "title": "Ace 系列｜人像模式",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/shoot-preview/shooting-features/ace-pro2-potrait-mode",
+        "section": "Ace Pro 2 测光限制、常见问题 2 · 逆光背景过曝"
+      },
+      {
+        "title": "Ace 系列｜曝光参数设置",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/shoot-preview/shooting-parameters/ace-series-exposure-settings",
+        "section": "自动曝光的两种测光方式"
+      },
+      {
+        "title": "Ace 系列｜运动 HDR",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/shoot-preview/shooting-features/ace-series-active-hdr",
+        "section": "如何开启 HDR 录像 → Ace Pro 2 的支持条件"
+      }
+    ]
+  },
+  {
+    "id": "P06",
+    "title": "拍灯光或屏幕时频闪、有横条",
+    "scope": "Ace Pro 2 · 灯光闪烁、屏幕黑纹与 LED 移动暗带",
+    "queries": [
+      "室内拍灯一闪一闪的怎么解决？",
+      "对着显示器录视频有黑色横条纹",
+      "相机抗闪烁要选 50Hz 还是 60Hz？",
+      "开抖动模糊改善以后画面开始频闪",
+      "为什么拍 LED 灯有上下滚动的暗带？",
+      "夜间拍运动遇到灯光闪烁怎么选帧率？",
+      "拍屏幕有黑条，抗频闪开关在哪？",
+      "视频里忽明忽暗还有条纹怎么办？",
+      "Why do I see flickering lights and black bands on screens?"
+    ],
+    "keywords": [
+      "频闪",
+      "抗闪烁",
+      "抗频闪",
+      "闪烁",
+      "显示屏",
+      "黑条纹",
+      "横条",
+      "一闪一闪",
+      "明暗条纹",
+      "LED",
+      "暗带",
+      "50Hz",
+      "60Hz",
+      "flicker"
+    ],
+    "answer": "先看是灯或屏幕局部闪烁、出现黑纹，还是 LED 灯下整幅画面有移动暗带。官方排查页把它们分为两种情况。",
+    "steps": [
+      "灯光或屏幕局部闪烁，且无需拍夜间运动时，先关「抖动模糊改善」。从屏幕顶部下滑，进入「设置」→「抗闪烁」，按现场供电频率选 50Hz 或 60Hz。",
+      "夜间运动需要保留抖动模糊改善且出现局部闪烁时，50Hz 环境可试 25 或 50fps，60Hz 可试 30 或 60fps，只选当前模式支持的档位。",
+      "若是 LED 照明下的移动明暗带，请按手册「情况二」单独比对帧率，避免照搬上一步。"
+    ],
+    "check": "用同一光源录一小段检查。若不清楚灯光频率或更换设置仍有明显条纹，保留样片咨询影石客服。",
+    "sources": [
+      {
+        "title": "Ace 系列｜拍摄画面有黑条、频闪、摩尔纹",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/poor-image-display-quality/ace-series-video-has-black-bars-flickering-issues-moire-patterns",
+        "section": "情况一 · 显示屏或灯光频闪、情况二 · LED 带状阴影"
+      },
+      {
+        "title": "Ace Pro 2｜多种场景下的推荐拍摄参数",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/shoot-preview/shooting-parameters/parameters-recommendation",
+        "section": "夜间曝光选项及抖动模糊改善"
+      }
+    ]
+  },
+  {
+    "id": "F01",
+    "title": "按电源键无反应，指示灯不亮",
+    "scope": "Ace Pro 2 · 非涉水场景，无法开机且无灯",
+    "queries": [
+      "按开机键一点反应都没有，灯也不亮",
+      "新机开不了机，屏幕和指示灯都是黑的",
+      "相机突然关机，再按电源键就没动静了",
+      "放了几个月不用现在开不起来也没灯",
+      "黑屏不亮灯，怎么判断是不是没电了",
+      "充了电还是无法开机，指示灯没亮",
+      "关机后再也开不了，连个灯都没有",
+      "Ace Pro 2 按电源键没反应，完全不亮"
+    ],
+    "keywords": [
+      "开不了机",
+      "无法开机",
+      "开不起来",
+      "指示灯不亮",
+      "无灯",
+      "没亮灯",
+      "没反应",
+      "电源键",
+      "电量耗尽"
+    ],
+    "answer": "先排除进液。若在水下使用后开不了机或怀疑进液，请暂停使用，不做下面的充电测试，联系影石官方客服。",
+    "steps": [
+      "仅在设备干燥、电池正常且已降至室温时，用原装数据线充电约 20 分钟，观察指示灯，再尝试开机。",
+      "仍无反应时，可按官方手册「情况二」分开测试供电。先取出电池，保留存储卡并接电源试开机。",
+      "若仍无反应，断开电源，改为只装电池、不装卡再试。最后可取出电池和卡，仅接充电线测试。"
+    ],
+    "check": "仍无法开机请联系影石官方客服。若开机时指示灯亮但屏幕全黑，改查亮灯黑屏。",
+    "sources": [
+      {
+        "title": "Ace 系列 · 相机无法开机或关机",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/power-on-off-issues/ace-series-camera-cannot-power-on",
+        "section": "情况一、情况二 · 涉水和其他场景无法开机"
+      },
+      {
+        "title": "Ace Pro 2 · 电池注意事项",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/camera/maintenance/batteryprecautions",
+        "section": "电池充电前的温度要求"
+      }
+    ]
+  },
+  {
+    "id": "F02",
+    "title": "开机亮灯黑屏，或使用中死机",
+    "scope": "Ace Pro 2 · 开机时亮灯无画面，或操作中卡死",
+    "queries": [
+      "开机指示灯亮着但一直黑屏怎么重启",
+      "灯亮了，屏幕没画面，按什么键",
+      "开机卡死进不去，屏幕全黑但有灯",
+      "亮着灯却开不了机，怎么强制关机",
+      "录着录着相机死机了，屏幕不动了",
+      "相机用着用着突然白屏卡住",
+      "传文件时机身突然黑屏，操作没反应",
+      "相机一开机就卡在标志那里怎么办"
+    ],
+    "keywords": [
+      "亮灯黑屏",
+      "指示灯亮",
+      "有灯",
+      "没画面",
+      "开机卡死",
+      "死机",
+      "卡住",
+      "白屏",
+      "强制关机"
+    ],
+    "answer": "先看卡住的时点和指示灯。只有开机时指示灯亮、屏幕全黑，才按下面的黑屏步骤重启。",
+    "steps": [
+      "开机亮灯黑屏时，按住电源键 5 秒强制关机，松开后再按住 5 秒开机，检查画面。指示灯不亮则改查无法开机。",
+      "若在拍摄或操作中死机，机身发热时先移至阴凉通风处冷却。待关机后检查存储卡接触和供电情况。",
+      "使用中死机可核对卡片是否符合 UHS-I、V30 及以上和 exFAT 要求。接了外部电源时，可改用电池单独供电。"
+    ],
+    "check": "若停在开机标志、屏幕显示升级中或无法判断状态，请向官方客服说明屏幕内容，不套用黑屏步骤。反复死机或仍黑屏请申请维修检测。",
+    "sources": [
+      {
+        "title": "Ace 系列 · 相机黑屏",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/power-on-off-issues/ace-series-screen-blackout",
+        "section": "情况一、情况二 · 开机时黑屏与使用中黑屏"
+      },
+      {
+        "title": "Ace 系列 · 相机使用过程中死机、卡死",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/lag-freeze/ace-series-cameras-freeze",
+        "section": "解决方案 · 内存卡、供电和冷却"
+      }
+    ]
+  },
+  {
+    "id": "F03",
+    "title": "机身发烫或提示过热停录",
+    "scope": "Ace Pro 2 · 拍摄时发热或触发过热保护",
+    "queries": [
+      "骑车拍了一会儿就过热停录了",
+      "相机发烫自动停止录像，能接着拍吗",
+      "录 4K 机身很热怎么降温",
+      "连续录像提示温度过高，要等多久",
+      "录不到几分钟就跳出过热保护",
+      "大太阳底下拍视频发热严重怎么办",
+      "Ace Pro 2 发热快，能不能把帧率调低",
+      "视频中断了，屏幕提示过温"
+    ],
+    "keywords": [
+      "过热",
+      "过温",
+      "发热",
+      "发烫",
+      "温度过高",
+      "过热保护",
+      "停录",
+      "降温",
+      "冷却"
+    ],
+    "answer": "若机身明显发烫或出现过热提示，请暂停拍摄。相机温度过高时会自动停录以保护设备。",
+    "steps": [
+      "把相机移到阴凉通风处，先静置 5–10 分钟。确认机身温度已经下降再继续，仍烫就继续等待。",
+      "后续尽量避开高温环境下的连续录制。根据画质需要，可适当调低分辨率或帧率。"
+    ],
+    "check": "若短时间就触发保护或反复异常发热，请联系影石官方客服。若停录时没有过热提示，先核对具体报错。",
+    "sources": [
+      {
+        "title": "Ace 系列 · 相机发热快、过温自动停止录制",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/overheating/ace-series-stop-recording-due-to-overheating",
+        "section": "解决方案 · 冷却、拍摄参数与异常发热"
+      }
+    ]
+  },
+  {
+    "id": "F04",
+    "title": "人在海外或异地，能否免费维修",
+    "scope": "Ace Pro 2 · 购买地区、送修地区与普通保修条件",
+    "queries": [
+      "国内买的现在人在国外，坏了能在当地免费修吗",
+      "海外买的机器回国还能保修吗",
+      "相机出故障了，影石支持全球联保吗",
+      "人在异地，保修期内寄回去修要收钱吗",
+      "换了个城市就不能免费维修了吗",
+      "出国旅行时相机坏了怎么联系售后",
+      "跨境寄修会有额外费用吗",
+      "机器还在保，怎么判断能不能免费送修"
+    ],
+    "keywords": [
+      "售后",
+      "维修",
+      "免费维修",
+      "保修",
+      "全球联保",
+      "海外",
+      "国外",
+      "异地",
+      "跨境寄修",
+      "购买地区",
+      "送修"
+    ],
+    "answer": "先让官方客服核实购买地和拟送修地所属的服务区域。普通保修不支持全球联保，仅凭人在外地或仍在保修期，无法判断能否免费维修。",
+    "steps": [
+      "准备购买凭证、故障描述和购买地区。通过官方售后页确认指定维修中心、对应部件保修期及送检要求。",
+      "按普通售后政策，非购买区域的指定中心视库存决定能否受理，只提供付费维修。跨境寄回产生的关税、清关等费用需自行承担。",
+      "在适用保修区域，官方还需核实是否为保修期内正常使用出现的非人为性能故障等。若另购增值服务，冲突处按对应服务条款核对。"
+    ],
+    "check": "寄出前确认受理地区与可能费用。能否免费及最终费用以适用地区的当前官方政策、服务条款和送检结果为准。请勿在此发送凭证或序列号。",
+    "sources": [
+      {
+        "title": "影石 Insta360 · 售后服务政策",
+        "url": "https://onlinemanual.insta360.com/service/zh-cn/service/service-policy",
+        "section": "第 3 节保修政策、第 5 节解决方案、第 7 节其他须知"
+      }
+    ]
+  },
+  {
+    "id": "F05",
+    "title": "提示卡速不足停录，或相机不认卡",
+    "scope": "Ace Pro 2 · 明确提示卡速不足、无法识别或存储卡为空",
+    "queries": [
+      "录一半说卡速不足就停了",
+      "相机提示内存卡速度太慢，录像中断",
+      "存储卡报错要我格式化，原片还在里面怎么办",
+      "插了 SD 卡却提示内存卡为空",
+      "Ace Pro 2 读不出 TF 卡了怎么办",
+      "相机不认卡，电脑却能读出来",
+      "录像报错卡速不足，应该用什么规格的卡",
+      "存储卡无法识别，先换张卡能不能排查"
+    ],
+    "keywords": [
+      "卡速不足",
+      "存储卡报错",
+      "内存卡为空",
+      "读不出卡",
+      "不认卡",
+      "无法识别内存卡",
+      "SD 卡",
+      "TF 卡",
+      "录像中断",
+      "格式化"
+    ],
+    "answer": "先保护数据。能读卡时，先备份全部文件并确认副本可读。重要素材未备份或卡片读不出时，请保留原卡，不要格式化。",
+    "steps": [
+      "先核对提示。只有出现卡速不足、相机不认卡或提示卡为空时，才按此路径排查。若只知道停录，请先确认屏幕报错。",
+      "检查是否使用 UHS-I、V30 及以上速度等级、exFAT 格式的 microSD 卡。可换另一张符合要求的卡测试，并通过 App 检查相机固件更新。",
+      "若相机不认卡，可在电脑或读卡器上交叉检查。若其他设备也读不出，原卡可能异常，请保留原卡并咨询专业支持。"
+    ],
+    "check": "若电脑可读而相机仍无法识别，或换合规卡后仍报卡速不足，请申请影石维修检测。不能据此保证素材能恢复。",
+    "sources": [
+      {
+        "title": "Ace 系列 · 相机报错停止录制，提示卡速不足",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/memory-card-issues/ace-series-stop-recording-card-speed-is-too-low",
+        "section": "解决方案 1–3 · 卡规格、固件及备份"
+      },
+      {
+        "title": "Ace 系列 · 相机无法识别内存卡或提示内存卡为空",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/memory-card-issues/ace-series-camera-cannot-recognize-sd-card-or-prompts-sd-card-empty",
+        "section": "一、检查内存卡及固件，二、更换设备测试"
+      }
+    ]
+  },
+  {
+    "id": "L01",
+    "title": "华为相册里的实况照片不会动",
+    "scope": "手机 · 实况图导出与播放兼容性",
+    "queries": [
+      "实况图保存到华为图库以后完全不动",
+      "华为手机导出来的实况照片怎么播放不了？",
+      "手机存下来了却不识别 Live Photo",
+      "鸿蒙相册里看到的只有静态图是什么原因？",
+      "机内拍的实况传到手机为什么成了视频？",
+      "手机导出实况提示重试，跟时长有关吗？",
+      "华为手机拍完导不出动态照片怎么办？",
+      "My Huawei gallery won't play the exported Live Photo"
+    ],
+    "keywords": [
+      "实况",
+      "华为图库",
+      "Live Photo",
+      "livephoto",
+      "实况图",
+      "动态照片",
+      "不识别实况",
+      "实况不动",
+      "鸿蒙",
+      "变成视频"
+    ],
+    "answer": "先分清保存的是实况图、静态照片还是视频。仅凭华为图库里不能播放，无法确定是导出失败还是手机不识别这种格式。",
+    "steps": [
+      "若为机内实况，先在相机素材页长按照片或点「Live」核对动态效果。经 App 高级编辑页直接导出时，机内实况默认会存为视频。",
+      "核对鸿蒙和 Insta360 App 版本。影石实况导出说明列出的华为条件是鸿蒙 4.3 及以下、App v2.27.0 及以上，不能据此保证每台手机都能播放。",
+      "若从视频截取实况，在 App 的「截图」里选「实况 live」，先试 3 秒。部分华为机型无法保存超过 3 秒的实况图。"
+    ],
+    "check": "仍然无法识别时保留原片，记录手机型号、系统、App 版本和导出方式交给影石客服核对。若只需展示动态效果，可另存 MP4 视频。",
+    "sources": [
+      {
+        "title": "Insta360 App｜无法导出实况图（Live Photo）",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/problem_troubleshooting/file_export_exception/no-snapshot",
+        "section": "情况一、二 · 华为系统、App 版本和时长限制"
+      },
+      {
+        "title": "Ace 系列｜机内实况功能",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/shoot-preview/shooting-features/live-photo",
+        "section": "实况照片的机内回放方法"
+      },
+      {
+        "title": "Insta360 App｜静态与 Live 动态实况图截图",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/operation_tutorial/edit_function/live-snapshot",
+        "section": "实况截图操作、格式兼容性及常见问题 5"
+      }
+    ]
+  },
+  {
+    "id": "L02",
+    "title": "存到手机后自动显示 HDR 或变亮",
+    "scope": "手机 · 拍摄 HDR、视频导出与相册显示",
+    "queries": [
+      "一保存到手机就自动变成 HDR，怎么回事？",
+      "视频导入系统相册为什么亮度一下变了？",
+      "相机没开运动 HDR，手机导出后还是标 HDR",
+      "iPhone 里保存的成片很亮，怎么把 HDR 关掉？",
+      "App 导出 HDR 开关在哪里？",
+      "照片保存到相册就显示 HDR，能关吗？",
+      "手机相册和影石预览颜色不一样，是自动加了 HDR 吗？",
+      "Why does my video look brighter in Photos after HDR export?"
+    ],
+    "keywords": [
+      "自动HDR",
+      "HDR开关",
+      "保存后变亮",
+      "手机相册HDR",
+      "相册显示",
+      "HDR导出",
+      "自动变亮",
+      "色彩变化",
+      "拍摄HDR",
+      "高动态范围"
+    ],
+    "answer": "相机拍摄时的运动 HDR、App 的视频 HDR 开关和手机相册的显示效果需要分开核对。看到 HDR 标记或亮度变化，无法断定保存时自动开启了 HDR。",
+    "steps": [
+      "先分照片和视频。相机拍照 HDR 与录像的运动 HDR 各有适用规格，不能从手机相册倒推出拍摄设置。",
+      "若为视频，影石说明中 App 的 HDR 开关适用于 iOS 16 及以上，建议 App v2.26.1 或更新版。打开「相册」播放视频，检查左上角 HDR 开关。",
+      "若有开关，可关闭后另导一份，在同一手机、同一相册比较。该说明未列出安卓支持此视频开关，也未列出 Ace Pro 2 支持 App 照片 UHDR。"
+    ],
+    "check": "若只在系统相册有变化，请记录手机系统版本、文件类型和播放环境，向相册或影石支持核实。现有资料无法确认通用的系统相册关闭路径。",
+    "sources": [
+      {
+        "title": "Insta360 App｜杜比视界、HDR、UHDR",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/operation_tutorial/edit_function/dolby-vision",
+        "section": "三种功能对照表与 HDR 设置路径"
+      },
+      {
+        "title": "Ace 系列｜运动 HDR",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/shoot-preview/shooting-features/ace-series-active-hdr",
+        "section": "Ace Pro 2 的 HDR 录像与拍照支持条件"
+      }
+    ]
+  },
+  {
+    "id": "L03",
+    "title": "手机导出走完进度条仍卡住",
+    "scope": "手机 · 导出停滞、切后台暂停或相机断连",
+    "queries": [
+      "导出进度条都走完了怎么还在转圈？",
+      "手机导出到100%一直不结束",
+      "传视频切到后台就暂停了，一会又跟相机断开",
+      "导出的时候可以锁屏或者回微信吗？",
+      "手机保存视频快结束的时候卡死了",
+      "App 导出卡在最后一步，不提示成功也不报错",
+      "一退到后台下载就断了，要保持亮屏吗？",
+      "Export is stuck at 100 percent when I switch apps"
+    ],
+    "keywords": [
+      "进度条走完",
+      "100%",
+      "一直转圈",
+      "卡在最后",
+      "导出停滞",
+      "切后台",
+      "锁屏",
+      "传输中断",
+      "导出断连",
+      "后台暂停",
+      "进度已满"
+    ],
+    "answer": "进度条到 100% 还不能确认保存成功。先保留原片，到手机相册核对成片是否存在、能否完整播放。",
+    "steps": [
+      "若仍在从相机无线传片，保持 Insta360 App 在前台，不要锁屏。若已断连，先重新连接，下载到 App 本地后再试导出。",
+      "如果只是进度慢，先关闭其他后台应用。加过仪表盘的片段可降到 1080P 或更低测试。",
+      "若明确提示保存失败，检查手机剩余空间和 App 版本，改用手机内部存储，适当降低导出分辨率或码率。"
+    ],
+    "check": "目前没有足够依据判断卡在 100% 的唯一原因。若反复停滞，保留错误提示、设备与软件版本联系官方客服。请勿卸载 App 或删除原片。",
+    "sources": [
+      {
+        "title": "Ace 系列｜相机文件传输至手机、电脑",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/file-transfer/ace-series-transfer-camera-files-to-phone-and-computer",
+        "section": "手机无线传输 → 中途退出和锁屏提示"
+      },
+      {
+        "title": "Insta360 App｜闪退",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/problem_troubleshooting/crash/crash",
+        "section": "情况三 · 连接相机时发生导出闪退"
+      },
+      {
+        "title": "Insta360 App｜添加仪表盘后素材导出或下载速度慢、卡顿",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/problem_troubleshooting/file_export_exception/exporting-stuck",
+        "section": "添加仪表盘后导出慢的处理"
+      },
+      {
+        "title": "Insta360 App｜文件下载、导出失败",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/problem_troubleshooting/file_export_exception/file_download_and_export_failed",
+        "section": "下载或导出失败的检查项"
+      },
+      {
+        "title": "Insta360 App｜素材下载与导出至 App、手机本地相册",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/operation_tutorial/file_management/export_photos_and_videos_to_the_local_photo_album_on_your_phone",
+        "section": "单个素材下载、保存以及卸载的影响"
+      }
+    ]
+  },
+  {
+    "id": "L04",
+    "title": "上传云盘失败，先确认服务",
+    "scope": "Ace Pro 2 · Insta360+ 云备份与第三方网盘边界",
+    "queries": [
+      "视频一直上传不了云盘是怎么回事？",
+      "影石云备份同步失败怎么查？",
+      "相机里的视频传不到 Insta360+",
+      "在 App 里找不到上传到云端的按钮",
+      "为什么自动备份一直没开始？",
+      "相机配好云备份 Wi-Fi 后 App 断开了",
+      "第三方网盘传不上去，也要在相机上点备份吗？",
+      "Why is the camera failing to upload files to Insta360+?"
+    ],
+    "keywords": [
+      "云盘",
+      "网盘",
+      "影石云",
+      "Insta360+",
+      "云服务",
+      "云备份",
+      "上传失败",
+      "云端",
+      "同步失败",
+      "自动备份",
+      "云空间"
+    ],
+    "answer": "先确认目标是影石 Insta360+ 还是第三方网盘。以下步骤只适用于 Insta360+。第三方上传失败需根据网盘名称和报错向对应服务商核实。",
+    "steps": [
+      "核对 Insta360+ 订阅和相机绑定，给相机接通电源，确认已配置的 Wi-Fi 稳定且能上网。配置完成后相机可能主动断开与 App 的连接。",
+      "上传由相机端发起，不能从 App 或 Studio 直接发起。确认需要备份后，从机身屏幕顶部下滑，选「上传文件至云端」→「立即备份」。",
+      "若已设置自动备份，Ace Pro 2 还需接电且电量达到 80%。若报网络连接失败，靠近路由器或换可用 Wi-Fi 再试。"
+    ],
+    "check": "以相机显示「同步完成」为准。在云端确认素材前保留本地原片。持续失败时记录错误码联系官方客服，无需提供账号密码。",
+    "sources": [
+      {
+        "title": "Insta360+｜相机如何绑定云服务",
+        "url": "https://onlinemanual.insta360.com/insta360%2B/zh-cn/operating_tutorials/device_binding/bind",
+        "section": "相机如何绑定 Insta360+ 云服务"
+      },
+      {
+        "title": "Insta360+｜云素材上传（同步）、自动备份",
+        "url": "https://onlinemanual.insta360.com/insta360%2B/zh-cn/operating-tutorials/operation-instructions/clips-upload",
+        "section": "上传前准备、手动与自动上传、Ace Pro 2 专项条件及常见问题 1"
+      },
+      {
+        "title": "Insta360+｜云服务 Wi-Fi 配置",
+        "url": "https://onlinemanual.insta360.com/insta360%2B/zh-cn/operating_tutorials/device_binding/configuration",
+        "section": "Wi-Fi 配置后相机与 App 断连处理"
+      },
+      {
+        "title": "Insta360+｜云素材上传（同步）失败",
+        "url": "https://onlinemanual.insta360.com/insta360%2B/zh-cn/troubleshooting/upload-exception/upload-failed",
+        "section": "情况一、三 · 网络连接失败或停止上传"
+      }
+    ]
+  },
+  {
+    "id": "L05",
+    "title": "照片或视频传到电脑后画质很差",
+    "scope": "电脑 · 原片、预览文件与成片画质对比",
+    "queries": [
+      "照片视频导到电脑全都糊了，画质全损怎么办？",
+      "复制到电脑以后画质像被压缩了",
+      "相机里看着挺清楚，电脑上一打开像马赛克",
+      "文件拷到笔记本分辨率很低，是传输问题吗？",
+      "同一个 MP4 在 Studio 和电脑播放器里清晰度不一样",
+      "照片传到电脑后画质很差，应该看哪个文件？",
+      "电脑里只有低清视频，是不是点开了 LRV？",
+      "Why do photos and videos look worse on my computer?"
+    ],
+    "keywords": [
+      "电脑画质",
+      "画质全损",
+      "传到电脑变糊",
+      "电脑不清晰",
+      "电脑播放器",
+      "低清视频",
+      "LRV预览",
+      "MP4原片",
+      "照片模糊",
+      "拷贝后画质",
+      "原片对比"
+    ],
+    "answer": "先确认电脑打开的是相机原片、预览文件，还是重新导出的成片。仅凭电脑画面变糊，不能判断传输损坏了原片。",
+    "steps": [
+      "用 U 盘模式连接电脑，从 DCIM → Camera01 复制一份原片作对照。照片查看原始 JPG，若拍了 PureShot + RAW，也保留对应的 DNG。",
+      "录像请打开 MP4 主文件。LRV 是低分辨率预览文件，拍照不会生成 LRV。",
+      "用 Studio 和另一个播放器打开同一份视频，对照相同时间点。软件处理方式不同，预览与最终输出也可能有差异。",
+      "若只在重新导出后变糊，再核对分辨率和码率。4K 原片可在设备支持时另试高码率 4K 导出。"
+    ],
+    "check": "若原片在不同软件中都明显失焦，先保留样片并核对拍摄条件。所有素材持续模糊时可请影石官方检测。",
+    "sources": [
+      {
+        "title": "Ace Pro 2｜传输媒体文件",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/camera/appuse/filetransfer",
+        "section": "由相机传输 → 相机文件传输至电脑"
+      },
+      {
+        "title": "Ace 系列｜文件格式常见问题",
+        "url": "https://onlinemanual.insta360.com/acepro3/zh-cn/operation-tutorials/storage/file-formats",
+        "section": "第 1–3 项 · Ace Pro 2 的图片、视频与预览格式"
+      },
+      {
+        "title": "Insta360 Studio｜导出画质及参数设置",
+        "url": "https://onlinemanual.insta360.com/studio/zh-cn/operation_guide/file_management/exported-parameter",
+        "section": "常见问题 3、5 · 预览与播放器差异"
+      },
+      {
+        "title": "Ace Pro 2｜多种场景下的推荐拍摄参数",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/shoot-preview/shooting-parameters/parameters-recommendation",
+        "section": "如何优化成片效果 → 后期导出建议"
+      },
+      {
+        "title": "Ace 系列｜画质差或画面模糊问题合集",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/poor-image-display-quality/ace-series-poor-image-quality",
+        "section": "情况一和情况八 · 预览模糊及所有素材失焦"
+      }
+    ]
+  },
+  {
+    "id": "B01",
+    "title": "拍了 RAW，为什么只找到 JPG？",
+    "scope": "Ace Pro 2 · PureShot + RAW、DNG 原片与有线传输",
+    "queries": [
+      "明明开了 RAW，照片里怎么没有 DNG？",
+      "下载以后有两张照片，一张又黑又方是坏了吗",
+      "PureShot 和 PureShot 加 RAW 都有原图吗",
+      "只导出了一张 JPG，能从手机里找回 RAW 吗？",
+      "相机拍的 DNG 用哪根线能拷到电脑？",
+      "USB 连接好了，原始照片在哪个文件夹",
+      "RAW 原片在 App 里能直接看出拍摄模式吗",
+      "Where do I find the original DNG for a PureShot + RAW photo?"
+    ],
+    "keywords": [
+      "DNG",
+      "RAW 原片",
+      "PureShot + RAW",
+      "JPG",
+      "JPEG",
+      "照片很暗",
+      "正方形",
+      "双份照片",
+      "数据线拷原图",
+      "Camera01"
+    ],
+    "answer": "Ace Pro 2 选「PureShot + RAW」拍照时会同时生成处理后的 JPG 和原始 DNG。只选 JPG 或 PureShot 时没有配套的 DNG。先核对原卡文件。",
+    "steps": [
+      "保留原卡，用影石官方 USB-C 数据线连接电脑。相机开机后选「U 盘模式」，在电脑打开相机盘的 DCIM → Camera01，复制同一拍摄时间的照片到电脑。",
+      "查看文件后缀，找 .dng 和 .jpg。DNG 预览可能偏暗，比例也可能是 1:1。仅凭预览外观无法判断文件损坏。",
+      "手机上可在 Insta360 App 相册选中素材并点「下载」，再核对手机相册里的两份文件。App 目前无法直接查看该照片当时使用的拍摄模式。"
+    ],
+    "check": "若原卡也只有 JPG，先保留现有文件。需要验证设置时，明确选中「PureShot + RAW」另拍一张再比较。若新照片也缺 DNG，请记录拍摄设置与文件后缀，交给影石支持核实。",
+    "sources": [
+      {
+        "title": "Ace 系列｜文件格式常见问题",
+        "url": "https://onlinemanual.insta360.com/acepro3/zh-cn/operation-tutorials/storage/file-formats",
+        "section": "第 2 项 · Ace Pro 2 各照片格式的成片与原图"
+      },
+      {
+        "title": "Insta360 App｜PureShot + RAW 模式照片下载常见问题",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/operation_tutorial/export/pureshot-raw",
+        "section": "第 1–3 项 · DNG 亮度、比例和拍摄模式查询限制"
+      },
+      {
+        "title": "Ace Pro 2｜传输媒体文件",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/camera/appuse/filetransfer",
+        "section": "由相机传输 → 相机文件传输至电脑"
+      }
+    ]
+  },
+  {
+    "id": "B02",
+    "title": "视频传到电脑后只有声音，提示 HEVC 扩展",
+    "scope": "Ace Pro 2 · 电脑播放、H.265 兼容性与后续拍摄设置",
+    "queries": [
+      "相机用线连电脑，拷出来的 MP4 有声音没画面",
+      "Windows 说要买 HEVC 视频扩展才能看，必须付费吗？",
+      "同一张卡里有些视频电脑能看，有些只有音频",
+      "电脑播放器一打开视频就是黑屏但声音正常",
+      "电脑无法播放 H.265，原片还有救吗",
+      "下次能改成 H.264 拍摄吗？",
+      "摄像机拍完的文件是不是要装解码器才能放",
+      "Why do some MP4 files have sound but no video on my PC?"
+    ],
+    "keywords": [
+      "有声音没画面",
+      "有声无图",
+      "电脑黑屏",
+      "播放器",
+      "H.265",
+      "HEVC",
+      "解码器",
+      "付费扩展",
+      "购买扩展",
+      "H.264"
+    ],
+    "answer": "先用支持 H.265（HEVC）的播放器打开同一份原始 MP4。部分播放器可能有兼容性问题，仅凭付费扩展提示不能确定原因，也不必先付费。",
+    "steps": [
+      "保留原片，在电脑上选择 MP4 主文件，避开低清预览文件 LRV。挑一段能播放和一段有声无画的视频作对照。",
+      "用支持 H.265 的播放器（如 VLC）打开这两份 MP4。若同一文件换播放器后恢复画面，优先核对原播放器的编码支持。",
+      "若希望提高后续素材的播放兼容性，拍摄前从相机屏幕顶部下滑，依次选「设置」→「图像设置」→「视频编码」→ H.264，另录一小段测试。调整设置不会转换已有视频。"
+    ],
+    "check": "对比两段视频的画面和声音。若多个播放器都无法显示同一份原片，请保留文件、播放器版本和错误提示，联系影石支持核对。",
+    "sources": [
+      {
+        "title": "Ace 系列｜素材在部分电脑播放器上无法正常播放",
+        "url": "https://onlinemanual.insta360.com/acepro3/zh-cn/troubleshooting/playback-issues/fail-play-on-pc",
+        "section": "方案一、二 · Ace Pro 2 的拍摄编码与播放器选择"
+      },
+      {
+        "title": "Ace 系列｜视频码率、编码格式设置",
+        "url": "https://onlinemanual.insta360.com/ace/zh-cn/operation-tutorials/shoot-preview/shooting-parameters/ace-series-video-bitrate-encoding-format-settings",
+        "section": "如何设置编码格式 · 视频编码菜单与 H.265（HEVC）"
+      },
+      {
+        "title": "Ace 系列｜文件格式常见问题",
+        "url": "https://onlinemanual.insta360.com/acepro3/zh-cn/operation-tutorials/storage/file-formats",
+        "section": "第 1、3 项 · MP4 主文件与 LRV 预览文件"
+      }
+    ]
+  },
+  {
+    "id": "B03",
+    "title": "影石云反复重试，读卡器却能读原片",
+    "scope": "Ace Pro 2 · 已发起 Insta360+ 备份，视频反复重试或仅部分素材同步",
+    "queries": [
+      "读卡器能看视频，但影石云上传一直重试",
+      "Insta360+ 备份换了网络、更新了固件也不行",
+      "影石云同步视频反复失败，换内存卡有用吗？",
+      "已经格式化过一次，云备份还是传不上视频",
+      "照片上传了，影石云里为什么还缺几段大视频？",
+      "相机上传云端提示异常素材，是什么情况",
+      "云备份报错 0，Wi-Fi 是能用的",
+      "Why does Insta360+ keep retrying uploads even though the SD card is readable?"
+    ],
+    "keywords": [
+      "影石云",
+      "Insta360+",
+      "反复重试",
+      "读卡器可读",
+      "换卡",
+      "已换网络",
+      "云备份出错",
+      "异常素材",
+      "上传不全",
+      "视频重试"
+    ],
+    "answer": "读卡器能读取文件，只能说明这条读取路径可用。先把能读的原片复制到电脑并核对副本，再看相机的报错。个别换卡成功的经历不能证明是卡的问题，请勿反复格式化。",
+    "steps": [
+      "区分「仍在上传」和「明确报错」。Ace Pro 2 会优先上传较小的文件，无法手选指定片段。若只有大视频还没出现，先查剩余云空间能否容纳全部待传素材。",
+      "确认相机接电、连上可正常上网的 Wi-Fi。若提示网络错误，核对固件和 App 版本，再试其他稳定网络。已更新并换过网络的，可跳过重复尝试。",
+      "若提示系统时间错误，连接 Insta360 App 同步时间。若明确显示「异常素材」，可另拍一小段对照。若出现「云备份出错，错误码 0」，请直接联系影石客服。"
+    ],
+    "check": "看到「同步完成」后再去云相册核对缺少的片段。仍反复重试时，保留错误码、卡型号、版本、哪些文件失败以及已做的排查，交给影石支持处理。",
+    "sources": [
+      {
+        "title": "Insta360+｜云素材上传（同步）失败",
+        "url": "https://onlinemanual.insta360.com/insta360%2B/zh-cn/troubleshooting/upload-exception/upload-failed",
+        "section": "情况一至三、五、八 · 网络、系统时间、错误码 0 和持续失败"
+      },
+      {
+        "title": "Insta360+｜云素材上传（同步）、自动备份",
+        "url": "https://onlinemanual.insta360.com/insta360%2B/zh-cn/operating-tutorials/operation-instructions/clips-upload",
+        "section": "上传前准备、完成说明及常见问题 3–5、10、18 · 异常素材、上传顺序与云空间"
+      },
+      {
+        "title": "Ace Pro 2｜传输媒体文件",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/camera/appuse/filetransfer",
+        "section": "相机文件传输至电脑 · 原片复制备份"
+      }
+    ]
+  },
+  {
+    "id": "B04",
+    "title": "华为导不出实况，借 iPhone 转发后又变糊",
+    "scope": "Insta360 App · 实况图导出失败、转为视频及跨手机分享",
+    "queries": [
+      "华为手机导不出实况图，借苹果手机导完发回来就糊了",
+      "鸿蒙没有保存为实况的入口，导出来只有视频",
+      "华为保存 Live Photo 提示导出失败请重试",
+      "手机能保存 3 秒实况，选 5 秒却失败了",
+      "iPhone 存的实况图很清楚，传给华为后画质变差",
+      "用苹果手机帮忙导出动态照片，再转发怎么避免压缩？",
+      "华为 App 截取的实况图导出后不够清楚怎么办？",
+      "Why can't I export a Live Photo on Huawei, and why does sharing from iPhone look blurry?"
+    ],
+    "keywords": [
+      "华为不能导出",
+      "鸿蒙版本",
+      "实况导出失败",
+      "Live Photo",
+      "3 秒限制",
+      "iPhone 转发",
+      "跨设备",
+      "转发压缩",
+      "高清预览",
+      "动态照片"
+    ],
+    "answer": "先分别核对华为手机能否导出、iPhone 本地保存的效果和转发后的效果。借另一台手机成功导出，无法证明接收端也支持相同格式或画质。",
+    "steps": [
+      "华为端先查鸿蒙和 Insta360 App 版本。影石列出的条件为鸿蒙 4.3 及以下、App v2.27.0 及以上。未适配时，实况可能会保存成视频。",
+      "从视频截取实况时，选择「截图」→「实况 live」，先试 3 秒。部分华为或荣耀手机无法保存超过 3 秒的实况。机内实况经高级编辑页直接导出，默认会转为视频。",
+      "若 iPhone 本地截取的实况已模糊，可在编辑页「设置」→「画面」→「预览模式」改为「高清」后重试。若本地清楚，另对比接收端的格式、清晰度和动态效果。"
+    ],
+    "check": "仅在转发后变糊时，需结合具体传输方式进一步核对，无法保证跨平台无损。若只需保留动态画面，可另存 MP4。华为端仍导不出时，请记录机型、系统与 App 版本、实况时长和报错。",
+    "sources": [
+      {
+        "title": "Insta360 App｜无法导出实况图（Live Photo）",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/problem_troubleshooting/file_export_exception/no-snapshot",
+        "section": "情况一、二 · 华为系统与 App 版本条件、保存失败和时长限制"
+      },
+      {
+        "title": "Insta360 App｜静态与 Live 动态实况图截图",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/operation_tutorial/edit_function/live-snapshot",
+        "section": "实况图说明、截图操作与常见问题 1、5 · 动态展示、高清预览、机内实况导出"
+      }
+    ]
+  },
+  {
+    "id": "B05",
+    "title": "镜头里的小白点像气泡，怎么判断？",
+    "scope": "Ace Pro 2 · 保护镜内看见亮点，未见积水或其他进液迹象",
+    "queries": [
+      "镜头中间有几个像气泡的小白点",
+      "镜片里像小鱼吐泡泡那种亮点，能擦掉吗？",
+      "镜头里面的白点跟着光线移动，是灰尘吗",
+      "轻轻转动机身，镜头里的亮斑也会动",
+      "镜头上有个固定小白点，换了角度也在",
+      "怎么区分镜片反光点和灰尘？",
+      "前面的镜片里出现了亮晶晶的小点怎么办",
+      "Are the white dots inside my lens reflections or dust?"
+    ],
+    "keywords": [
+      "镜头白点",
+      "气泡状",
+      "小亮点",
+      "镜片反光",
+      "转动机身",
+      "灰尘",
+      "固定亮点",
+      "白斑"
+    ],
+    "answer": "先看白点会不会跟着机身转动。这个方法只适合观察光点。若有积水、疑似进液或无法分辨是否为液滴，先停用并联系影石检测。",
+    "steps": [
+      "确认相机干燥，用干净软布轻擦保护镜外表面，看看白点是否消失。",
+      "如果仍有白点，用手机手电筒照向镜头，轻轻转动机身，观察光点是否跟着移动。也可换个光线环境对比。",
+      "随转动而移动的白点符合官方描述的镜片反光特征。位置固定的小点可能是微尘，仅凭描述无法确认。"
+    ],
+    "check": "查看实际成片是否也有斑点。若成像受到影响，保留清晰的镜头照片和样片，申请官方检测。",
+    "sources": [
+      {
+        "title": "Ace 系列｜相机镜头内有白点、亮点、灰尘",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/appearance-flaws-damage/ace-series-white-spot-bright-spot-dust-on-lens",
+        "section": "检查镜头外部、观察白点是否随转动移动及送检条件"
+      },
+      {
+        "title": "Ace 系列｜画质差或画面模糊问题合集",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/poor-image-display-quality/ace-series-poor-image-quality",
+        "section": "情况四 · 镜头与保护镜表面污渍"
+      },
+      {
+        "title": "Ace Pro 2｜防水注意事项",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/camera/maintenance/waterproof",
+        "section": "下水前检查、海水使用后的保养、麦克风罩与拆机限制"
+      }
+    ]
+  },
+  {
+    "id": "B06",
+    "title": "照片开到 50MP，放大后还是看不清字",
+    "scope": "Ace Pro 2 · 标准镜头、局部放大、拍书页和远处招牌",
+    "queries": [
+      "50MP 拍出来的照片放大怎么糊成一片",
+      "大白天拍书上的字还是看不清",
+      "5000 万像素拍招牌，放大看字没细节",
+      "照片裁剪后连树叶纹路都看不清了",
+      "开了高码率和 H.265，拍照放大还是糊",
+      "近距离拍书本，明明撕了膜还是虚",
+      "手机相册里的原图放大后细节不如手机拍的",
+      "Why does a cropped 50MP photo still look blurry?"
+    ],
+    "keywords": [
+      "50MP",
+      "5000万",
+      "局部放大",
+      "照片裁切",
+      "拍书",
+      "拍字",
+      "远处招牌",
+      "树叶细节",
+      "变焦",
+      "最近对焦距离"
+    ],
+    "answer": "先看没有裁剪的本地照片，再对照放大后的区域。用标准镜头拍书页时，先把镜头与文字的距离拉到 37 厘米以上。视频编码和码率不能解决照片对焦问题。",
+    "steps": [
+      "擦净保护镜，选光线充足的位置，将文字放在画面中央，用 1× 拍一张对照。",
+      "核对原片属性。Ace Pro 2 的 50MP 照片规格为 8192 × 6144。先看完整画面，再放大查看同一处文字。只在放大后损失细节时，别急着判断镜头损坏。",
+      "如果拍摄时还用了变焦，检查屏幕上是 2.0× 还是 2.0HD。可用档位取决于拍摄模式。数码变焦会裁切画面，弱光下无损变焦也可能发虚。"
+    ],
+    "check": "若白天、距离合适、不放大时，近处和远处的原片依然都不清楚，保留样片申请检测。单看像素数无法判断是否会与另一台设备有相同细节。",
+    "sources": [
+      {
+        "title": "Ace 系列｜硬件规格参数表",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/specs/hardware",
+        "section": "Ace Pro 2 · 最小对焦距离 0.37 米"
+      },
+      {
+        "title": "Ace 系列｜画质差或画面模糊问题合集",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/poor-image-display-quality/ace-series-poor-image-quality",
+        "section": "情况一、四、五及近距离模糊 · 预览、清洁、变焦和焦距"
+      },
+      {
+        "title": "Ace 系列｜变焦功能",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/shoot-preview/shooting-features/ace-series-zoom-feature",
+        "section": "Ace Pro 2 · 变焦档位和适用拍摄规格"
+      },
+      {
+        "title": "Ace 系列｜视频码率与编码设置",
+        "url": "https://onlinemanual.insta360.com/acepro2/en-us/operation-tutorials/shoot-preview/shooting-parameters/bitrate",
+        "section": "Video Bitrate & Encoding Format Settings · 视频设置范围"
+      },
+      {
+        "title": "Ace 系列｜照片与视频规格参数表",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/specs/shooting",
+        "section": "Ace Pro 2 · 照片分辨率，5000 万像素对应的像素尺寸"
+      }
+    ]
+  },
+  {
+    "id": "B07",
+    "title": "视频转动图后变糊，为什么显示 1080P / 25？",
+    "scope": "Insta360 App · 视频截图生成实况图，另区分第三方 GIF 与平台分享",
+    "queries": [
+      "1080/25 拍的视频转成动图不清楚",
+      "视频转实况特别糊，截图怎么提高分辨率",
+      "从视频里截 Live 后为什么只有 1080P 25 帧？",
+      "原视频很清楚，在影石 App 截图很模糊",
+      "实况截图一定会降低码率吗",
+      "视频转动图时可以导出 4K 吗",
+      "影石 App 视频截图保存 Live 要怎么设高清",
+      "Why is the Live Photo extracted from my video only 1080p at 25 fps?"
+    ],
+    "keywords": [
+      "1080/25",
+      "1080P25",
+      "视频转动图",
+      "视频转实况",
+      "截取实况",
+      "高清预览",
+      "截图模糊",
+      "Live Photo",
+      "4K 实况",
+      "GIF"
+    ],
+    "answer": "先确认「1080P / 25」指拍摄规格还是导出结果。影石 App 从视频截取实况图时，默认是 1080P、25 帧/秒，官方说明码率跟随原视频。第三方 GIF 另有转换规则。",
+    "steps": [
+      "先在本地播放原视频，找到同一画面。若视频本身已糊，提高导出分辨率也无法找回拍摄时缺失的细节。",
+      "若仅截取后变糊，打开 App 编辑页左上角设置，在「画面 → 预览模式」选择「高清」。重试「截图 → 实况 live」，选好片段后保存，再看本地相册。",
+      "官方列出的实况图上限为 4K，安卓需 App v2.30.0 或更高，iOS 需 v2.27.0 或更高。请结合原视频和实际可选项核对，不能保证每段素材都可选 4K。"
+    ],
+    "check": "分别比较原视频、本地实况图和发布结果。只有发布后变糊时，另导出一份 MP4 对照。仅凭 1080P / 25 不能判断是哪一步影响了画质。",
+    "sources": [
+      {
+        "title": "Insta360 App｜静态与 Live 实况图截图",
+        "url": "https://onlinemanual.insta360.com/app/zh-cn/operation_tutorial/edit_function/live-snapshot",
+        "section": "截图路径与默认参数、常见问题 1–2 · 高清预览与 4K 版本要求"
+      },
+      {
+        "title": "Ace 系列｜画质差或画面模糊问题合集",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/poor-image-display-quality/ace-series-poor-image-quality",
+        "section": "情况一 · 预览画质与导出成片的区别"
+      }
+    ]
+  },
+  {
+    "id": "B08",
+    "title": "夜景照片颗粒重，调过 ISO 和 EV 也没改善",
+    "scope": "Ace Pro 2 · 静态照片、暗光环境、曝光与 PureShot",
+    "queries": [
+      "晚上拍出来的照片全是噪点，怎么调",
+      "用 NC2 滤镜拍夜景照片，EV 减 0.3 也救不回来",
+      "夜景拍照和白天差很多，静态照片怎么拍清楚",
+      "拍夜景照片 ISO 调低还是糊怎么办",
+      "室内拍照好多颗粒，有必要用 PureShot 吗",
+      "ISO 和 ISO Max 一样为什么拍照亮度不同",
+      "阴天拍照噪点很多，不是录像",
+      "How can I reduce noise in still photos taken at night?"
+    ],
+    "keywords": [
+      "夜景照片",
+      "低光拍照",
+      "照片噪点",
+      "夜间颗粒",
+      "NC2",
+      "EV",
+      "ISO Max",
+      "PureShot",
+      "锐度"
+    ],
+    "answer": "拍静态夜景时，可先试自动曝光、锐度中或低，再用 PureShot 拍一张对照。夜景录像是视频功能，无法替代拍照设置。没有依据把某个滤镜或固定 EV 当作通用解法。",
+    "steps": [
+      "先用相同位置、相同主体拍摄。进入拍照模式，从屏幕底部上滑，点「拍照格式」并选「PureShot」。",
+      "保持相机稳定，先拍一张自动曝光的照片。若用手动曝光，可按现场亮度在 ISO 100–800 之间试拍，留意暗部细节和整体亮度。",
+      "固定 ISO 与 ISO Max 的处理方式不同，即使数字一致，暗处照片的亮度也可能不同。比较时先确认两张使用了同一种设置。"
+    ],
+    "check": "打开两张本地原片，比较暗处颗粒和主体边缘。若亮处也持续失焦，请另查拍摄距离和镜片状态。",
+    "sources": [
+      {
+        "title": "Ace 系列｜画质差或画面模糊问题合集",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/poor-image-display-quality/ace-series-poor-image-quality",
+        "section": "情况三 · 夜间或低光环境下拍摄噪点多，适用于视频、照片"
+      },
+      {
+        "title": "Ace 系列｜曝光参数相同的照片亮度不一样",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/poor-image-display-quality/brightness-difference",
+        "section": "固定 ISO、ISO Max 与 PureShot 的设置路径"
+      },
+      {
+        "title": "Ace 系列｜夜景录像模式",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/shoot-preview/shooting-modes/ace-series-purevideo",
+        "section": "夜景录像的模式入口与适用场景"
+      }
+    ]
+  },
+  {
+    "id": "B09",
+    "title": "海边拍完，换上麦克风罩也扣不上",
+    "scope": "Ace Pro 2 · 麦克风防风罩与麦克风罩、卡扣锈蚀、涉水前检查",
+    "queries": [
+      "海边拍过以后罩子里面生锈，换备用的也扣不上",
+      "麦克风罩掉下来卡不住，能粘起来吗",
+      "防风罩和防水麦克风罩怎么换",
+      "换了普通麦克风罩还是松动，能下海吗",
+      "防风罩生锈可以自己用除锈剂吗",
+      "相机前面的麦克风罩推到哪才叫卡好了",
+      "用完海水冲过了，卡扣还是有锈迹，怎么送检",
+      "The mic cap will not click into place after a beach trip. What should I check?"
+    ],
+    "keywords": [
+      "海水锈蚀",
+      "麦克风罩",
+      "防风罩",
+      "卡扣生锈",
+      "换罩",
+      "扣不上",
+      "备用罩",
+      "除锈剂",
+      "胶水",
+      "寄修"
+    ],
+    "answer": "如果卡槽已经锈蚀，或者换罩后仍扣不稳，请停止涉水使用，联系影石检测。官方拆装指引未提供喷除锈剂或用胶粘合的修复方法。",
+    "steps": [
+      "先辨认部件。默认的麦克风防风罩适合干燥环境。涉水前可卸下它，或换用麦克风罩。正常拆装这些罩子本身不影响机身防水。",
+      "仅在机身干燥、卡槽完好时换罩。向右推旧罩使其脱开。将新罩对准卡槽、按至齐平，再向左推至卡住。应完整覆盖开孔且没有晃动。",
+      "发现锈蚀、卡扣变形或无法固定时，不再强推或自行拆机。保留受损部位照片与购买凭证，联系官方核实需送检的机身及配件。"
+    ],
+    "check": "若损坏的是电池仓盖、USB 保护盖或镜头保护镜，请暂停下水。送检前无法根据锈迹或购买地区判定故障原因和费用。",
+    "sources": [
+      {
+        "title": "Ace Pro 2｜麦克风防风罩、麦克风罩",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/operation_tutorials/accessories-packages/accessory/cover",
+        "section": "两种罩子的拆装说明、涉水适用性与防水性能"
+      },
+      {
+        "title": "Ace Pro 2｜防水注意事项",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/camera/maintenance/waterproof",
+        "section": "下水前检查、海水使用后的保养、麦克风罩与拆机限制"
+      },
+      {
+        "title": "影石服务｜寄修服务全流程",
+        "url": "https://onlinemanual.insta360.com/service/zh-cn/repair/repair-service",
+        "section": "申请寄修服务与设备检测"
+      }
+    ]
+  },
+  {
+    "id": "B10",
+    "title": "充不进电，或边充边拍电量不涨",
+    "scope": "Ace Pro 2 · 无进液或电池受损迹象的充电排查",
+    "answer": "先区分完全充不进电、用充电宝时电量不涨，还是边拍边充时充不满。若有进液、鼓包或异味，请停止使用和充电，联系影石检测。",
+    "steps": [
+      "能开机时，连接 Insta360 App 检查固件版本。避开过冷或过热环境，用官方标配线核对充电状态。",
+      "用充电宝时电量卡在某个百分比，可换用适配的恒压电源做对照。",
+      "边充边拍可能触发温度保护。停止拍摄，待机身自然降温后再检查正常充电时的电量。"
+    ],
+    "check": "仍不充电或显示异常，请记录电量图标、环境和供电方式，联系官方检测。不要反复插拔或自行拆修。",
+    "keywords": [
+      "充不满",
+      "充不进电",
+      "电量停滞",
+      "充电慢",
+      "边充边拍",
+      "充电宝",
+      "电源"
+    ],
+    "queries": [
+      "接上电源一直充不进电",
+      "用充电宝电量停在 85% 不动",
+      "为什么边充边拍电量不涨",
+      "Ace Pro 2 无法充电",
+      "相机充不满，电池要换吗",
+      "充电慢，拍着拍着电量没变化",
+      "电池没坏但相机不能充电怎么办",
+      "相机无法充电，需要送修吗"
+    ],
+    "sources": [
+      {
+        "title": "Ace 系列｜相机无法充电、充电异常",
+        "section": "情况一及情况二 · 无法充电、使用充电宝与边充边拍",
+        "url": "https://onlinemanual.insta360.com/acepro2/zh-cn/troubleshooting/charge-range-issues/ace-series-charging-issues"
+      }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+index.html
+tmp/
+__pycache__/
+*.py[cod]
+.env*
+*.log
+assets/
+*.onnx
+*.gguf
+*.wasm
+FA-Agent/runtime/
+.DS_Store
+Thumbs.db
+node_modules/

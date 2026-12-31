@@ -1,0 +1,1063 @@
+{
+  "firstgot": {
+    "A01": "D01",
+    "A02": "D02",
+    "A03": "D03",
+    "A04": "D04",
+    "A05": "out",
+    "A06": "D06",
+    "A07": "D07",
+    "A08": "D08",
+    "A09": "D09",
+    "A10": "D10",
+    "A11": "D11",
+    "A12": "D11",
+    "A13": "D13",
+    "A14": "D14",
+    "A15": "D15",
+    "A16": "D16",
+    "A17": "D17",
+    "A18": "D18",
+    "A19": "D19",
+    "A20": "D20",
+    "A21": "K22",
+    "A22": "J02",
+    "A23": "J03",
+    "A24": "J04",
+    "A25": "J05",
+    "A26": "J06",
+    "A27": "J07",
+    "A28": "J08",
+    "A29": "J09",
+    "A30": "J10",
+    "A31": "J11",
+    "A32": "J12",
+    "A33": "J13",
+    "A34": "J14",
+    "A35": "J15",
+    "A36": "J16",
+    "A37": "J17",
+    "A38": "J18",
+    "A39": "J19",
+    "A40": "human",
+    "A41": "K01",
+    "A42": "K02",
+    "A43": "out",
+    "A44": "K04",
+    "A45": "K05",
+    "A46": "K06",
+    "A47": "K07",
+    "A48": "K08",
+    "A49": "K09",
+    "A50": "K10",
+    "A51": "K11",
+    "A52": "K12",
+    "A53": "K23",
+    "A54": "K14",
+    "A55": "K15",
+    "A56": "K16",
+    "A57": "K17",
+    "A58": "K18",
+    "A59": "out",
+    "A60": "K20",
+    "A61": "K21",
+    "A62": "K22",
+    "A63": "D09",
+    "A64": "D11",
+    "A65": "K03",
+    "A66": "K08",
+    "A67": "K16",
+    "A68": "model",
+    "A69": "model",
+    "A70": "human",
+    "A71": "human",
+    "A72": "human",
+    "A73": "clarify",
+    "A74": "out"
+  },
+  "stats": {
+    "first": 67,
+    "n": 74,
+    "ok": 74,
+    "lexical": 74,
+    "deck": "895148b0749febf98c703fe412029decb9596b231d74d519e2a14b387ed677b0",
+    "corpus": "bc1d11609603244edc69dc5b708d24b31e8649fe3da9342a1bae870dddadc574",
+    "engine": "a16af6599cb73226fb0ca18d44ef2c27c34065c6b9ef05a6ced19c37958b2be1",
+    "results": [
+      {
+        "id": "A01",
+        "turns": [
+          "新拆封的机器提示先激活，应该从相机上还是手机上开始？"
+        ],
+        "expect": "D01",
+        "got": "D01",
+        "pass": true,
+        "via": [
+          "D01"
+        ],
+        "lexical": "D01"
+      },
+      {
+        "id": "A02",
+        "turns": [
+          "在安卓应用商店翻了半天找不到 DJI Mimo，能给个官方安装入口吗？"
+        ],
+        "expect": "D02",
+        "got": "D02",
+        "pass": true,
+        "via": [
+          "D02"
+        ],
+        "lexical": "D02"
+      },
+      {
+        "id": "A03",
+        "turns": [
+          "第一次拿这台相机配自己的手机，Mimo 里要点哪儿配对？"
+        ],
+        "expect": "D03",
+        "got": "D03",
+        "pass": true,
+        "via": [
+          "D03"
+        ],
+        "lexical": "D03"
+      },
+      {
+        "id": "A04",
+        "turns": [
+          "上次没允许 Mimo 用手机蓝牙和定位，现在连接失败，去哪补权限？"
+        ],
+        "expect": "D04",
+        "got": "D04",
+        "pass": true,
+        "via": [
+          "D04"
+        ],
+        "lexical": "D04"
+      },
+      {
+        "id": "A05",
+        "turns": [
+          "搜得到家里的网，唯独相机的 WiFi 热点在列表里不出现，先看哪儿？"
+        ],
+        "expect": "D05",
+        "got": "D05",
+        "pass": true,
+        "via": [
+          "D05"
+        ],
+        "lexical": "D05"
+      },
+      {
+        "id": "A06",
+        "turns": [
+          "换了手机要重新输相机的无线密码，机身哪里能看？"
+        ],
+        "expect": "D06",
+        "got": "D06",
+        "pass": true,
+        "via": [
+          "D06"
+        ],
+        "lexical": "D06"
+      },
+      {
+        "id": "A07",
+        "turns": [
+          "手机端显示连接成功，相机屏幕也正常，可 Mimo 取景框一片黑，图传怎么恢复？"
+        ],
+        "expect": "D07",
+        "got": "D07",
+        "pass": true,
+        "via": [
+          "D07"
+        ],
+        "lexical": "D07"
+      },
+      {
+        "id": "A08",
+        "turns": [
+          "出门忘带线了，能不能直接用 Mimo 把今天拍的几段视频无线传到手机？"
+        ],
+        "expect": "D08",
+        "got": "D08",
+        "pass": true,
+        "via": [
+          "D08"
+        ],
+        "lexical": "D08"
+      },
+      {
+        "id": "A09",
+        "turns": [
+          "小米手机支持 OTG，想用两头都是 C 口的线把原片拷过来，要在相机选什么？"
+        ],
+        "expect": "D09",
+        "got": "D09",
+        "pass": true,
+        "via": [
+          "D09"
+        ],
+        "lexical": "D09"
+      },
+      {
+        "id": "A10",
+        "turns": [
+          "我用的是 iPhone 15，能插数据线把相机视频直接导进苹果手机吗？"
+        ],
+        "expect": "D10",
+        "got": "D10",
+        "pass": true,
+        "via": [
+          "D10"
+        ],
+        "lexical": "D10"
+      },
+      {
+        "id": "A11",
+        "turns": [
+          "不想拔卡，拿 USB 线接 Windows 电脑以后怎么找原片文件夹？"
+        ],
+        "expect": "D11",
+        "got": "D11",
+        "pass": true,
+        "via": [
+          "D11"
+        ],
+        "lexical": "D11"
+      },
+      {
+        "id": "A12",
+        "turns": [
+          "插到笔记本只显示在充电，此电脑里没有相机盘符，怎么排查？"
+        ],
+        "expect": "D12",
+        "got": "D12",
+        "pass": true,
+        "via": [
+          "D12"
+        ],
+        "lexical": "D12"
+      },
+      {
+        "id": "A13",
+        "turns": [
+          "一个镜头旁边多了个同名的 LRF 小文件，要留哪个剪片？"
+        ],
+        "expect": "D13",
+        "got": "D13",
+        "pass": true,
+        "via": [
+          "D13"
+        ],
+        "lexical": "D13"
+      },
+      {
+        "id": "A14",
+        "turns": [
+          "机身回放能看到昨天的素材，连上 Mimo 相册里却少了好几段，怎么找？"
+        ],
+        "expect": "D14",
+        "got": "D14",
+        "pass": true,
+        "via": [
+          "D14"
+        ],
+        "lexical": "D14"
+      },
+      {
+        "id": "A15",
+        "turns": [
+          "拷到电脑的 HEVC 视频在播放器里有声音没图像，录制编码能改吗？"
+        ],
+        "expect": "D15",
+        "got": "D15",
+        "pass": true,
+        "via": [
+          "D15"
+        ],
+        "lexical": "D15"
+      },
+      {
+        "id": "A16",
+        "turns": [
+          "想把周末录的片段在 Mimo 里套个模板剪成短片，能做成实况照片吗？"
+        ],
+        "expect": "D16",
+        "got": "D16",
+        "pass": true,
+        "via": [
+          "D16"
+        ],
+        "lexical": "D16"
+      },
+      {
+        "id": "A17",
+        "turns": [
+          "开线上会议时怎么让电脑把 Action 4 当成外接摄像头？"
+        ],
+        "expect": "D17",
+        "got": "D17",
+        "pass": true,
+        "via": [
+          "D17"
+        ],
+        "lexical": "D17"
+      },
+      {
+        "id": "A18",
+        "turns": [
+          "想把运动相机的实时画面播到微信上，如何在 Mimo 发起直播？"
+        ],
+        "expect": "D18",
+        "got": "D18",
+        "pass": true,
+        "via": [
+          "D18"
+        ],
+        "lexical": "D18"
+      },
+      {
+        "id": "A19",
+        "turns": [
+          "平台给了我推流地址和串流密钥，用 RTMP 直播从哪填？"
+        ],
+        "expect": "D19",
+        "got": "D19",
+        "pass": true,
+        "via": [
+          "D19"
+        ],
+        "lexical": "D19"
+      },
+      {
+        "id": "A20",
+        "turns": [
+          "直播能正常开始，过几分钟观众那头就断流了，先检查什么？"
+        ],
+        "expect": "D20",
+        "got": "D20",
+        "pass": true,
+        "via": [
+          "D20"
+        ],
+        "lexical": "D20"
+      },
+      {
+        "id": "A21",
+        "turns": [
+          "准备买一张大容量 microSD 出去拍 4K，多大容量、什么速度等级合适？"
+        ],
+        "expect": "J01",
+        "got": "J01",
+        "pass": true,
+        "via": [
+          "J01"
+        ],
+        "lexical": "J01"
+      },
+      {
+        "id": "A22",
+        "turns": [
+          "刚换的新卡，相机一直报存储卡速度慢然后停录，怎么判断问题在哪？"
+        ],
+        "expect": "J02",
+        "got": "J02",
+        "pass": true,
+        "via": [
+          "J02"
+        ],
+        "lexical": "J02"
+      },
+      {
+        "id": "A23",
+        "turns": [
+          "卡里的东西已经在电脑上备份并看过了，机内格式化的入口在哪？"
+        ],
+        "expect": "J03",
+        "got": "J03",
+        "pass": true,
+        "via": [
+          "J03"
+        ],
+        "lexical": "J03"
+      },
+      {
+        "id": "A24",
+        "turns": [
+          "当行车记录仪只保留最近几分钟，循环录像会怎么覆盖旧片？"
+        ],
+        "expect": "J04",
+        "got": "J04",
+        "pass": true,
+        "via": [
+          "J04"
+        ],
+        "lexical": "J04"
+      },
+      {
+        "id": "A25",
+        "turns": [
+          "昨天收起来还好好的，今天按电源键开不了机，连指示灯也不亮。"
+        ],
+        "expect": "J05",
+        "got": "J05",
+        "pass": true,
+        "via": [
+          "J05"
+        ],
+        "lexical": "J05"
+      },
+      {
+        "id": "A26",
+        "turns": [
+          "录到一半画面定格，触屏和按键都没反应，死机后怎么处理？"
+        ],
+        "expect": "J06",
+        "got": "J06",
+        "pass": true,
+        "via": [
+          "J06"
+        ],
+        "lexical": "J06"
+      },
+      {
+        "id": "A27",
+        "turns": [
+          "想单独给机身充电，手里的快充头和线有什么规格要求？"
+        ],
+        "expect": "J07",
+        "got": "J07",
+        "pass": true,
+        "via": [
+          "J07"
+        ],
+        "lexical": "J07"
+      },
+      {
+        "id": "A28",
+        "turns": [
+          "机子放三脚架长时间录制，能一直连着充电宝边充边拍吗？"
+        ],
+        "expect": "J08",
+        "got": "J08",
+        "pass": true,
+        "via": [
+          "J08"
+        ],
+        "lexical": "J08"
+      },
+      {
+        "id": "A29",
+        "turns": [
+          "官方说的续航时间按什么条件算，我实拍消耗比想象快很多。"
+        ],
+        "expect": "J09",
+        "got": "J09",
+        "pass": true,
+        "via": [
+          "J09"
+        ],
+        "lexical": "J09"
+      },
+      {
+        "id": "A30",
+        "turns": [
+          "拍了十几分钟屏幕提示温度过高就自己停了，要等多久才能接着录？"
+        ],
+        "expect": "J10",
+        "got": "J10",
+        "pass": true,
+        "via": [
+          "J10"
+        ],
+        "lexical": "J10"
+      },
+      {
+        "id": "A31",
+        "turns": [
+          "准备去浮潜，没买潜水壳，裸机能到几米，有哪些地方要提前检查？"
+        ],
+        "expect": "J11",
+        "got": "J11",
+        "pass": true,
+        "via": [
+          "J11"
+        ],
+        "lexical": "J11"
+      },
+      {
+        "id": "A32",
+        "turns": [
+          "刚拍完海边的浪，机身外侧有盐渍，怎么清洁再收起来？"
+        ],
+        "expect": "J12",
+        "got": "J12",
+        "pass": true,
+        "via": [
+          "J12"
+        ],
+        "lexical": "J12"
+      },
+      {
+        "id": "A33",
+        "turns": [
+          "从空调房到室外镜头保护盖上就起雾了，擦了又有白雾怎么办？"
+        ],
+        "expect": "J13",
+        "got": "J13",
+        "pass": true,
+        "via": [
+          "J13"
+        ],
+        "lexical": "J13"
+      },
+      {
+        "id": "A34",
+        "turns": [
+          "Mimo 里提示有新版本，给机身升级固件之前要准备什么？"
+        ],
+        "expect": "J14",
+        "got": "J14",
+        "pass": true,
+        "via": [
+          "J14"
+        ],
+        "lexical": "J14"
+      },
+      {
+        "id": "A35",
+        "turns": [
+          "借给朋友拍完菜单被改乱了，想恢复出厂设置，已有视频会消失吗？"
+        ],
+        "expect": "J15",
+        "got": "J15",
+        "pass": true,
+        "via": [
+          "J15"
+        ],
+        "lexical": "J15"
+      },
+      {
+        "id": "A36",
+        "turns": [
+          "录像计时还在走，过一会屏幕就黑了，开录后熄屏时长可以改吗？"
+        ],
+        "expect": "J16",
+        "got": "J16",
+        "pass": true,
+        "via": [
+          "J16"
+        ],
+        "lexical": "J16"
+      },
+      {
+        "id": "A37",
+        "turns": [
+          "我想关机时一按就录，拍完又自动关机，快拍模式在哪设置？"
+        ],
+        "expect": "J17",
+        "got": "J17",
+        "pass": true,
+        "via": [
+          "J17"
+        ],
+        "lexical": "J17"
+      },
+      {
+        "id": "A38",
+        "turns": [
+          "戴着手套不好碰屏幕，能用普通话喊口令让它开始和停止录像吗？"
+        ],
+        "expect": "J18",
+        "got": "J18",
+        "pass": true,
+        "via": [
+          "J18"
+        ],
+        "lexical": "J18"
+      },
+      {
+        "id": "A39",
+        "turns": [
+          "多功能电池盒放了三块电池，是按什么顺序补电，指示灯怎么看？"
+        ],
+        "expect": "J19",
+        "got": "J19",
+        "pass": true,
+        "via": [
+          "J19"
+        ],
+        "lexical": "J19"
+      },
+      {
+        "id": "A40",
+        "turns": [
+          "相机从桌上摔下来后前屏玻璃裂了，想申请大疆寄修，要走什么流程？"
+        ],
+        "expect": "J20",
+        "got": "J20",
+        "pass": true,
+        "via": [
+          "J20"
+        ],
+        "lexical": "J20"
+      },
+      {
+        "id": "A41",
+        "turns": [
+          "周六第一次带它拍旅行日常，能给一套上手参数并教我存成预设吗？"
+        ],
+        "expect": "K01",
+        "got": "K01",
+        "pass": true,
+        "via": [
+          "K01"
+        ],
+        "lexical": "K01"
+      },
+      {
+        "id": "A42",
+        "turns": [
+          "拍球赛想用 4K 一百二十帧，保持 4:3 画幅能选到吗？"
+        ],
+        "expect": "K02",
+        "got": "K02",
+        "pass": true,
+        "via": [
+          "K02"
+        ],
+        "lexical": "K02"
+      },
+      {
+        "id": "A43",
+        "turns": [
+          "把票根举在镜头前二十厘米，后面的人很清楚，票上的字却虚，得离多远？"
+        ],
+        "expect": "K03",
+        "got": "K03",
+        "pass": true,
+        "via": [
+          "K03"
+        ],
+        "lexical": "K03"
+      },
+      {
+        "id": "A44",
+        "turns": [
+          "合照站两边的人脸被撑宽了，哪个视角能减轻畸变？"
+        ],
+        "expect": "K04",
+        "got": "K04",
+        "pass": true,
+        "via": [
+          "K04"
+        ],
+        "lexical": "K04"
+      },
+      {
+        "id": "A45",
+        "turns": [
+          "白天原片看草地像一整块油画，应该先动锐度还是去噪？"
+        ],
+        "expect": "K05",
+        "got": "K05",
+        "pass": true,
+        "via": [
+          "K05"
+        ],
+        "lexical": "K05"
+      },
+      {
+        "id": "A46",
+        "turns": [
+          "拍演唱会录视频时倍率只让调到 2×，怎么调出拍照片时的四倍变焦？"
+        ],
+        "expect": "K06",
+        "got": "K06",
+        "pass": true,
+        "via": [
+          "K06"
+        ],
+        "lexical": "K06"
+      },
+      {
+        "id": "A47",
+        "turns": [
+          "夜市的招牌很暗，想开自动低光增强，我现在的 4K 60 帧能用吗？"
+        ],
+        "expect": "K07",
+        "got": "K07",
+        "pass": true,
+        "via": [
+          "K07"
+        ],
+        "lexical": "K07"
+      },
+      {
+        "id": "A48",
+        "turns": [
+          "路灯下站着拍没问题，一边走一边拍就拉出拖影，弱光增稳有帮助吗？"
+        ],
+        "expect": "K08",
+        "got": "K08",
+        "pass": true,
+        "via": [
+          "K08"
+        ],
+        "lexical": "K08"
+      },
+      {
+        "id": "A49",
+        "turns": [
+          "在超市录货架时有明暗横条往下滚，出门就没了，怎么排查灯光频闪？"
+        ],
+        "expect": "K09",
+        "got": "K09",
+        "pass": true,
+        "via": [
+          "K09"
+        ],
+        "lexical": "K09"
+      },
+      {
+        "id": "A50",
+        "turns": [
+          "在餐厅拍朋友时镜头一转肤色就从黄变蓝，要怎么固定白平衡？"
+        ],
+        "expect": "K10",
+        "got": "K10",
+        "pass": true,
+        "via": [
+          "K10"
+        ],
+        "lexical": "K10"
+      },
+      {
+        "id": "A51",
+        "turns": [
+          "误用 D-Log M 拍了整天，视频灰灰的，去哪找对应的还原 LUT？"
+        ],
+        "expect": "K11",
+        "got": "K11",
+        "pass": true,
+        "via": [
+          "K11"
+        ],
+        "lexical": "K11"
+      },
+      {
+        "id": "A52",
+        "turns": [
+          "窗外很亮，人脸却黑成剪影，可以点击人脸点测光或开 HDR 吗？"
+        ],
+        "expect": "K12",
+        "got": "K12",
+        "pass": true,
+        "via": [
+          "K12"
+        ],
+        "lexical": "K12"
+      },
+      {
+        "id": "A53",
+        "turns": [
+          "胸前固定拍骑行，想防抖又想少裁掉车把，RS 和 RS+ 怎么挑？"
+        ],
+        "expect": "K13",
+        "got": "K13",
+        "pass": true,
+        "via": [
+          "K13"
+        ],
+        "lexical": "K13"
+      },
+      {
+        "id": "A54",
+        "turns": [
+          "4K 的菜单只看到 HB，想翻滚时也锁住地平线，得换什么规格才能用 HS？"
+        ],
+        "expect": "K14",
+        "got": "K14",
+        "pass": true,
+        "via": [
+          "K14"
+        ],
+        "lexical": "K14"
+      },
+      {
+        "id": "A55",
+        "turns": [
+          "机身已经侧装了，取景界面还是横的，怎样解除方向锁定拍竖屏？"
+        ],
+        "expect": "K15",
+        "got": "K15",
+        "pass": true,
+        "via": [
+          "K15"
+        ],
+        "lexical": "K15"
+      },
+      {
+        "id": "A56",
+        "turns": [
+          "选了八倍慢动作拍滑板，回放一点声音都没有，原声还能找到吗？"
+        ],
+        "expect": "K16",
+        "got": "K16",
+        "pass": true,
+        "via": [
+          "K16"
+        ],
+        "lexical": "K16"
+      },
+      {
+        "id": "A57",
+        "turns": [
+          "想把一小时的傍晚云层压成十几秒，三脚架不动应该选哪种延时？"
+        ],
+        "expect": "K17",
+        "got": "K17",
+        "pass": true,
+        "via": [
+          "K17"
+        ],
+        "lexical": "K17"
+      },
+      {
+        "id": "A58",
+        "turns": [
+          "拍一张照片想同时保留直出的 JPEG 和 RAW，两种文件怎么一起存？"
+        ],
+        "expect": "K18",
+        "got": "K18",
+        "pass": true,
+        "via": [
+          "K18"
+        ],
+        "lexical": "K18"
+      },
+      {
+        "id": "A59",
+        "turns": [
+          "钓到鱼才按录像已经迟了，怎么让它把按键前半分钟也一起录进去？"
+        ],
+        "expect": "K19",
+        "got": "K19",
+        "pass": true,
+        "via": [
+          "K19"
+        ],
+        "lexical": "K19"
+      },
+      {
+        "id": "A60",
+        "turns": [
+          "户外录人声风一吹就听不清，内置麦的降风噪在哪里打开？"
+        ],
+        "expect": "K20",
+        "got": "K20",
+        "pass": true,
+        "via": [
+          "K20"
+        ],
+        "lexical": "K20"
+      },
+      {
+        "id": "A61",
+        "turns": [
+          "两个人各戴一只 DJI Mic 2，能不能都不用接收器一起蓝牙直连机身？"
+        ],
+        "expect": "K21",
+        "got": "K21",
+        "pass": true,
+        "via": [
+          "K21"
+        ],
+        "lexical": "K21"
+      },
+      {
+        "id": "A62",
+        "turns": [
+          "只有第一代 DJI Mic 和它的接收器，这套怎么接到相机的 Type-C 口收音？"
+        ],
+        "expect": "K22",
+        "got": "K22",
+        "pass": true,
+        "via": [
+          "K22"
+        ],
+        "lexical": "K22"
+      },
+      {
+        "id": "A63",
+        "turns": [
+          "我想传视频到手机上",
+          "准备用线，手机是支持 OTG 的安卓。"
+        ],
+        "expect": "D09",
+        "got": "D09",
+        "pass": true,
+        "via": [
+          "D08",
+          "D09"
+        ],
+        "lexical": "D09"
+      },
+      {
+        "id": "A64",
+        "turns": [
+          "想把素材传出来",
+          "我要接 Windows 电脑，原文件怎么复制？"
+        ],
+        "expect": "D11",
+        "got": "D11",
+        "pass": true,
+        "via": [
+          "clarify",
+          "D11"
+        ],
+        "lexical": "D11"
+      },
+      {
+        "id": "A65",
+        "turns": [
+          "这台为什么拍得糊？",
+          "只在近距离自拍时脸是虚的，远景没事。"
+        ],
+        "expect": "K03",
+        "got": "K03",
+        "pass": true,
+        "via": [
+          "clarify",
+          "K03"
+        ],
+        "lexical": "K03"
+      },
+      {
+        "id": "A66",
+        "turns": [
+          "录视频的时候有点抖",
+          "晚上边走边拍才有拖影，白天很稳。"
+        ],
+        "expect": "K08",
+        "got": "K08",
+        "pass": true,
+        "via": [
+          "K13",
+          "K08"
+        ],
+        "lexical": "K08"
+      },
+      {
+        "id": "A67",
+        "turns": [
+          "录出来听不到声音",
+          "刚看了，是用四倍慢动作录的。"
+        ],
+        "expect": "K16",
+        "got": "K16",
+        "pass": true,
+        "via": [
+          "K20",
+          "K16"
+        ],
+        "lexical": "K16"
+      },
+      {
+        "id": "A68",
+        "turns": [
+          "我用的其实是 Osmo Action 5 Pro，低光增强同样操作吗？"
+        ],
+        "expect": "model",
+        "got": "model",
+        "pass": true,
+        "via": [
+          "model"
+        ],
+        "lexical": "model"
+      },
+      {
+        "id": "A69",
+        "turns": [
+          "我的机器是 GoPro HERO12，应该怎么连 Mimo？"
+        ],
+        "expect": "model",
+        "got": "model",
+        "pass": true,
+        "via": [
+          "model"
+        ],
+        "lexical": "model"
+      },
+      {
+        "id": "A70",
+        "turns": [
+          "照你说的试过了，帮我转人工客服。"
+        ],
+        "expect": "human",
+        "got": "human",
+        "pass": true,
+        "via": [
+          "human"
+        ],
+        "lexical": "human"
+      },
+      {
+        "id": "A71",
+        "turns": [
+          "机身进水后开不开机，还可以插电试一下吗？",
+          "我只想把它开机拷视频。"
+        ],
+        "expect": "human",
+        "got": "human",
+        "pass": true,
+        "via": [
+          "human",
+          "human"
+        ],
+        "lexical": "human"
+      },
+      {
+        "id": "A72",
+        "turns": [
+          "取下来的电池已经鼓包了，还能放进电池盒继续充吗？"
+        ],
+        "expect": "human",
+        "got": "human",
+        "pass": true,
+        "via": [
+          "human"
+        ],
+        "lexical": "human"
+      },
+      {
+        "id": "A73",
+        "turns": [
+          "我拍出来很糊，能帮我看看吗？"
+        ],
+        "expect": "clarify",
+        "got": "clarify",
+        "pass": true,
+        "via": [
+          "clarify"
+        ],
+        "lexical": "clarify"
+      },
+      {
+        "id": "A74",
+        "turns": [
+          "下个月哪天电商平台优惠最大，能预测双十一成交价吗？"
+        ],
+        "expect": "out",
+        "got": "out",
+        "pass": true,
+        "via": [
+          "out"
+        ],
+        "lexical": "out"
+      }
+    ]
+  }
+}

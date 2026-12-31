@@ -1,0 +1,3406 @@
+[
+  {
+    "id": "D01",
+    "title": "新机怎么激活，能先试拍几次？",
+    "scope": "Osmo Action 4 · 首次开机与跳过激活",
+    "queries": [
+      "新买的 Action 4 怎么激活",
+      "新机开机后让我扫码是要干嘛",
+      "不激活能先用几回",
+      "跳过激活的五次是怎么算的",
+      "试用次数用完了怎么办",
+      "第一次开机必须连手机吗",
+      "激活入口在哪儿",
+      "还能跳过激活继续拍吗"
+    ],
+    "keywords": [
+      "激活",
+      "新机",
+      "首次开机",
+      "扫码",
+      "试用次数",
+      "跳过",
+      "体验结束",
+      "DJI Mimo"
+    ],
+    "answer": "Action 4 通过 DJI Mimo 激活。未激活时有 5 次体验机会，按开关机次数计算。次数用完或要连接手机使用时，请完成激活。",
+    "steps": [
+      "长按机身左侧的快速切换键开机。手机安装 DJI Mimo，打开 Wi-Fi 和蓝牙。",
+      "打开 DJI Mimo，点首页左上角的设备或相机图标，选中自己的 Osmo Action 4。",
+      "按照手机和相机上的提示完成连接与激活。若还没搜到设备，先排查无线连接。"
+    ],
+    "check": "重新进入设备界面，核对是否还提示激活。若已连上但激活报错，记录错误提示并联系大疆支持，无需向本助手提供账号或验证码。",
+    "sources": [
+      {
+        "title": "Osmo Action 4 新手快速攻略",
+        "url": "https://repair.dji.com/help/content?customId=01700008145&documentType=&lang=zh-CN&paperDocType=ARTICLE&re=CN&spaceId=17",
+        "section": "开箱激活 → 产品激活与连接手机"
+      },
+      {
+        "title": "Osmo 系列产品激活操作指南",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006759&lang=zh-CN&re=CN&spaceId=34",
+        "section": "Osmo Action 系列 · 试用次数的计算方式"
+      },
+      {
+        "title": "Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 10 页 · 激活"
+      }
+    ]
+  },
+  {
+    "id": "D02",
+    "title": "手机该装哪个 App，在哪里下载？",
+    "scope": "Osmo Action 4 · iOS、Android 与鸿蒙设备的应用选择",
+    "queries": [
+      "大疆 Action 4 要下哪个软件",
+      "苹果手机怎么下载 Mimo",
+      "安卓应用市场搜不到 DJI Mimo",
+      "华为鸿蒙有适配的大疆相机 App 吗",
+      "手机装不上 Mimo 怎么看兼容性",
+      "遥控运动相机是装 DJI Fly 吗",
+      "Mimo 安装包官网在哪",
+      "我的手机型号支持 Mimo 吗"
+    ],
+    "keywords": [
+      "大疆软件",
+      "DJI Mimo",
+      "下载中心",
+      "安装包",
+      "装不上",
+      "应用商店",
+      "鸿蒙",
+      "兼容列表",
+      "DJI Fly"
+    ],
+    "answer": "控制 Action 4 使用 DJI Mimo。大疆的兼容列表列出了 iOS、Android 和鸿蒙版对 Action 4 的支持，安装前还要核对具体手机和系统版本。",
+    "steps": [
+      "通过相机上的二维码或大疆下载中心进入 DJI Mimo 页面，选择与系统对应的官方版本。鸿蒙用户可在华为应用市场搜索 DJI Mimo。",
+      "在官方手机兼容列表中查看系统要求和机型。机型未列出时，请向大疆确认适配情况。",
+      "安装后打开 App，确认首页能看到设备入口。不要从陌生网盘获取安装包。"
+    ],
+    "check": "如果无法安装，请记录手机型号、系统版本和安装报错，核对下载页的要求。若已装好但找不到相机，排查手机连接权限。",
+    "sources": [
+      {
+        "title": "DJI Mimo App 手机兼容列表",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006738&lang=zh-CN&re=CN&spaceId=34",
+        "section": "App 下载说明、Android 及 iOS 适用产品、鸿蒙版适用产品、支持机型列表"
+      },
+      {
+        "title": "DJI 下载中心 · DJI Mimo",
+        "url": "https://www.dji.com/cn/downloads/djiapp/dji-mimo",
+        "section": "官方 App 下载入口"
+      },
+      {
+        "title": "Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 22 页 · 下载 DJI Mimo App"
+      }
+    ]
+  },
+  {
+    "id": "D03",
+    "title": "手机怎么连相机、看取景和遥控拍摄？",
+    "scope": "Osmo Action 4 · 手机无线配对与实时控制",
+    "queries": [
+      "相机怎么连接手机",
+      "第一次怎么配对 DJI Mimo",
+      "我能用手机遥控拍照吗",
+      "想把手机当相机的监视器",
+      "是不是只打开蓝牙就能取景",
+      "怎样在手机上看实时画面",
+      "换手机后怎么重新连相机",
+      "Mimo 在哪儿添加设备"
+    ],
+    "keywords": [
+      "连接手机",
+      "无线配对",
+      "蓝牙",
+      "Wi-Fi",
+      "取景",
+      "遥控拍摄",
+      "手机当监视器",
+      "设备入口"
+    ],
+    "answer": "手机需同时开启 Wi-Fi 和蓝牙，再从 DJI Mimo 的设备入口连接相机。连接后可以在手机上取景、调整设置和控制拍摄。",
+    "steps": [
+      "开启 Action 4，暂时断开手机与其他相机的连接。打开手机 Wi-Fi 和蓝牙。",
+      "进入 DJI Mimo 首页，点击设备或相机图标，选择自己的 Osmo Action 4，按双方提示确认。新机遇到激活提示时先完成激活。",
+      "进入相机界面，观察取景画面是否跟随机身移动，再选需要的拍摄模式。"
+    ],
+    "check": "若 App 一直显示未连接，检查手机 Wi-Fi 列表中能否看到相机名称。若已经连接但画面黑屏或卡顿，请排查图传。",
+    "sources": [
+      {
+        "title": "Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 22–25 页 · 连接 DJI Mimo、主页和相机界面"
+      },
+      {
+        "title": "Osmo Action 系列无法连接 DJI Mimo App",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400007646&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "解决方案第 3 项 · 手机 Wi-Fi 与蓝牙设置"
+      }
+    ]
+  },
+  {
+    "id": "D04",
+    "title": "Mimo 连不上或刚连上就断开",
+    "scope": "Osmo Action 4 · 手机权限、Wi-Fi 自动切换与连接失败",
+    "queries": [
+      "我的相机连不上手机",
+      "大疆 Mimo 一直提示连接失败",
+      "WiFi 能看到相机就是连不上",
+      "刚配对手机又断开了",
+      "安卓连相机权限要开哪些",
+      "连相机总自动跳回家里 WiFi",
+      "蓝牙明明开了 App 还是找不到设备",
+      "Mimo 是不是还要开定位"
+    ],
+    "keywords": [
+      "连不上手机",
+      "连接失败",
+      "掉线",
+      "断连",
+      "权限",
+      "定位",
+      "GPS",
+      "WLAN 助理",
+      "自动切网"
+    ],
+    "answer": "先检查手机连接权限和自动切网功能。若手机系统能看到相机 Wi-Fi，可以直接从系统连接，再回到 Mimo。",
+    "steps": [
+      "重启相机，确认使用新版 DJI Mimo。打开手机 Wi-Fi 与蓝牙，断开其他设备。",
+      "在手机设置里检查 Mimo 的相关授权和定位权限。若系统有 WLAN+ 或 WLAN 助理，可暂时关闭自动切网后重试。",
+      "在手机 Wi-Fi 列表查找相机。看得到时，在机身「系统设置 → 无线连接 → 无线信息」核对名称和密码，手动连接后回到 Mimo 的设备入口。看不到时再查频段。"
+    ],
+    "check": "用另一台兼容手机交叉测试。若仅一台手机失败，重启该手机后再试。若多台均无法连接，向大疆提供机型和错误提示。",
+    "sources": [
+      {
+        "title": "Osmo Action 系列无法连接 DJI Mimo App",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400007646&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "问题描述、解决方案第 2–5 项 · 权限、手动连接与换机测试"
+      },
+      {
+        "title": "DJI Mimo App 手机兼容列表",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006738&lang=zh-CN&re=CN&spaceId=34",
+        "section": "支持机型列表"
+      }
+    ]
+  },
+  {
+    "id": "D05",
+    "title": "手机的 Wi-Fi 列表搜不到相机",
+    "scope": "Osmo Action 4 · 手机系统和 App 都找不到设备信号",
+    "queries": [
+      "手机 WiFi 列表没有我的 Action 4",
+      "完全搜不到相机热点怎么办",
+      "相机 WiFi 频段在哪里切换",
+      "2.4G 和 5.8G 怎么换",
+      "换了手机也搜不到设备信号",
+      "手机系统里也没有相机 Wi-Fi 名称",
+      "相机开机了无线信号还是找不到",
+      "大疆热点不显示怎么排查"
+    ],
+    "keywords": [
+      "搜不到热点",
+      "找不到 Wi-Fi",
+      "无线信号",
+      "Wi-Fi 频段",
+      "2.4GHz",
+      "5.8GHz",
+      "切换频段"
+    ],
+    "answer": "先核对相机的实际 Wi-Fi 名称。手机系统也搜不到时，可尝试切换相机支持的 Wi-Fi 频段。",
+    "steps": [
+      "开机后从屏幕顶部下滑，进入「系统设置 → 无线连接 → 无线信息」，核对自己的相机名称。",
+      "确认手机 Wi-Fi、蓝牙和 Mimo 所需权限已开启。在相机「系统设置 → 无线连接 → Wi-Fi 频段」中选另一个可用频段，再刷新手机的 Wi-Fi 列表。",
+      "若能搜到，按机身显示的信息连接并回到 Mimo。若仍搜不到，换一台兼容手机验证。"
+    ],
+    "check": "如果多台手机均搜不到信号，记录试过的频段和手机型号，联系大疆检测。若相机名称已经出现但连接被拒绝，转查密码和连接授权。",
+    "sources": [
+      {
+        "title": "Osmo Action 系列无法连接 DJI Mimo App",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400007646&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "解决方案第 4、5 项 · 切换 Wi-Fi 频段与换机测试"
+      },
+      {
+        "title": "DJI Mimo 相册与相机或电脑的素材数量不一致",
+        "url": "https://repair.dji.com/help/content?customId=01700043675&documentType=&lang=zh-CN&paperDocType=FAQ&re=CN&spaceId=17",
+        "section": "解决方案第 4 项 · 频段切换示例"
+      }
+    ]
+  },
+  {
+    "id": "D06",
+    "title": "Wi-Fi 密码在哪看，怎样重置连接？",
+    "scope": "Osmo Action 4 · 查无线信息、手动连接或重置配对记录",
+    "queries": [
+      "相机 WiFi 密码在哪里看",
+      "忘了热点密码怎么办",
+      "手机说大疆密码错误",
+      "Mimo 找不到但系统能搜到，怎么手动连接",
+      "我想改回相机初始密码",
+      "如何重置无线连接",
+      "好多台相机怎么分辨哪个 Wi-Fi 是我的",
+      "重置连接会影响配对吗"
+    ],
+    "keywords": [
+      "Wi-Fi 密码",
+      "忘记密码",
+      "无线信息",
+      "Wi-Fi 名称",
+      "重置连接",
+      "密码错误",
+      "手动连接"
+    ],
+    "answer": "在相机的「无线信息」里查看当前名称和密码。若确实需要重置，请注意这会重置所有连接和 Wi-Fi 密码。",
+    "steps": [
+      "从相机拍摄页顶部下滑，进入「系统设置 → 无线连接 → 无线信息」。在手机系统里选相同名称，输入机身显示的密码后返回 Mimo。",
+      "若密码仍报错且权限已检查，确认愿意重新配对后，在「无线连接 → 重置连接」中选择「重置」。",
+      "重新打开 DJI Mimo 的设备入口，选择自己的相机并重新配对。若需手动连接，再次查看机身显示的无线信息。"
+    ],
+    "check": "确认 Mimo 能进入取景页。请勿把 Wi-Fi 密码或包含密码的截图发到对话中。",
+    "sources": [
+      {
+        "title": "Osmo Action 系列无法连接 DJI Mimo App",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400007646&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "解决方案第 4 项 · 无线信息、手动连接及重置路径"
+      },
+      {
+        "title": "Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 22 页 · 连接 DJI Mimo 及重置范围"
+      }
+    ]
+  },
+  {
+    "id": "D07",
+    "title": "相机正常，手机取景却黑屏或卡顿",
+    "scope": "Osmo Action 4 · 已连接 DJI Mimo，仅手机实时图传异常",
+    "queries": [
+      "相机上看着正常，Mimo 图传黑屏",
+      "手机取景一卡一卡的",
+      "手机画面花了但机身画面没问题",
+      "App 已连接却没有实时画面",
+      "看直播取景器时手机图传很卡",
+      "DJI Mimo 的软件解码在哪里开",
+      "预览画面发黑，拍出来是正常的",
+      "相机连接上了但手机预览一直掉帧"
+    ],
+    "keywords": [
+      "图传",
+      "取景黑屏",
+      "手机花屏",
+      "预览卡顿",
+      "软件解码",
+      "手机发热",
+      "实时监看"
+    ],
+    "answer": "先区分手机图传和本地成片。若机身画面正常，只有 Mimo 的实时画面异常，可先尝试软件解码并检查手机状态。",
+    "steps": [
+      "在 Mimo「设置 → 通用 → 关于界面」里查看软件解码开关，若当前版本有该入口，尝试开启。",
+      "如手机明显发热，先断开连接，息屏并放在阴凉通风处，待温度恢复后再试。检查手机可用空间，重启手机和相机再连接。",
+      "换一台兼容手机看实时取景，并对照机身回放。若只有拷贝后的文件打不开，请按视频播放兼容性排查。"
+    ],
+    "check": "如果多台手机都出现同样的图传问题，或相机自身屏幕也异常，记录两端的表现，联系大疆支持。",
+    "sources": [
+      {
+        "title": "Osmo Action 系列图传黑屏、花屏、卡顿",
+        "url": "https://support.dji.com/help/content?customId=01700006478&documentType=&lang=zh-CN&paperDocType=ARTICLE&re=CN&spaceId=17",
+        "section": "连接 DJI Mimo App 后出现的图传问题 · 性能、手机空间与硬件排查"
+      },
+      {
+        "title": "DJI Mimo App 手机兼容列表",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006738&lang=zh-CN&re=CN&spaceId=34",
+        "section": "支持机型列表"
+      }
+    ]
+  },
+  {
+    "id": "D08",
+    "title": "相机视频怎样通过 Mimo 下载到手机？",
+    "scope": "Osmo Action 4 · 无线下载照片和视频，含后台下载",
+    "queries": [
+      "怎么把片子无线传到手机里",
+      "Mimo 里怎么看得到却没保存到手机",
+      "照片视频用 App 怎么批量下载",
+      "不用线怎么把相机里的视频导到手机",
+      "切后台下载为什么停了",
+      "Mimo 传视频时可以锁屏吗",
+      "手机连上相机后怎么导出素材",
+      "Mimo 下载到本地的入口在哪"
+    ],
+    "keywords": [
+      "相册下载",
+      "传到手机",
+      "手机相册",
+      "保存视频",
+      "批量下载",
+      "多选",
+      "切后台",
+      "锁屏下载",
+      "后台下载"
+    ],
+    "answer": "在 DJI Mimo 的相机回放中选中素材，点「下载」。即使能在 App 里预览相机素材，也要确认手机本地已有副本。",
+    "steps": [
+      "通过 Mimo 连接相机，打开相机界面的回放，或从首页相册进入设备素材。",
+      "先点开一条素材并下载。若当前缩略图界面有「选择」和下载图标，可多选后下载。没有该入口时，逐条保存或用数据线复制。",
+      "下载时保持手机亮屏。Mimo 的后台下载受手机系统限制，若切换应用后暂停，请回到前台完成。"
+    ],
+    "check": "断开相机后，从手机本地相册核对下载数量并播放。若相机回放有内容但 Mimo 一直转圈，请先备份原片，再排查相册加载。",
+    "sources": [
+      {
+        "title": "Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 20、23 页 · 传输媒体文件到手机、相册"
+      },
+      {
+        "title": "Osmo 系列产品素材导出指南",
+        "url": "https://support.dji.com/help/content?customId=01700006849&documentType=&lang=zh-CN&paperDocType=ARTICLE&re=CN&spaceId=17",
+        "section": "Osmo Action 系列 → 导出至手机，界面以实机为准"
+      },
+      {
+        "title": "DJI Mimo 功能介绍",
+        "url": "https://www.dji.com/cn/mimo",
+        "section": "后台下载与手机系统限制"
+      }
+    ]
+  },
+  {
+    "id": "D09",
+    "title": "安卓手机插线传片，用哪个模式？",
+    "scope": "Osmo Action 4 · 安卓 OTG 有线连接与文件读取",
+    "queries": [
+      "安卓手机怎么用线传片",
+      "安卓插线传片要选什么模式",
+      "小米 OTG 怎么读取相机里的视频",
+      "华为手机插数据线后去哪里找照片",
+      "安卓和相机接上后只充电",
+      "安卓手机不用 App 能拷片吗",
+      "手机文件管理里没显示 OTG 设备",
+      "安卓用双头 Type-C 连接 Action 4 有线导出"
+    ],
+    "keywords": [
+      "安卓插线",
+      "Android",
+      "OTG 有线连接",
+      "手机文件管理",
+      "Type-C",
+      "USB-C",
+      "Linux U 盘",
+      "读取相机"
+    ],
+    "answer": "Action 4 的安卓有线传片用「OTG 有线连接」。手机需支持 OTG，数据线需能传文件。此路径用于访问素材。",
+    "steps": [
+      "从相机屏幕顶部下滑，进入「系统设置 → OTG 有线连接」。用随附的 USB-C 对 USB-C 数据线连接手机。",
+      "按手机提示选择「文件传输」或「查看」，进入系统相册或文件管理，在外接存储的 DCIM 文件夹中复制原片。各手机显示的卷名可能不同。",
+      "若只充电，确认手机支持 OTG、两端接口和线材能传数据，且相机能读取原片。重新选 OTG 后再接线，必要时换一台支持 OTG 的手机对照。"
+    ],
+    "check": "断开连接后试播手机本地的副本。若仍无法识别，记录手机与系统版本、相机固件和操作过程，请大疆协助。",
+    "sources": [
+      {
+        "title": "Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 20 页 · 通过 OTG 有线连接"
+      },
+      {
+        "title": "Osmo 系列产品如何使用 OTG 功能连接手机",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400007307&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "适用产品、Android 设备连接方式、素材位置与常见问题"
+      }
+    ]
+  },
+  {
+    "id": "D10",
+    "title": "iPhone 或 iPad 怎样有线导出？",
+    "scope": "Osmo Action 4 · 苹果 USB-C、Lightning 与配件耗电提示",
+    "queries": [
+      "苹果手机插线怎么把相机视频拷出来",
+      "iPhone 15 提示此配件耗电量太大怎么办",
+      "iPad 接相机以后素材在哪里",
+      "苹果用 Lightning 接口需要什么转接头",
+      "苹果手机可以用双头 Type-C 传片吗",
+      "iPhone 用 OTG 看不到 DCIM",
+      "苹果接上数据线提示无法使用配件",
+      "旧款 iPhone 用转换器为什么读不到相机"
+    ],
+    "keywords": [
+      "iPhone",
+      "iPad",
+      "苹果有线",
+      "OTG",
+      "Lightning",
+      "闪电转 USB 3",
+      "配件耗电量太大",
+      "Untitled",
+      "文件 App"
+    ],
+    "answer": "先看接口。USB-C 机型可用双头 USB-C 数据线，Lightning 机型按大疆指引使用苹果闪电转 USB 3 相机转换器并给转换器供电。",
+    "steps": [
+      "在相机「系统设置」中先选「OTG 有线连接」。USB-C 机型再直连手机，iPhone 15 若提示配件耗电量太大，请按这个顺序重试。",
+      "若是 Lightning，先让转换器接上电源，并将开好 OTG 的相机接到转换器，最后再把转换器接到手机。",
+      "从苹果「文件」App 找到外接存储并打开 DCIM，官方示例卷名为 Untitled。选中素材复制到本地。"
+    ],
+    "check": "断开设备后检查本地文件。DJI Mimo 内的有线下载与系统文件读取入口不同，前者请核对官方列出的 USB-C iPhone 或 iPad 条件。",
+    "sources": [
+      {
+        "title": "Osmo 系列产品如何使用 OTG 功能连接手机",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400007307&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "iOS 设备 · 两种接口、连接顺序、文件位置与配件提示"
+      },
+      {
+        "title": "DJI Mimo 有线连接与素材导出",
+        "url": "https://repair.dji.com/help/content?customId=01700043547&documentType=&lang=zh-CN&paperDocType=ARTICLE&re=CN&spaceId=17",
+        "section": "有线连接功能 · Type-C 的 iPhone 和 iPad 条件"
+      }
+    ]
+  },
+  {
+    "id": "D11",
+    "title": "把原片拷到 Windows 或 Mac",
+    "scope": "Osmo Action 4 · 连接电脑、定位文件夹和备份原片",
+    "queries": [
+      "相机视频怎么导到电脑",
+      "Mac 上原片在哪个文件夹",
+      "Windows 用数据线拷贝照片怎么选",
+      "相机接电脑要选文件传输还是网络摄像头",
+      "怎么把原始 MP4 复制到笔记本",
+      "电脑上的 DCIM 目录在哪",
+      "给电脑传片时还能继续拍吗",
+      "可以直接用读卡器导出到电脑吗"
+    ],
+    "keywords": [
+      "导出电脑",
+      "拷原片",
+      "电脑传输",
+      "文件传输 USB",
+      "Windows",
+      "Mac",
+      "访达",
+      "DCIM",
+      "DJI 001",
+      "读卡器"
+    ],
+    "answer": "相机开机后用 USB-C 数据线连接电脑，在机身选择「文件传输」或「文件传输：USB」。传输期间相机无法拍摄。",
+    "steps": [
+      "优先使用随附的数据线。若 Mac 提示允许配件连接，确认是自己的相机后允许。",
+      "在 Windows「此电脑」或 Mac 桌面、访达中找到相机磁盘，进入 DCIM 下的拍摄目录。官方示例为 DJI 001，实际目录名以卡内显示为准。",
+      "复制需要的文件到电脑本地。若中途断开，重新连接并核对副本。也可先关机取卡，用读卡器导出。"
+    ],
+    "check": "在电脑上播放复制的 MP4，核对时长与文件数，保留原卡。如果电脑没有出现相机磁盘，再排查 USB 识别。",
+    "sources": [
+      {
+        "title": "Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 20 页 · 传输媒体文件到电脑"
+      },
+      {
+        "title": "Osmo 系列产品素材导出指南",
+        "url": "https://support.dji.com/help/content?customId=01700006849&documentType=&lang=zh-CN&paperDocType=ARTICLE&re=CN&spaceId=17",
+        "section": "Osmo Action 系列 → 导出至电脑 · Windows、Mac 及读卡器"
+      }
+    ]
+  },
+  {
+    "id": "D12",
+    "title": "插电脑只充电，找不到相机磁盘",
+    "scope": "Osmo Action 4 · 电脑不识别 USB、未显示盘符或驱动报错",
+    "queries": [
+      "接上电脑只充电没反应",
+      "Windows 提示无法识别的 USB 设备",
+      "笔记本找不到相机磁盘",
+      "连电脑没弹出文件传输选项",
+      "电脑提示驱动安装失败怎么办",
+      "电脑插线后没有新盘符",
+      "Mac 读不到大疆相机",
+      "电脑和相机连不上怎么排查"
+    ],
+    "keywords": [
+      "电脑连接失败",
+      "电脑不识别",
+      "只充电",
+      "没盘符",
+      "没有磁盘",
+      "USB 设备",
+      "驱动安装失败",
+      "识别不到"
+    ],
+    "answer": "先排除线材只支持充电、机身没有开机、没插存储卡或模式选错。电脑能给相机供电，不代表数据通路已经建立。",
+    "steps": [
+      "确认 Action 4 已插入可读取的 microSD 卡且已开机，换一根确定支持数据传输的 USB-C 线直连电脑。",
+      "机身弹出选项时选「文件传输」。Mac 若提示允许配件连接，请确认后允许。尝试重新连接或换台电脑。",
+      "若 Windows 报错，查看设备管理器中插入相机时是否有新增设备或黄色叹号。驱动问题请联系电脑厂商协助核对 USB 或芯片组驱动。"
+    ],
+    "check": "若换线、换电脑仍不识别，保留报错和机身画面，联系大疆。发现系统要求格式化时，先停止操作，避免覆盖原片。",
+    "sources": [
+      {
+        "title": "Osmo 系列连接电脑传输文件时无法识别设备",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400009294&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "场景一至三 · 无法识别 USB 设备、驱动安装失败与无连接提示"
+      },
+      {
+        "title": "Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 20 页 · 存储与电脑传输"
+      },
+      {
+        "title": "Osmo 系列产品素材导出指南",
+        "url": "https://support.dji.com/help/content?customId=01700006849&documentType=&lang=zh-CN&paperDocType=ARTICLE&re=CN&spaceId=17",
+        "section": "Osmo Action 系列 → 导出至电脑 · Mac 配件授权"
+      }
+    ]
+  },
+  {
+    "id": "D13",
+    "title": "为什么一个视频有 MP4 和 LRF 两份？",
+    "scope": "Osmo Action 4 · 识别预览文件、原片和回放异常",
+    "queries": [
+      "电脑里多出来的 LRF 是什么",
+      "同一段视频怎么有 MP4 和 LRF 两份",
+      "LRF 文件能不能删",
+      "为什么删掉 LRF 以后相机不能回放",
+      "把 LRF 改成 MP4 能恢复高清吗",
+      "剪辑时用 LRF 还是 MP4",
+      "删掉 MP4 后显示无效文件",
+      "相机里的小文件是不是低清代理"
+    ],
+    "keywords": [
+      "LRF",
+      "MP4",
+      "预览文件",
+      "代理文件",
+      "低清视频",
+      "两个文件",
+      "截选下载",
+      "无效文件",
+      "误删原片"
+    ],
+    "answer": "MP4 是需要保留的主视频。LRF 是压缩预览文件，供相机回放和 App 截选下载使用。建议先把同一段的两份文件都保留。",
+    "steps": [
+      "在电脑上显示文件扩展名，按文件名和拍摄时间配对，复制原始 MP4 进行剪辑或播放。",
+      "缺少 LRF 时，机身可能无法回放，需要通过 App 下载原片再看。缺少 MP4 时，机身预览可能显示「无效文件」。",
+      "如果只剩 LRF，改后缀也只能得到低清预览，无法还原高清细节。保留现有文件，先查之前导出的电脑或手机副本。"
+    ],
+    "check": "确认 MP4 能否正常播放。若重要原片丢失，停止往原卡写入新素材，联系大疆或专业数据服务核实，不保证恢复。",
+    "sources": [
+      {
+        "title": "录制视频后产生的 .LRF 文件的作用",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006938&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "LRF 的回放和截选作用、删除两种文件的影响以及低清文件限制"
+      },
+      {
+        "title": "Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 20 页 · 传输媒体文件到电脑"
+      }
+    ]
+  },
+  {
+    "id": "D14",
+    "title": "Mimo 相册一直转圈，照片还少了几天",
+    "scope": "Osmo Action 4 · 相机或电脑看得到，App 设备相册缺少素材",
+    "queries": [
+      "为什么相机有视频 Mimo 相册却没有",
+      "手机相册和电脑看到的素材数量不一样",
+      "设备相册打开一直转圈",
+      "Mimo 只显示最近几天的照片",
+      "相机能回放，App 缺了好几条",
+      "DJI Mimo 相册缩略图加载失败",
+      "相册怎么刷都刷不出来全部视频",
+      "手机里突然少了几天的素材怎么办"
+    ],
+    "keywords": [
+      "相册缺失",
+      "素材数量对不上",
+      "一直转圈",
+      "加载失败",
+      "素材消失",
+      "缩略图",
+      "刷新",
+      "设备相册"
+    ],
+    "answer": "先对照机身回放、电脑文件和 Mimo 的「设备」相册。只有 App 缺项时，请先用电脑备份能读到的原片，再排查加载和连接。",
+    "steps": [
+      "对照同一段拍摄时间的照片或视频。先确认查看的是设备素材，避免把手机本地相册和相机内容直接比较。",
+      "在「我的 → 关于 DJI Mimo」核对 App 版本，确认相机版本，重启相机后重连。若要更新，先记下常用设置。",
+      "仍缺项时，在机身「系统设置 → 无线连接 → Wi-Fi 频段」中换一个可用频段测试。不要为刷新相册直接格式化或卸载 App，卸载可能清除草稿和缓存。"
+    ],
+    "check": "若电脑完整而 Mimo 仍缺项，继续用有线方式备份，向大疆提供版本、缺失时间段和各端数量。若电脑也找不到原片，请先停止写卡。",
+    "sources": [
+      {
+        "title": "DJI Mimo 相册与相机或电脑的素材数量不一致",
+        "url": "https://repair.dji.com/help/content?customId=01700043675&documentType=&lang=zh-CN&paperDocType=FAQ&re=CN&spaceId=17",
+        "section": "问题现象、解决方案第 2–4 项及第 6–7 项 · 版本、网络与草稿风险"
+      },
+      {
+        "title": "Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 20、23 页 · 电脑传输与设备相册"
+      }
+    ]
+  },
+  {
+    "id": "D15",
+    "title": "下载后打不开，或有声音没有画面",
+    "scope": "Osmo Action 4 · 手机或电脑播放本地视频时异常",
+    "queries": [
+      "视频拷到电脑上打不开怎么办",
+      "下载后黑屏只有声音",
+      "手机播放 4K 很卡相机上正常",
+      "播放器提示 H.265 不支持",
+      "手机相册里的视频无法播放",
+      "电脑播放只有声音没有画面",
+      "HEVC 解码器不兼容怎么处理",
+      "转到笔记本后视频预览不了"
+    ],
+    "keywords": [
+      "无法播放",
+      "播放器",
+      "只听到声音",
+      "有声无画",
+      "H.265",
+      "HEVC",
+      "编解码器",
+      "转码",
+      "4K 黑屏"
+    ],
+    "answer": "先对照同一份完整的 MP4。高规格视频、播放器不支持 H.265 或电脑缺少解码器都可能造成播放异常，单凭黑屏无法确认原片损坏。",
+    "steps": [
+      "保留原始文件。重新从相机复制同一段 MP4，核对文件是否完整，避免拿低清 LRF 当成原片。",
+      "换一台能处理该视频规格的手机或电脑，使用支持对应编码的播放器进行对照。",
+      "若其他设备能打开，可在电脑上检查解码支持，或用转码工具处理原片副本。先试一小段，保留原文件。"
+    ],
+    "check": "若多台设备均无法播放，记录分辨率、编码、报错和机身能否回放，请大疆核实。若只有 Mimo 实时预览黑屏，改查图传。",
+    "sources": [
+      {
+        "title": "视频素材下载后无法播放",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006825&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "问题原因与解决方案 · 视频规格、编码、转码与解码器"
+      },
+      {
+        "title": "录制视频后产生的 .LRF 文件的作用",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006938&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "主文件与压缩预览文件的区别"
+      }
+    ]
+  },
+  {
+    "id": "D16",
+    "title": "用 Mimo 剪视频、套模板或导出实况图",
+    "scope": "Osmo Action 4 · 手机后期编辑、Live 截图与分享兼容性",
+    "queries": [
+      "DJI Mimo 可以直接剪视频吗",
+      "一键成片的模板在哪",
+      "视频怎么截取实况图",
+      "大疆 Mimo 的 Live 照片发微信怎么不动",
+      "在 App 里编辑后怎样导出成片",
+      "Mimo 想加字幕和转场怎么弄",
+      "相机视频怎么做三拼实况照片",
+      "手机相册里能动，分享到社交软件就成静态图"
+    ],
+    "keywords": [
+      "编辑",
+      "剪辑",
+      "一键成片",
+      "模板",
+      "分享",
+      "实况照片",
+      "Live 图",
+      "截屏",
+      "微信静态",
+      "导出分辨率"
+    ],
+    "answer": "剪视频从 DJI Mimo 的「编辑」或「一键剪辑」进入。要从视频截取实况照片，请改从相册打开该素材。",
+    "steps": [
+      "剪视频时，可先下载原片，再从「编辑」导入并调整字幕、转场等。想套模板可用「一键剪辑」。导出时选择本机界面提供的分辨率。",
+      "做实况图时，更新 Mimo 后打开「相册 → 视频素材 → 截屏 → 实况照片」，检查有无 Live 或三拼入口。",
+      "先回到手机系统相册查看成片或实况效果。原图能动而经微信等平台转发后变静态，可能是接收平台的格式识别限制。"
+    ],
+    "check": "若本地也无法播放，保留源视频和导出文件，记录手机型号、系统及 Mimo 版本。不同版本的编辑和分享能力可能不同。",
+    "sources": [
+      {
+        "title": "Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 20、23 页 · 手机编辑分享、一键剪辑与编辑入口"
+      },
+      {
+        "title": "DJI Mimo 功能介绍",
+        "url": "https://www.dji.com/cn/mimo",
+        "section": "编辑工具、多分辨率导出及智能模板"
+      },
+      {
+        "title": "DJI Mimo App Live 图片导出指引",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400011675&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "适用产品、实况照片入口与常见问题 1、5"
+      }
+    ]
+  },
+  {
+    "id": "D17",
+    "title": "把 Action 4 变成会议或 OBS 摄像头",
+    "scope": "Osmo Action 4 · 电脑网络摄像头模式与机内录制",
+    "queries": [
+      "开腾讯会议怎么用相机当摄像头",
+      "OBS 添加 Action 4 用哪个设备",
+      "可以把它当电脑的 Webcam 吗",
+      "视频会议时相机能同时录一份吗",
+      "用网络摄像头模式为什么手机不能遥控",
+      "不插卡还能当电脑摄像头吗",
+      "Mac 怎样选择相机做摄像头",
+      "视频捕获设备里 UVC Camera 是什么"
+    ],
+    "keywords": [
+      "网络摄像头",
+      "电脑摄像头",
+      "Webcam",
+      "腾讯会议",
+      "OBS",
+      "UVC",
+      "视频会议",
+      "直播伴侣",
+      "内录"
+    ],
+    "answer": "用 USB-C 数据线连接电脑，在相机上选「网络摄像头」。不插卡也能给电脑提供画面，但 Action 4 要插卡才能同时在机内录制。",
+    "steps": [
+      "确认相机屏幕底部显示「网络摄像头」。此模式不能同时通过 DJI Mimo 操控。",
+      "在腾讯会议的视频设置里切换摄像头，或在 OBS「来源」中添加「视频捕获设备」并选择 UVC Camera。Mac 可用 Photo Booth 的摄像头菜单检查。",
+      "如需机内另存一份，确保已插卡后按拍摄键。该模式下 Action 4 的机内录像规格为 1080p/30fps，退出摄像头模式后回放核对。"
+    ],
+    "check": "先在电脑软件里确认预览画面。如果电脑只显示相机磁盘，重新连接并核对机身选的是「网络摄像头」。",
+    "sources": [
+      {
+        "title": "Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 21 页 · 网络摄像头模式"
+      },
+      {
+        "title": "大疆网络摄像头功能使用介绍",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006962&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "支持的平台、腾讯会议、OBS Studio、Photo Booth、常见问题 1–3"
+      }
+    ]
+  },
+  {
+    "id": "D18",
+    "title": "用 DJI Mimo 开直播，怎样设置竖屏？",
+    "scope": "Osmo Action 4 · 直播平台、分辨率、推流方向与增稳",
+    "queries": [
+      "Action 4 怎么开直播",
+      "在 Mimo 里怎么开微信视频号直播",
+      "大疆支持抖音一键开播吗",
+      "直播最高分辨率可以到 4K 吗",
+      "相机竖着放了为什么直播画面还是横的",
+      "直播开始以后能切成竖屏吗",
+      "快手能用这个相机直播吗",
+      "怎么在 Mimo 选直播码率"
+    ],
+    "keywords": [
+      "直播",
+      "竖屏直播",
+      "微信视频号",
+      "抖音直播",
+      "快手",
+      "开播",
+      "直播分辨率",
+      "直播码率",
+      "横竖切换",
+      "方向锁定"
+    ],
+    "answer": "Action 4 支持 DJI Mimo 直播。大疆列出的直播分辨率为 480p、720p 和 1080p。竖播要在开播前设好方向，开播后无法直接切换横竖屏。",
+    "steps": [
+      "如果要竖播，在机身关闭方向锁定，竖放相机，确认取景方向已切换。直播设置里选「超强增稳」，避免选「地平线增稳」导致画面方向不符。",
+      "用 Mimo 连接相机，进入「直播」。中国大陆可按平台条件选择抖音、微信或快手等，先确认账号已开通直播权限。地区和 App 版本会影响可选平台。",
+      "按平台提示配置可上网的 Wi-Fi、直播分辨率和码率，并核对授权。确认画面和隐私范围后再自行开播。抖音一键直播另有版本要求。"
+    ],
+    "check": "从观众端检查方向和清晰度。若方向不对，先结束直播，重新核对方向和增稳再开。若平台未列出，先查其是否开放 RTMP。",
+    "sources": [
+      {
+        "title": "DJI Mimo App 直播操作指南",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006728&lang=zh-CN&re=CN&spaceId=34",
+        "section": "适用产品、直播平台与直播参数表中 Osmo Action 4 一列、各平台教程"
+      },
+      {
+        "title": "Osmo Action 系列竖屏直播指引",
+        "url": "https://repair.dji.com/help/content?customId=01700011801&documentType=&lang=zh-CN&paperDocType=ARTICLE&re=CN&spaceId=17",
+        "section": "操作指引第 1–3 步及 Action 4 的地平线增稳说明"
+      },
+      {
+        "title": "手持摄影设备抖音一键直播功能介绍",
+        "url": "https://repair.dji.com/help/content?customId=01700043640&documentType=&lang=zh-CN&paperDocType=ARTICLE&re=CN&spaceId=17",
+        "section": "适配产品、适配 App 版本与操作方式"
+      }
+    ]
+  },
+  {
+    "id": "D19",
+    "title": "小红书直播和 RTMP 推流怎么选？",
+    "scope": "Osmo Action 4 · 没有直接开播入口，或需要电脑端直播工具",
+    "queries": [
+      "小红书直播怎么连接 Action 4",
+      "Mimo 没有我要的直播平台",
+      "RTMP 推流码应该填在哪里",
+      "第三方平台需要推流地址怎么办",
+      "小红书能直接一键开播吗",
+      "直播想用绿幕抠图或连麦怎么做",
+      "大疆直播能接自定义 RTMP 吗",
+      "相机推流到小红书是不是要用电脑"
+    ],
+    "keywords": [
+      "RTMP",
+      "推流码",
+      "推流地址",
+      "小红书直播",
+      "第三方直播",
+      "平台没显示",
+      "直播连麦",
+      "绿幕抠图"
+    ],
+    "answer": "大疆直播指引对小红书列出两条路径，使用网络摄像头接入电脑直播软件，或在平台提供推流权限时使用 RTMP。先核实账号能用哪种方式。",
+    "steps": [
+      "若平台支持 RTMP，按平台官方指引获取自己的推流地址及推流码。不要在聊天、求助单或截图里公开密钥。",
+      "在 Mimo 连接相机，进入「直播 → RTMP」，按平台要求填写。若需合为一个地址，核对分隔斜线和多余空格，确认权限与画面后再开播。",
+      "若平台支持电脑直播，可连接电脑并选「网络摄像头」，在直播软件选择相机输入。需要连麦或绿幕时，确认电脑软件具备相应功能。"
+    ],
+    "check": "以观众端实际画面和平台状态为准。无法取得推流资格时，请向平台确认开放条件，不能靠更改相机设置开通。",
+    "sources": [
+      {
+        "title": "DJI Mimo App 直播操作指南",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006728&lang=zh-CN&re=CN&spaceId=34",
+        "section": "支持直播的平台、RTMP 推流直播、小红书、绿幕与连麦常见问题"
+      },
+      {
+        "title": "大疆网络摄像头功能使用介绍",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006962&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "电脑平台与视频捕获设备设置"
+      }
+    ]
+  },
+  {
+    "id": "D20",
+    "title": "直播连不上、掉线，或关机后直播间还在",
+    "scope": "Osmo Action 4 · Mimo 直播网络与微信、抖音的结束方式",
+    "queries": [
+      "开直播总提示网络连接失败",
+      "用热点直播连不上怎么排查",
+      "Mimo 推流中途断了怎么办",
+      "直播卡顿怎么把清晰度降一点",
+      "关掉相机为什么微信视频号还没下播",
+      "抖音已经停止推流但直播间还在",
+      "直播时 Mimo 切到后台会断吗",
+      "如何结束直播才算真正关播"
+    ],
+    "keywords": [
+      "直播失败",
+      "直播断流",
+      "直播掉线",
+      "热点开播",
+      "直播网络",
+      "关播",
+      "下播",
+      "停止直播",
+      "直播间未关闭"
+    ],
+    "answer": "先确认平台显示的是推流中断、尚未开播，还是直播间仍开放。停止相机画面不一定会关闭平台直播间。",
+    "steps": [
+      "若开播失败，核对平台直播权限和授权，再看 Mimo 直播设置中相机是否已连接可上网的 Wi-Fi。使用热点时请先核对上网能力，不能仅凭手机能看到相机就认定推流网络正常。",
+      "若画面不稳，可在重新开播前尝试较低分辨率或「流畅优先」。大疆说明正常开播后 Mimo 可退至后台，不能仅据切后台判断断流原因。",
+      "结束微信视频号直播时，在直播窗口中选「结束直播」。通过 Mimo 给抖音推流时，停止推流后直播间可能继续保留，请在抖音端核实状态，必要时按平台流程关播。"
+    ],
+    "check": "从观众端确认已恢复画面或直播间已关闭。持续异常请记下平台、时间和报错，遮挡账号与推流码后再向平台或大疆求助。",
+    "sources": [
+      {
+        "title": "DJI Mimo App 直播操作指南",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006728&lang=zh-CN&re=CN&spaceId=34",
+        "section": "抖音直播第 2–3 项、微信视频号第 3–6 项、直播码率选项及后台运行常见问题"
+      }
+    ]
+  },
+  {
+    "id": "K01",
+    "title": "新手拍日常视频，参数从哪里设？",
+    "scope": "Osmo Action 4 · 普通视频、旅行记录与常用预设",
+    "queries": [
+      "刚买大疆 Action 4，新手参数怎么调",
+      "日常拍 vlog 用什么设置",
+      "第一次用运动相机怎么录像",
+      "白天出游有什么拍摄参数推荐",
+      "怎么保存一套常用参数",
+      "能不能一键切换拍摄预设",
+      "自定义模式最多能存几组",
+      "我想拍完直接发不想调色怎么设"
+    ],
+    "keywords": [
+      "新手设置",
+      "日常录像",
+      "Vlog",
+      "旅行",
+      "参数推荐",
+      "自定义模式",
+      "常用预设",
+      "快速切换"
+    ],
+    "answer": "白天随手记录，可以先试普通视频、4K 16:9、30 帧/秒和普通色彩。这个组合便于起步，拍运动时可再试 60 帧/秒，比较同一路段的两段短片。",
+    "steps": [
+      "在取景页左右滑动到「视频」，从底部上滑选择分辨率和帧率。",
+      "点右侧参数，进 PRO 核对自动曝光、自动白平衡和「普通」色彩。手持时可从底部上滑，点右上角试用 RS。",
+      "满意后从顶部下滑，在「自定义模式」中保存。可保留最多 5 组，再用「快速切换」选择常用模式。"
+    ],
+    "check": "切换到其他模式再调回预设，核对画幅、帧率与色彩。弱光或高速运动时另行试拍。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 12、14、16、18 页 · 拍摄模式、视频参数、自定义模式和快速切换"
+      },
+      {
+        "title": "DJI Osmo Action 4 技术参数",
+        "url": "https://www.dji.com/cn/osmo-action-4/specs",
+        "section": "相机 → 普通录像（Standard Recording）"
+      }
+    ]
+  },
+  {
+    "id": "K02",
+    "title": "选了 4:3，为什么找不到 4K 120 帧？",
+    "scope": "Osmo Action 4 · 普通视频的画幅与帧率组合",
+    "queries": [
+      "4K120 怎么开",
+      "为什么 4 比 3 最高只有 60 帧",
+      "4K 4:3 能录 120fps 吗",
+      "这台相机支持 8K 吗",
+      "1080P 能录两百四十帧吗",
+      "2.7K 和 4K 帧率各有多少",
+      "16比9怎么选高帧率",
+      "普通录像最高支持什么分辨率"
+    ],
+    "keywords": [
+      "4K120",
+      "4K60",
+      "4:3",
+      "16:9",
+      "2.7K",
+      "1080p",
+      "240fps",
+      "分辨率",
+      "帧率上限"
+    ],
+    "answer": "Action 4 的普通视频最高 4K。4K 或 2.7K 的 4:3 画幅最高 60 帧/秒，100 或 120 帧/秒需要 16:9。200 或 240 帧/秒需用 1080p 16:9。",
+    "steps": [
+      "先确认当前是「视频」，从取景页底部上滑打开拍摄规格。",
+      "需要 4K 120 帧时选 4K 16:9，再选 120。想保留 4:3 画幅则改选 60 帧/秒或以下的可用档位。",
+      "重新打开右上角增稳选项核对可用模式。高帧率下不能同时启用 HS 或 HB。"
+    ],
+    "check": "看取景页实际显示的规格。想直接生成慢放短片时，另选「慢动作」模式。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 技术参数",
+        "url": "https://www.dji.com/cn/osmo-action-4/specs",
+        "section": "相机 → 普通录像、慢动作和电子增稳限制"
+      },
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 18–19 页 · 上滑参数设置中的视频与慢动作"
+      }
+    ]
+  },
+  {
+    "id": "K03",
+    "title": "自拍脸虚、拍小字不清楚，最近能拍多近？",
+    "scope": "Osmo Action 4 · 定焦镜头、近距离自拍及近物拍摄",
+    "queries": [
+      "近距离拍书上的字糊了",
+      "自拍脸是虚的背景倒清楚",
+      "最近对焦距离到底是多少",
+      "手里拿个小东西怎么都对不上焦",
+      "离镜头三十厘米能拍清楚吗",
+      "贴脸拍为什么不清晰",
+      "Action 4 能手动对焦吗",
+      "拍桌上的商品发虚怎么办"
+    ],
+    "keywords": [
+      "自拍发虚",
+      "近摄",
+      "定焦",
+      "对焦距离",
+      "40 厘米",
+      "0.4 米",
+      "400 mm",
+      "拍书",
+      "近物模糊"
+    ],
+    "answer": "先把人脸或物体移到镜头前至少 40 厘米处。Action 4 使用定焦镜头，官方给出的清晰范围从 0.4 米开始。贴近镜头的细节可能超出这个范围。",
+    "steps": [
+      "在明亮环境下检查镜头保护盖，表面如有污渍，用镜头布等合适工具清洁。",
+      "用同一个静止主体，分别在 40 厘米以外和更远处试拍，保持机身稳定，先用 1×。",
+      "对照原片中的主体与背景。如果只有贴近镜头时发虚，拍摄时留出距离，必要时再裁剪构图。"
+    ],
+    "check": "若白天拍远物的原片也持续模糊，保留两段对照样片和拍摄距离，向大疆支持核查。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 技术参数",
+        "url": "https://www.dji.com/cn/osmo-action-4/specs",
+        "section": "相机 → 镜头（Lens）中的对焦范围"
+      },
+      {
+        "title": "DJI Osmo Action 4 常见问题",
+        "url": "https://www.dji.com/cn/osmo-action-4/faq",
+        "section": "相机 → 定焦镜头与 400 mm 拍摄距离"
+      },
+      {
+        "title": "大疆帮助中心｜Osmo Action 4 新手快速攻略",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400008145&lang=zh-CN&re=CN&spaceId=34",
+        "section": "清洁注意事项第 1、2 项 · 保护盖和镜头"
+      }
+    ]
+  },
+  {
+    "id": "K04",
+    "title": "人脸边缘被拉长，怎么开畸变校正？",
+    "scope": "Osmo Action 4 · 人像构图、视角及画面边缘变形",
+    "queries": [
+      "自拍脸被拉长了怎么调",
+      "画面两边弯弯的像鱼眼",
+      "畸变矫正在哪里打开",
+      "视场角选标准还是广角",
+      "拍建筑直线都歪了怎么修",
+      "为什么没有超广角选项",
+      "155度视角是每个模式都有吗",
+      "录人的时候脸在边上变形"
+    ],
+    "keywords": [
+      "畸变校正",
+      "标准视角",
+      "广角",
+      "超广角",
+      "窄视角",
+      "155°",
+      "鱼眼",
+      "脸变形",
+      "画面拉伸"
+    ],
+    "answer": "在取景页右侧的图像参数中，把「视角」切到「标准（畸变校正）」。人像可放在画面中央，比较同一距离下的边缘形变。",
+    "steps": [
+      "在普通视频模式点右侧参数，检查「视角」列表。不同规格下可选的窄、标准、广角和超广角会变化。",
+      "拍照和慢动作可在标准与广角间对比。镜头标称 155°，实际画面范围还受增稳裁切影响。",
+      "固定机位，拍一段带门框或墙角的画面，对比标准和广角两段原片。"
+    ],
+    "check": "若问题是整幅画面随相机倾斜而歪斜，另查地平校正或地平线增稳。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 常见问题",
+        "url": "https://www.dji.com/cn/osmo-action-4/faq",
+        "section": "相机 → 畸变校正（Distortion correction）"
+      },
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 13–15 页 · 各模式视角，第 18 页 · 增稳与画面裁切"
+      },
+      {
+        "title": "DJI Osmo Action 4 技术参数",
+        "url": "https://www.dji.com/cn/osmo-action-4/specs",
+        "section": "相机 → 镜头视角"
+      }
+    ]
+  },
+  {
+    "id": "K05",
+    "title": "画面有涂抹感、噪点多，锐度和去噪怎么调？",
+    "scope": "Osmo Action 4 · 视频原片的细节、锐化和降噪",
+    "queries": [
+      "视频细节像被抹掉了一样",
+      "拍出来锐化太重怎么办",
+      "树叶放大糊成一团",
+      "怎么调锐度和降噪",
+      "画面很油画像开了磨皮",
+      "4k 录像颗粒很明显",
+      "图像调节在哪里",
+      "拍视频去噪要不要拉满"
+    ],
+    "keywords": [
+      "锐度",
+      "锐化",
+      "去噪",
+      "降噪",
+      "涂抹感",
+      "油画感",
+      "颗粒感",
+      "画质",
+      "图像调节"
+    ],
+    "answer": "先对照未经平台转发的本地原片。在「图像调节」里分别试锐度和去噪，建议先将两项回到 0 做基准，避免同时改动多项后难以判断。",
+    "steps": [
+      "白天固定机位，拍有文字或树叶的静止场景。使用相同分辨率、视角和倍率。",
+      "在视频模式点取景页右侧参数，进入「图像调节」。先只改一档锐度，再单独对照去噪。",
+      "用同一播放器、相同显示比例观察文字边缘与暗部噪点。若只在夜间移动时发糊，再查弱光增稳。"
+    ],
+    "check": "若原片清楚、发到平台后才糊，保留原片，另查导出或分享环节。锐度设置无法补回近摄失焦的细节。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 14 页 · 视频普通模式及 PRO 的图像调节"
+      },
+      {
+        "title": "DJI Osmo Action 4 发布记录",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/RN/20241126/DJI_Osmo_Action_4_Release_Notes_cn.pdf",
+        "section": "第 11 页 · 图像调节的档位及默认值"
+      }
+    ]
+  },
+  {
+    "id": "K06",
+    "title": "能放大几倍，为什么慢动作不能变焦？",
+    "scope": "Osmo Action 4 · 数码变焦、拍照和视频倍率",
+    "queries": [
+      "录视频最大能变焦几倍",
+      "拍照怎么放大到四倍",
+      "长按哪里才能拉近",
+      "慢动作不能变焦吗",
+      "为什么延时摄影找不到放大",
+      "视频能不能用 4 倍变焦",
+      "相机有光学变焦吗",
+      "拉到两倍之后画面怎么不清晰"
+    ],
+    "keywords": [
+      "变焦环",
+      "数码变焦",
+      "放大倍率",
+      "2×",
+      "4×",
+      "光学变焦",
+      "拉近",
+      "不能变焦"
+    ],
+    "answer": "Action 4 使用数码变焦。拍照最高 4×，视频最高 2×，慢动作和延时摄影不支持变焦。可在取景页长按倍率后滑动调整。",
+    "steps": [
+      "先看当前模式，暂时切回「视频」或「拍照」确认倍率入口。",
+      "长按取景页上的倍率数值，例如 1.0×，在出现的变焦环上滑动。",
+      "用同一景物拍两段短片，比较 1× 和放大后的细节。仍需看清近处物体时，请同时留出至少 40 厘米的距离。"
+    ],
+    "check": "若视频停在 2×，属于该模式的倍率上限。需要更宽的视野时可恢复 1×，再核对视角和增稳模式。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 技术参数",
+        "url": "https://www.dji.com/cn/osmo-action-4/specs",
+        "section": "相机 → 变焦（Zoom）及镜头对焦范围"
+      },
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 15 页 · 变焦倍率与变焦环"
+      }
+    ]
+  },
+  {
+    "id": "K07",
+    "title": "夜景偏暗，低光增强在哪些规格能用？",
+    "scope": "Osmo Action 4 · 普通视频、低光增强与兼容规格",
+    "queries": [
+      "拍夜景参数怎么调",
+      "4K60 为啥开不了低光增强",
+      "低光增强和弱光增稳是一样的吗",
+      "夜景录像模式怎么找",
+      "晚上拍出来偏暗还有很多噪点",
+      "室内灯光暗怎么录清楚",
+      "夜拍能不能用高帧率和低光增强",
+      "这台有超级夜景模式吗"
+    ],
+    "keywords": [
+      "低光增强",
+      "夜景",
+      "夜拍",
+      "弱光",
+      "曝光偏暗",
+      "室内暗光",
+      "4K30",
+      "低光自动",
+      "夜间噪点"
+    ],
+    "answer": "先试普通视频的「低光增强」。自动低光增强可在 4K 16:9、24/25/30 帧/秒配合 RS 使用。4K 60 帧/秒不在官方列出的适用组合内。",
+    "steps": [
+      "从底部上滑，先选 4K 16:9、30 帧/秒和超强增稳 RS。在右侧视频参数里检查「低光增强」的自动选项。",
+      "其他可试的规格有 1080p、2.7K 16:9 或 4:3，帧率选 24、25 或 30。增稳模式还要符合各自对画幅的限制。",
+      "尽量增加环境光并稳定机身。需要减少走动拖影时，再单独测试「弱光增稳」，比较画面亮度。"
+    ],
+    "check": "比较同场景下的暗部细节和噪点。若入口仍不可选，记录分辨率、画幅、帧率与增稳组合。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 常见问题",
+        "url": "https://www.dji.com/cn/osmo-action-4/faq",
+        "section": "相机 → 自动低光增强的录像和增稳支持规格"
+      },
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 14 页 · 低光增强与弱光增稳"
+      },
+      {
+        "title": "大疆帮助中心｜Osmo Action 系列弱光、暗光拍摄建议",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400007569&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "第 1–3 项 · Osmo Action 4、Osmo Action 3"
+      }
+    ]
+  },
+  {
+    "id": "K08",
+    "title": "夜骑、走路录像拖影，开防抖还是很糊",
+    "scope": "Osmo Action 4 · 暗光下运动模糊、弱光增稳",
+    "queries": [
+      "夜骑开了防抖还是拖影",
+      "夜里走路拍视频会重影",
+      "弱光增稳在哪里开",
+      "为什么开了弱光增稳画面更黑",
+      "暗光拍摄边走边糊",
+      "晚上录视频移动就抖",
+      "夜间运动模糊快门怎么设",
+      "室内拍跑步有残影"
+    ],
+    "keywords": [
+      "弱光增稳",
+      "低光拖影",
+      "运动模糊",
+      "夜骑",
+      "夜间重影",
+      "手持抖动",
+      "快门速度",
+      "暗光防抖"
+    ],
+    "answer": "先拍静止和移动两段做对照。仅在移动时拖影，可试「弱光增稳」。它优先减轻运动模糊，在很暗的环境中可能让画面变暗或影响抗闪烁。",
+    "steps": [
+      "停在安全位置调整设置，先稳定握持，条件允许时补光。",
+      "在普通视频模式点右侧参数，关闭 PRO 后试开「弱光增稳」。也可在相同场景试拍关闭电子增稳的短片作对比。",
+      "另一次测试可进入 PRO 的手动曝光。大疆弱光运动建议给出 1/200 秒或更快的快门作为试拍方向，需同时观察亮度和噪点。"
+    ],
+    "check": "在同一屏幕对比拖影、噪点和亮度。若问题主要是灯下出现明暗横条，先核对灯光与抗闪烁条件。",
+    "sources": [
+      {
+        "title": "大疆帮助中心｜Osmo Action 系列弱光、暗光拍摄建议",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400007569&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "第 3 项 · Osmo Action 4、Osmo Action 3 手动曝光和弱光增稳建议"
+      },
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 14 页 · 视频普通模式中弱光增稳的限制"
+      }
+    ]
+  },
+  {
+    "id": "K09",
+    "title": "室内灯光闪、视频有明暗条纹",
+    "scope": "Osmo Action 4 · 人工照明下的频闪与光源对照",
+    "queries": [
+      "拍灯有一条条黑线",
+      "室内视频频闪怎么办",
+      "灯光下画面一明一暗",
+      "弱光增稳打开就开始闪",
+      "录屏幕有横纹",
+      "抗闪烁为什么没效果",
+      "晚上拍路灯有滚动黑条",
+      "防频闪怎么调"
+    ],
+    "keywords": [
+      "频闪",
+      "抗闪烁",
+      "明暗横条",
+      "黑条",
+      "条纹",
+      "灯光闪",
+      "滚动条纹",
+      "色温传感器"
+    ],
+    "answer": "先对比同一画面在自然光和室内灯光下的原片。弱光增稳在过暗条件下可能使抗闪烁失效，机身前方的色温传感器也需要保持无遮挡。",
+    "steps": [
+      "查看镜头旁机身正面标识的字母 O 处，确认贴纸或配件没有挡住色温传感器。",
+      "进入普通视频的右侧参数，关闭弱光增稳做一次对照。可再切换到 PRO 自动曝光另录一段。",
+      "在其他光源下重复试拍，尽量只改变一个设置。若只有画面里的某块屏幕在闪，另拍不含屏幕的场景作比较。"
+    ],
+    "check": "若在自然光下的原片仍持续有条纹，请记录帧率、快门和光照情况，携带对照样片咨询大疆。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 14 页 · 弱光增稳的抗闪烁限制及 PRO 曝光"
+      },
+      {
+        "title": "DJI Osmo Action 4 常见问题",
+        "url": "https://www.dji.com/cn/osmo-action-4/faq",
+        "section": "相机 → 色温传感器的位置、光源闪烁检测"
+      }
+    ]
+  },
+  {
+    "id": "K10",
+    "title": "肤色偏黄偏蓝，白平衡怎么设？",
+    "scope": "Osmo Action 4 · 人像、混合光源与白平衡",
+    "queries": [
+      "拍出来人脸发黄",
+      "皮肤颜色发蓝怎么调",
+      "白平衡在哪儿设置",
+      "同个房间转个方向颜色就变",
+      "自动白平衡和手动怎么切换",
+      "视频色温忽冷忽热",
+      "大疆拍人肤色怪怪的",
+      "前面那个色温传感器能贴住吗"
+    ],
+    "keywords": [
+      "白平衡",
+      "AWB",
+      "肤色",
+      "脸黄",
+      "偏蓝",
+      "偏色",
+      "自动色温",
+      "人像",
+      "色温跳变"
+    ],
+    "answer": "先确认机身正面标识中字母 O 处的色温传感器无遮挡。在同一光源下试自动白平衡。若角度变化时颜色跳动，可再用手动白平衡录一段对比。",
+    "steps": [
+      "在「视频」或「拍照」里点右侧参数，切换到 PRO 的白平衡选项。",
+      "先用自动白平衡拍下人脸与白色物品。尽量避开冷暖两种光源同时照射。",
+      "光照固定时可改为手动白平衡，对照白色物品调整。若画面整体发灰，另查是否选中了 D-Log M。"
+    ],
+    "check": "在同一显示设备上比较原片。若在稳定日光下也持续明显偏色，记录色彩模式及白平衡设置，保留样片。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 13–14 页 · 拍照和视频 PRO 白平衡"
+      },
+      {
+        "title": "DJI Osmo Action 4 常见问题",
+        "url": "https://www.dji.com/cn/osmo-action-4/faq",
+        "section": "相机 → 色温传感器位置和作用"
+      }
+    ]
+  },
+  {
+    "id": "K11",
+    "title": "录像发灰，D-Log M 怎样还原颜色？",
+    "scope": "Osmo Action 4 · 普通色彩、10-bit D-Log M 与官方 LUT",
+    "queries": [
+      "拍出来的片子灰蒙蒙的颜色很淡",
+      "Dlog M 怎么调色",
+      "想直出怎么关掉灰片",
+      "Action 4 官方还原 LUT 去哪下载",
+      "视频怎么开十比特色彩",
+      "普通和 D-Log M 有什么区别",
+      "为什么套了滤镜还是一层灰",
+      "Rec709 和 DLogM 怎么选"
+    ],
+    "keywords": [
+      "D-Log M",
+      "DLogM",
+      "灰片",
+      "发灰",
+      "调色",
+      "10-bit",
+      "LUT",
+      "Rec.709",
+      "普通色彩"
+    ],
+    "answer": "拍摄时选了 D-Log M，原片对比度偏低属于这种色彩模式的特点。想直接观看，可在新拍时选「普通」。已有 D-Log M 视频可使用 Action 4 专用还原 LUT。",
+    "steps": [
+      "在视频模式点右侧参数，进 PRO → 图像 → 色彩，核对「普通」或「D-Log M」。",
+      "确认原素材为 D-Log M 后，到 Action 4 下载页查找 D-Log M to Rec.709 vivid LUT，保留原片并在支持 LUT 的剪辑软件里对副本试用。",
+      "另一个 Rec.709 to Color Grading LUTs 用于已有 Rec.709 色彩的素材，先确认软件是否已经做过还原，避免重复处理。"
+    ],
+    "check": "对照肤色、亮部和阴影。若原本就选了普通色彩，不要再套 D-Log M 转换文件，改查曝光与白平衡。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 14 页 · PRO 图像设置中的普通与 D-Log M 色彩"
+      },
+      {
+        "title": "DJI Osmo Action 4 常见问题",
+        "url": "https://www.dji.com/cn/osmo-action-4/faq",
+        "section": "相机 → D-Log M 的动态范围和低对比度"
+      },
+      {
+        "title": "DJI Osmo Action 4 下载中心",
+        "url": "https://www.dji.com/osmo-action-4/downloads",
+        "section": "软件与驱动 → D-Log M to Rec.709 vivid LUT、Rec.709 to Color Grading LUTs"
+      }
+    ]
+  },
+  {
+    "id": "K12",
+    "title": "逆光脸黑、天空过曝，能点测光或开 HDR 吗？",
+    "scope": "Osmo Action 4 · 视频曝光、测光方式和侧逆光眩光",
+    "queries": [
+      "逆光拍人脸黑怎么办",
+      "有没有单独的 HDR 视频模式",
+      "点屏幕怎么不能对脸测光",
+      "天空白成一片了怎么调曝光",
+      "手动快门和 ISO 在哪",
+      "逆光有一条很亮的光棒",
+      "视频如何切换自动和手动曝光",
+      "Action 4 支持点测光吗"
+    ],
+    "keywords": [
+      "逆光",
+      "过曝",
+      "欠曝",
+      "人脸黑",
+      "HDR",
+      "点测光",
+      "评价测光",
+      "手动曝光",
+      "眩光",
+      "快门",
+      "ISO"
+    ],
+    "answer": "Action 4 使用评价测光，不支持点测光。官方也未要求单独开启 HDR 视频模式。先改变人物与强光的相对位置，再在视频 PRO 中对比自动和手动曝光。",
+    "steps": [
+      "点取景页右侧参数，进入 PRO 的图像设置，选自动曝光，先试拍一段。",
+      "让强光避开画面中心，观察人脸与天空。光线稳定时再切手动曝光，逐项调整快门和 ISO，保留前一段作比较。",
+      "若有随角度移动的亮条，改换光源方向复拍。强逆光可能产生光学眩光，仅凭亮条无法诊断相机故障。"
+    ],
+    "check": "检查原片中的脸部和高光细节。若移开强光后仍有固定位置的异常亮条，保留不同方向的样片向大疆核实。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 常见问题",
+        "url": "https://www.dji.com/cn/osmo-action-4/faq",
+        "section": "相机 → 评价测光、HDR 视频说明"
+      },
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 14 页 · PRO 图像曝光设置"
+      },
+      {
+        "title": "DJI Osmo Action 4 技术参数",
+        "url": "https://www.dji.com/cn/osmo-action-4/specs",
+        "section": "相机 → ISO 范围和电子快门"
+      },
+      {
+        "title": "大疆帮助中心｜Action 4 侧逆光眩光与遮光罩使用说明",
+        "url": "https://support.dji.com/help/content?customId=en-us03400008290&documentType=artical&lang=en&paperDocType=paper&re=GB&spaceId=34",
+        "section": "适用产品及强光、侧光和逆光下眩光的原因"
+      }
+    ]
+  },
+  {
+    "id": "K13",
+    "title": "防抖在哪里开，RS 和 RS+ 怎样选？",
+    "scope": "Osmo Action 4 · 步行、跑步及第一人称运动录像",
+    "queries": [
+      "普通录像怎么开启防抖",
+      "跑步画面抖选哪种防抖",
+      "超强增稳和超强增稳加有什么区别",
+      "骑车想保留第一视角怎么选",
+      "一开防抖画面就被裁掉很多",
+      "RockSteady 3.0 加号有什么用",
+      "手持走路画面晃得厉害",
+      "RS 和 RS+ 哪个稳"
+    ],
+    "keywords": [
+      "超强增稳",
+      "电子防抖",
+      "RS",
+      "RS+",
+      "RockSteady 3.0",
+      "运动裁切",
+      "第一人称",
+      "骑行",
+      "跑步"
+    ],
+    "answer": "普通视频从取景页底部上滑，点右上角切换增稳。RS 适合保留第一人称运动感，RS+ 增稳更强，但会进一步裁切边缘。",
+    "steps": [
+      "在安全静止状态下选「视频」，先选定分辨率和帧率，再查看右上角可用的增稳档位。",
+      "以相同视角各拍一段 RS 和 RS+。若需要尽量宽的画面，可在固定机位关闭增稳拍一段作对照。",
+      "慢动作和延时摄影不支持普通视频的电子增稳。若需要地平线水平，另查 HB 或 HS 的兼容规格。"
+    ],
+    "check": "回放比较抖动与边缘裁切。若仅在暗处走动才有明显拖影，再按弱光增稳排查。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 18 页 · 视频参数右上角的电子增稳、RS 与 RS+"
+      },
+      {
+        "title": "DJI Osmo Action 4 技术参数",
+        "url": "https://www.dji.com/cn/osmo-action-4/specs",
+        "section": "相机 → 电子增稳（Stabilization）"
+      },
+      {
+        "title": "DJI Osmo Action 4 常见问题",
+        "url": "https://www.dji.com/cn/osmo-action-4/faq",
+        "section": "相机 → RockSteady 3.0 裁切原理"
+      }
+    ]
+  },
+  {
+    "id": "K14",
+    "title": "4K 找不到地平线增稳，HB 和 HS 有什么区别？",
+    "scope": "Osmo Action 4 · 地平校正、地平线锁定及水平标定",
+    "queries": [
+      "4K 怎么开地平线增稳",
+      "地平校正和地平线增稳怎么选",
+      "我想机身转一整圈画面也水平",
+      "HB 和 HS 都灰了",
+      "地平线一直歪怎么校准",
+      "4K60 能开 HorizonSteady 吗",
+      "为什么 4 比 3 没有地平锁",
+      "滑雪想锁水平线选哪档"
+    ],
+    "keywords": [
+      "地平线增稳",
+      "地平校正",
+      "地平线标定",
+      "地平锁",
+      "锁水平",
+      "HB",
+      "HS",
+      "HorizonBalancing",
+      "HorizonSteady",
+      "360°"
+    ],
+    "answer": "要在 4K 保持水平，选 16:9、60 帧/秒及以下的 HB 地平校正，可补偿约 ±45°。需 360° 横滚校正时选 HS，最高支持 2.7K 16:9、60 帧/秒。",
+    "steps": [
+      "选普通视频，从底部上滑。HB 可用 1080p、2.7K 或 4K，均需 16:9 且不超过 60 帧/秒。",
+      "HS 仅用 1080p 或 2.7K 的 16:9、60 帧/秒及以下规格。调整后点右上角选择 HS。",
+      "若机身放平时水平线仍歪，从顶部下滑，在系统设置中找到「地平线标定」，按屏幕提示操作。"
+    ],
+    "check": "对着水平参照线试拍，检查校正范围和可视区域。4K、4:3 或高帧率下没有 HS，先核对组合限制。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 技术参数",
+        "url": "https://www.dji.com/cn/osmo-action-4/specs",
+        "section": "相机 → 电子增稳脚注中的 HorizonSteady 和 HorizonBalancing 限制"
+      },
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 17–18 页 · 地平线标定与 HB、HS 校正范围"
+      }
+    ]
+  },
+  {
+    "id": "K15",
+    "title": "怎么拍竖屏，转动机身为什么不跟着转？",
+    "scope": "Osmo Action 4 · 横竖拍保护框、屏幕方向与画面构图",
+    "queries": [
+      "想拍竖屏发小红书怎么固定",
+      "转成竖的界面还是横着",
+      "横竖拍保护框怎么装",
+      "画面方向被锁住了",
+      "竖拍是把相机侧过来吗",
+      "横屏和竖屏如何切换",
+      "倒挂拍摄怎么让屏幕转过来",
+      "屏幕方向锁定的开关在哪"
+    ],
+    "keywords": [
+      "横屏",
+      "竖屏",
+      "竖拍",
+      "横竖拍保护框",
+      "方向锁定",
+      "竖版",
+      "屏幕旋转",
+      "侧装"
+    ],
+    "answer": "需要原生竖拍时先竖直放置机身。固定拍摄可用横竖拍保护框侧面的快拆槽。若界面不随方向改变，先检查「屏幕方向锁定」。",
+    "steps": [
+      "从屏幕顶部下滑进入控制中心，查看屏幕方向是否锁定。需要自动适应方向时解除锁定。",
+      "用保护框固定时，先在安全位置将相机装入框内、扣好卡扣，再通过侧面的快拆槽与适配转接件连接，确认牢固。",
+      "开始正式录制前先试拍几秒，检查原片的方向与人物构图。屏幕方向开关不能修改已经拍好的素材。"
+    ],
+    "check": "如取景和原片方向正常、只有某个播放器显示方向异常，保留源文件并用另一播放器核对。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 7 页 · 横竖拍保护框，第 17 页 · 屏幕方向锁定"
+      }
+    ]
+  },
+  {
+    "id": "K16",
+    "title": "慢动作怎么拍，为什么回放没有声音？",
+    "scope": "Osmo Action 4 · 4 倍、8 倍慢动作及独立音频",
+    "queries": [
+      "慢动作录出来没声音",
+      "四倍慢放能拍 4K 吗",
+      "怎么拍八倍慢动作",
+      "慢动作声音文件去哪了",
+      "慢动作可以开电子防抖吗",
+      "4K 为什么选不到八倍慢放",
+      "动作回放想看240帧怎么设",
+      "慢镜头是麦克风坏了吗"
+    ],
+    "keywords": [
+      "慢动作",
+      "慢放",
+      "慢镜头",
+      "4×",
+      "8×",
+      "240fps",
+      "独立音频",
+      "慢动作无声"
+    ],
+    "answer": "慢动作成片不带声音。手册说明声音另存为同目录下的音频文件，可连接电脑查找。4K 和 2.7K 可拍 4 倍，1080p 可拍 4 倍或 8 倍。",
+    "steps": [
+      "在取景页左右滑到「慢动作」，从底部上滑选择分辨率和倍率。8 倍对应 1080p 240 帧/秒。",
+      "慢动作不支持电子增稳和数码变焦，先稳住机位、调整取景距离。",
+      "需要原声时，保留原始目录，在电脑上按拍摄时间对照视频和单独的音频文件。"
+    ],
+    "check": "另拍一段普通视频并回放一次。若普通视频也无声，再排查内置或外接麦克风。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 13 页 · 慢动作及独立音频，第 19 页 · 慢动作倍率"
+      },
+      {
+        "title": "DJI Osmo Action 4 技术参数",
+        "url": "https://www.dji.com/cn/osmo-action-4/specs",
+        "section": "相机 → 慢动作、数码变焦及电子增稳脚注"
+      },
+      {
+        "title": "大疆帮助中心｜Osmo Action 4 新手快速攻略",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400008145&lang=zh-CN&re=CN&spaceId=34",
+        "section": "进阶使用 → 慢动作"
+      }
+    ]
+  },
+  {
+    "id": "K17",
+    "title": "拍日落、云层或移动延时，怎么设间隔？",
+    "scope": "Osmo Action 4 · 静止延时、运动延时与速率",
+    "queries": [
+      "想拍日落延时怎么设置",
+      "边走边拍的运动延时在哪",
+      "延时摄影拍云间隔怎么选",
+      "Hyperlapse 和 Timelapse 差在哪",
+      "延时的分辨率在哪调",
+      "车载延时能选多少倍速",
+      "拍几小时压成几秒怎么设置",
+      "静止延时有没有预设"
+    ],
+    "keywords": [
+      "延时摄影",
+      "静止延时",
+      "运动延时",
+      "云卷云舒",
+      "日出日落",
+      "Hyperlapse",
+      "Timelapse",
+      "间隔时间",
+      "加速"
+    ],
+    "answer": "机位固定拍日落或云层，选「静止延时」。边移动边记录路程则用「运动延时」。前者按时间间隔取样，后者按速率加速。",
+    "steps": [
+      "在取景页切到「延时摄影」，从底部上滑。右上角可选分辨率，支持 4K、2.7K 和 1080p。",
+      "静止延时可先用「日出日落」或「云卷云舒」预设。需控制间隔时再用自定义模式选择间隔和拍摄时长。",
+      "运动延时可用自动或 2、5、10、15、30 倍。先选一段较短路程试拍，确认速度适合再继续。"
+    ],
+    "check": "预览成片节奏，若变化过快，可调低运动延时倍率或缩短静止延时的采样间隔。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 13、19 页 · 运动延时、静止延时和参数入口"
+      },
+      {
+        "title": "DJI Osmo Action 4 技术参数",
+        "url": "https://www.dji.com/cn/osmo-action-4/specs",
+        "section": "相机 → Hyperlapse、Timelapse 规格"
+      },
+      {
+        "title": "大疆帮助中心｜Osmo Action 4 新手快速攻略",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400008145&lang=zh-CN&re=CN&spaceId=34",
+        "section": "进阶使用 → 延时摄影"
+      }
+    ]
+  },
+  {
+    "id": "K18",
+    "title": "拍照如何保存 RAW、改画幅和设置倒计时？",
+    "scope": "Osmo Action 4 · 静态照片格式、像素与延迟拍照",
+    "queries": [
+      "拍照片怎样打开 RAW",
+      "为什么拍完只有 JPG",
+      "能不能同时保存两种照片格式",
+      "Action 4 照片有多少万像素",
+      "照片最高分辨率是多少",
+      "怎么倒计时十秒自拍",
+      "拍照画幅比例在哪改",
+      "拍照想留后期原片怎么设置"
+    ],
+    "keywords": [
+      "JPEG+RAW",
+      "RAW 照片",
+      "JPG",
+      "照片格式",
+      "照片画幅",
+      "倒计时",
+      "自拍定时",
+      "1000 万像素"
+    ],
+    "answer": "Action 4 单张照片约 1000 万像素，最高 3648×2736。希望保留原始照片数据时，在拍照 PRO 设置里选「JPEG+RAW」。",
+    "steps": [
+      "切换到「拍照」。点右侧参数，进入 PRO → 格式，在 JPEG 与 JPEG+RAW 之间选择。",
+      "从底部上滑设置照片画幅或倒计时。可选 0.5、1、2、3、5、10 秒，也能关闭倒计时。",
+      "新拍一张，核对原始拍摄目录中同一时间的两份文件。切换格式只对后续拍摄生效。"
+    ],
+    "check": "如果新照片仍只有 JPEG，记录拍照模式和格式页面。仅凭手机相册里显示一张图，无法确认原始目录缺失 RAW。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 13 页 · 拍照 PRO 格式，第 18 页 · 照片画幅及倒计时"
+      },
+      {
+        "title": "DJI Osmo Action 4 技术参数",
+        "url": "https://www.dji.com/cn/osmo-action-4/specs",
+        "section": "相机 → 最大照片尺寸、静态拍摄及照片格式"
+      }
+    ]
+  },
+  {
+    "id": "K19",
+    "title": "来不及按录制键，怎么保留按下前的画面？",
+    "scope": "Osmo Action 4 · 预录制模式与回溯时长",
+    "queries": [
+      "钓鱼怎么录到上鱼之前的画面",
+      "预录制功能在哪儿",
+      "想保留按快门前 30 秒",
+      "有没有一分钟预录",
+      "总是晚按录像键怎么办",
+      "没开预录还能找回前面几秒吗",
+      "预录制可以选多长",
+      "按下录制前的镜头会单独存吗"
+    ],
+    "keywords": [
+      "预录制",
+      "预录时长",
+      "Pre-Rec",
+      "快门前",
+      "回溯",
+      "钓鱼",
+      "60 秒",
+      "提前录像"
+    ],
+    "answer": "要先开启预录制。相机可在按下录制键时保留此前最近的 5、10、15、30 或 60 秒，并将这段内容与接下来的录像合成一段。此前未开启时无法用此功能追补。",
+    "steps": [
+      "切到「视频」，从底部上滑，在左上角选择「预录制」并设置时长。",
+      "先让相机保持预录状态。例如选 10 秒时，等足 10 秒再按拍摄键开始录制。",
+      "做一次短测，在按键前晃一下手作为标记，开始录制后再等几秒结束。"
+    ],
+    "check": "回放视频开头检查标记是否保留。若没有预录选项，先确认普通视频模式与当前固件版本。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 18 页 · 视频参数左上角和预录制工作方式"
+      },
+      {
+        "title": "DJI Osmo Action 4 技术参数",
+        "url": "https://www.dji.com/cn/osmo-action-4/specs",
+        "section": "相机 → Pre-Rec 支持时长"
+      },
+      {
+        "title": "DJI Osmo Action 4 发布记录",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/RN/20241126/DJI_Osmo_Action_4_Release_Notes_cn.pdf",
+        "section": "第 9 页 · v01.02.06.10 新增预录制功能"
+      }
+    ]
+  },
+  {
+    "id": "K20",
+    "title": "骑行风噪很大，内置麦克风和外麦怎样调？",
+    "scope": "Osmo Action 4 · 视频收音、声道、降风噪与增益",
+    "queries": [
+      "拍骑行视频全是风声怎么解决",
+      "内置麦克风降风噪在哪",
+      "普通视频听不见人说话",
+      "开了降风噪外接麦还是有风声",
+      "为什么找不到强档降风噪",
+      "录音单声道和双声道在哪里调",
+      "视频人声太小如何调麦克风增益",
+      "正常录像没声音怎么办"
+    ],
+    "keywords": [
+      "风噪",
+      "收音",
+      "降风噪",
+      "声道",
+      "立体声",
+      "增益",
+      "音量",
+      "内置麦克风",
+      "普通录像无声"
+    ],
+    "answer": "先确认当前录的是普通视频，再区分内置麦克风与外接麦。机内「降风噪」处理内置麦克风的声音，接入外麦后这项处理不再生效。",
+    "steps": [
+      "点右侧参数，进入视频 PRO 的音频设置，核对单声道或双声道。先在安静环境用内置麦录一句话。",
+      "使用内置麦时打开降风噪再试拍。若找不到强档，可切到 1080p 视频检查该选项。",
+      "外接麦克风时先确认相机已识别，再在音频设置中核对输入增益。录制相同一句话，对比回放音量和杂音。"
+    ],
+    "check": "若内置麦和外麦在普通录像的原片里都无声，请保留样片与录音设置，向大疆核实。慢动作需要另查音频文件。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 14 页 · 视频 PRO 的声道、降风噪及输入增益"
+      },
+      {
+        "title": "DJI Osmo Action 4 发布记录",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/RN/20241126/DJI_Osmo_Action_4_Release_Notes_cn.pdf",
+        "section": "第 9 页 · v01.02.06.10 新增强档降风噪"
+      },
+      {
+        "title": "DJI Osmo Action 4 技术参数",
+        "url": "https://www.dji.com/cn/osmo-action-4/specs",
+        "section": "通用 → 麦克风数量，相机 → 录音规格"
+      }
+    ]
+  },
+  {
+    "id": "K21",
+    "title": "DJI Mic 2 或 Mic Mini 如何直连，两个人怎么录？",
+    "scope": "Osmo Action 4 · 无线麦克风蓝牙配对、单发射器与双人收音",
+    "queries": [
+      "怎么直接连接 DJI Mic 2 发射器",
+      "Mic 2 灯一直绿的相机搜不到",
+      "领夹麦能不能蓝牙直连不用接收器",
+      "大疆小蜜蜂怎么配对",
+      "两只 Mic 2 能同时连 Action 4 吗",
+      "为什么无线麦克风只有 TX 没有 TX2",
+      "Mic Mini 怎么直连运动相机",
+      "双人访谈要带接收器吗"
+    ],
+    "keywords": [
+      "DJI Mic 2",
+      "Mic Mini",
+      "无线麦克风",
+      "发射器",
+      "蓝牙配对",
+      "双人收音",
+      "TX",
+      "接收器",
+      "绿灯",
+      "蓝灯"
+    ],
+    "answer": "Action 4 可直接连接一个 DJI Mic 2 发射器。两人各带一只 Mic 2 时，请用两只发射器配对同一个 Mic 2 接收器，再将接收器接入相机 USB-C。Mic Mini 直连也只支持一只。",
+    "steps": [
+      "从顶部下滑，进入设置 → 无线麦克风 → TX。Mic 2 直连需核对相机至少为 V01.03.07.10，发射器至少为 V04.02.01.13。",
+      "Mic 2 发射器开机后若为绿灯，长按录音键 3 秒切到蓝牙模式。再长按配对键 2 秒，等待蓝灯从快闪变为常亮。",
+      "Mic Mini 可直接长按发射器配对键 2 秒，待指示灯蓝绿交闪后，在相机无线麦克风页面选中对应设备。"
+    ],
+    "check": "确认相机提示无线麦克风已连接，再录一小段并回听。双人使用接收器时，让两个人先后说话，确认两路都能听到。",
+    "sources": [
+      {
+        "title": "大疆帮助中心｜DJI Mic 系列搭配与使用方法",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006931&lang=zh-CN&re=CN&spaceId=34",
+        "section": "搭配 Osmo Action 4 → 配对步骤、Mic 2 版本要求及双发射器方案"
+      },
+      {
+        "title": "DJI Osmo Action 4 发布记录",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/RN/20241126/DJI_Osmo_Action_4_Release_Notes_cn.pdf",
+        "section": "第 1、6 页 · 支持 Mic Mini 和 Mic 2 直连的更新说明"
+      }
+    ]
+  },
+  {
+    "id": "K22",
+    "title": "第一代 DJI Mic 和 USB-C 外接麦怎么接？",
+    "scope": "Osmo Action 4 · 有线接收器、USB-C 数字麦克风与电平条",
+    "queries": [
+      "第一代 DJI Mic 怎么接相机",
+      "手上有个 Type C 麦能直接插吗",
+      "能用第三方数字麦克风吗",
+      "外接麦克风插了没反应",
+      "麦克风接收器连上怎么看有没有声音",
+      "DJI Mic 一代可以不用接收器吗",
+      "手机连接头可以接到相机上吗",
+      "外接麦支持多少采样率"
+    ],
+    "keywords": [
+      "DJI Mic 一代",
+      "外接麦克风",
+      "USB-C 麦克风",
+      "数字音频",
+      "48 kHz",
+      "16 bit",
+      "电平条",
+      "接收器",
+      "连接头"
+    ],
+    "answer": "第一代 DJI Mic 按接收器方案使用。其他外接麦要先核实是否为支持 48 kHz、16 位的 USB-C 数字麦克风。插头形状相同不能保证兼容。",
+    "steps": [
+      "保持接口干燥，在干燥环境中操作。先打开 DJI Mic 接收器和发射器，确认这两者配对成功。",
+      "按相机手册打开 USB-C 接口保护盖，用 DJI Mic 标配的 USB-C 手机连接头把接收器接到相机。若改用双头 USB-C 线，需支持音频传输。",
+      "查看取景界面有无输入电平条，对着发射器说话，再录普通视频试听。需要时在 PRO 音频设置中调节增益。"
+    ],
+    "check": "无电平响应时，记录麦克风型号、连接头和线缆规格供官方核实。断开配件后按手册复位保护盖，接口敞开时避免接触水。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 21 页 · 麦克风拓展，第 14 页 · 外接麦克风增益"
+      },
+      {
+        "title": "大疆帮助中心｜DJI Mic 系列搭配与使用方法",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006931&lang=zh-CN&re=CN&spaceId=34",
+        "section": "搭配 Osmo Action 系列产品使用 → DJI Mic 接收器的接线方式"
+      }
+    ]
+  },
+  {
+    "id": "J01",
+    "title": "要买多大的存储卡，不插卡能拍吗？",
+    "scope": "Osmo Action 4 · 相机存储规格、选卡与安装",
+    "keywords": [
+      "存储卡推荐",
+      "SD 卡",
+      "内存卡",
+      "TF 卡",
+      "microSD",
+      "自带内存",
+      "512GB",
+      "U3",
+      "V30",
+      "卡槽"
+    ],
+    "queries": [
+      "不插卡可以直接拍吗",
+      "Action 4 自带多少内存",
+      "想配一张 TF 卡，买哪个型号好",
+      "可以用 1TB 的内存卡吗",
+      "最大支持多大容量的 SD 卡",
+      "拍 4K 需要什么速度的卡",
+      "存储卡插在哪一边，怎么取出来",
+      "有没有 128G 或 512G 的推荐卡"
+    ],
+    "answer": "Action 4 没有内置拍摄存储空间，需另配 microSD 卡，最大支持 512 GB。大疆推荐 UHS-I U3 级别的卡，购买前核对完整型号与容量。",
+    "steps": [
+      "可查官方推荐清单，例如 Kingston CANVAS Go! Plus 128GB U3 A2 V30、Lexar Professional 1066x 512GB U3 A2 V30。不能仅凭品牌判断同系列其他容量的兼容性。",
+      "在机身干燥、已关机的情况下打开电池仓保护盖，对照说明书第 9 页图示将卡装入卡槽。取出时向内轻按，卡会弹出。",
+      "合紧保护盖，确认看不见红色标记。开机看取景界面左上角的剩余容量或时长。"
+    ],
+    "check": "备份重要素材后试拍并回放一小段。若出现无卡或低速提示，转到存储卡报错排查。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4｜技术参数",
+        "url": "https://www.dji.com/osmo-action-4/specs",
+        "section": "General · Supported Storage Cards 与 Recommended microSD Cards"
+      },
+      {
+        "title": "Osmo Action 4 新手快速攻略",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400008145&lang=zh-CN&re=CN&spaceId=34",
+        "section": "素材储存与导出 · 无内置存储、UHS-I U3 建议"
+      },
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 9 页安装电池、安装 microSD 卡，第 12 页相机主页的存储容量"
+      }
+    ]
+  },
+  {
+    "id": "J02",
+    "title": "插卡却提示无卡、卡速慢或录不了",
+    "scope": "Osmo Action 4 · 存储卡异常或拍摄按键无反应",
+    "keywords": [
+      "无法识别",
+      "存储卡异常",
+      "内存卡错误",
+      "卡速不足",
+      "低速卡",
+      "写入慢",
+      "无卡",
+      "无法录制",
+      "按快门没反应"
+    ],
+    "queries": [
+      "插着卡还显示未插入 SD 卡",
+      "相机不认内存卡怎么办",
+      "提示存储卡异常，昨天的素材还能保留吗",
+      "新买的 TF 卡读不出来",
+      "录到一半提示卡速慢就停了",
+      "按快门没反应，怀疑是卡的问题",
+      "明明有空间为什么还是无法录像",
+      "录 4K 显示写入速度不够"
+    ],
+    "answer": "先停止往这张卡写入。若有未备份素材，取消格式化提示，把能读取的文件复制到电脑，核对副本后再排查。",
+    "steps": [
+      "查看相机提示与卡的具体型号，核对 Action 4 官方推荐列表。关机后检查安装是否到位。",
+      "原卡读不出且资料重要时保留原卡，不在上面反复试录。可换一张已知兼容、没有重要资料的卡对照。",
+      "若仅 DJI Mimo 拍摄按钮无响应，更新并重启 App。机身拍摄键也无响应时，在相机状态稳定后核对固件版本。"
+    ],
+    "check": "记录卡型号、拍摄规格和完整报错。另一张兼容卡仍报错，或机身按键持续失灵，请联系 DJI 支持。不能承诺原卡文件可恢复。",
+    "sources": [
+      {
+        "title": "Osmo 系列产品无法拍摄",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006783&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "Osmo Action 系列 · App 与机身拍摄按键无响应"
+      },
+      {
+        "title": "Osmo Action/Osmo Pocket 系列产品自动停录，如何解决？",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006817&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "解决方案第 1 项 · 卡兼容性、备份及换卡"
+      },
+      {
+        "title": "Osmo Pocket 系列/Osmo Action 系列产品存储卡安装与拆卸",
+        "url": "https://support.dji.com/help/content?customId=01700006760&documentType=&lang=zh-CN&paperDocType=ARTICLE&re=CN&spaceId=17",
+        "section": "Osmo Action 4 对应的安装与拆卸图"
+      },
+      {
+        "title": "DJI Osmo Action 4｜技术参数",
+        "url": "https://www.dji.com/osmo-action-4/specs",
+        "section": "General · Recommended microSD Cards"
+      }
+    ]
+  },
+  {
+    "id": "J03",
+    "title": "格式化会删掉照片吗？",
+    "scope": "Osmo Action 4 · microSD 卡备份、空间不足与格式化",
+    "keywords": [
+      "格式化",
+      "清空存储卡",
+      "备份原片",
+      "卡满",
+      "储存空间不足",
+      "误删",
+      "恢复文件",
+      "清卡"
+    ],
+    "queries": [
+      "格式化会不会把之前拍的都删掉",
+      "机内格式化的按钮在哪",
+      "相机提示要格式化，我还没备份",
+      "内存卡满了怎么清空",
+      "卡里的照片和视频先怎么备份",
+      "存储空间不足可以直接清卡吗",
+      "已经误格式化的文件能恢复吗",
+      "手滑删掉了重要视频怎么办"
+    ],
+    "answer": "机内格式化会永久删除卡里的全部数据。还没备份、读不出文件、已经误删或误格式化时，先停止写卡，不要再格式化或试拍。",
+    "steps": [
+      "若已丢失重要素材，保留原卡并先咨询数据恢复专业人员。不要把新文件写回这张卡。",
+      "正常清卡前，可用 USB-C 连接电脑，在相机上选「文件传输」，把原片复制到电脑。核对数量并打开重要文件，确认副本可用。",
+      "仅在确定要清空该卡、已备份并核对后，断开传输，在取景页从顶部下滑，进入「系统设置 → 格式化」，按屏幕提示滑动确认。"
+    ],
+    "check": "主动清卡后查看可用容量。若此前出现过文件丢失或无法读取，优先保全原卡，助手不能恢复文件。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 17 页「格式化」数据删除警告，第 20 页传输文件至电脑"
+      },
+      {
+        "title": "Osmo Action/Osmo Pocket 系列产品自动停录，如何解决？",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006817&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "解决方案第 1 项 · 格式化前先备份"
+      }
+    ]
+  },
+  {
+    "id": "J04",
+    "title": "循环录像会覆盖哪些片段？",
+    "scope": "Osmo Action 4 · 视频模式的循环时长、覆盖范围与剩余空间",
+    "keywords": [
+      "循环录像",
+      "循环录影",
+      "行车记录仪",
+      "覆盖",
+      "只剩最后几分钟",
+      "预录制",
+      "循环时长"
+    ],
+    "queries": [
+      "怎么开启循环录影当行车记录仪",
+      "拍了一小时怎么只剩最后五分钟",
+      "循环录像会覆盖昨天拍的素材吗",
+      "循环时长要在哪里设置",
+      "开循环录像为什么显示空间不足",
+      "我想录整场怎么关掉循环模式",
+      "预录制和循环录像有啥区别",
+      "骑行一直录，开头的视频怎么没了"
+    ],
+    "answer": "循环录像按设定时长保留最近的画面，本次录制较早的片段可能被覆盖。它不会循环覆盖之前单独拍摄的其他文件。",
+    "steps": [
+      "取景页点左下角模式图标，选「视频」，从屏幕底部上滑，点左上角检查「循环时长」。",
+      "要完整记录就将循环时长设为 OFF，拍前核对剩余空间。循环模式也可能因预估容量大于剩余空间而无法开始。",
+      "若想保留按快门前的一小段内容，可查看「预录制」。它会将触发前缓存的一段画面和触发后的内容合在一起。"
+    ],
+    "check": "重要片段拍到后及时结束本次循环录制并备份。已经覆盖的内容无法由助手找回。",
+    "sources": [
+      {
+        "title": "Osmo 系列循环录像功能介绍",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006963&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "Osmo Action 4/3 操作入口、常见问题中的空间不足与覆盖范围"
+      },
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 18 页上滑参数设置 · 视频模式的预录制与循环录影"
+      }
+    ]
+  },
+  {
+    "id": "J05",
+    "title": "按了没反应，怎么确认有没有开机？",
+    "scope": "Osmo Action 4 · 无跌落、进液和电池异常迹象的开机检查",
+    "keywords": [
+      "开不了机",
+      "开机没反应",
+      "开机键",
+      "快速切换键",
+      "无法启动",
+      "指示灯不亮",
+      "红灯三闪"
+    ],
+    "queries": [
+      "长按哪个键才能开机",
+      "按顶部按钮没开机",
+      "大疆 Action 4 开不了机怎么办",
+      "按电源一点反应也没有",
+      "关机放了一段时间，现在无法启动",
+      "尝试开机红灯快闪三下",
+      "开机屏幕和灯都不亮",
+      "充满电后还是开不起来"
+    ],
+    "answer": "确认机身干燥、没有摔坏或电池异常。正常开机用机身侧面的快速切换键（QS），长按约 1 秒。顶部拍摄键还会触发快拍。",
+    "steps": [
+      "若有进液、撞击损坏、鼓包、异味或异常发热，立即停止自检和充电，联系 DJI。",
+      "机身完好时确认电池装到位、仓盖合紧。开机时红灯快速闪三次可能提示低电量。关机后按官方充电方法补电，再试一次。",
+      "若指示灯已亮却没有画面，另查前后屏、开录后熄屏或黑屏问题。设置中可关闭 LED，单凭灯不亮无法判断电池已坏。"
+    ],
+    "check": "仍无反应时，记录按键、充电指示与屏幕表现，联系 DJI 技术支持。不要自行拆机。",
+    "sources": [
+      {
+        "title": "Osmo 系列产品开/关机操作指南",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006839&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "Osmo Action 4/Osmo Action 3 · 长按快速切换键开关机"
+      },
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 9–11 页电池、充电与按键，第 17、19 页 LED 设置与灯语"
+      },
+      {
+        "title": "Osmo Action 6/Osmo Action 5 Pro/Osmo Action 4/Osmo Action 3 使用注意事项",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006932&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "电池异常及停止使用的条件，第 6 条"
+      },
+      {
+        "title": "手持系列产品碰撞、跌落损坏",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006753&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "碰撞后无法开机或结构损坏的送检条件"
+      }
+    ]
+  },
+  {
+    "id": "J06",
+    "title": "绿灯亮着却黑屏，画面卡住怎么办？",
+    "scope": "Osmo Action 4 · 机身开机异常或手机实时画面卡顿",
+    "keywords": [
+      "死机",
+      "开机黑屏",
+      "机身卡死",
+      "绿灯常亮",
+      "花屏",
+      "画面定格",
+      "冻结",
+      "预览卡顿",
+      "操作无反应"
+    ],
+    "queries": [
+      "开机绿灯亮但是屏幕黑的",
+      "录着录着画面定格触控也失灵",
+      "相机卡在开机画面不动了",
+      "Action 4 死机了怎么处理",
+      "按什么都没反应，机身卡死",
+      "相机开机后花屏还有条纹",
+      "机身画面正常但手机图传黑屏",
+      "Mimo 预览卡顿，如何判断是不是相机坏了"
+    ],
+    "answer": "先看相机前后屏与 DJI Mimo 是否同时异常。若只有手机实时画面卡顿，先查手机端。仅录制一阵后熄屏，先核对「开录后熄屏」。",
+    "steps": [
+      "有进液、碰撞损坏或电池异常就停止使用并联系 DJI。若在升级固件，不要中途断电。",
+      "机身屏幕异常且能正常操作时，先结束录制并等文件保存，再用侧面快速切换键正常关机、开机。机身完全无响应时不要强拆或在写卡中拔卡。",
+      "仅手机异常时检查手机可用空间，重启手机和相机再连。若当前版本有此项，可在 DJI Mimo「设置 → 通用 → 关于」中试用软件解码。"
+    ],
+    "check": "机身完全无响应、正常重启后依然黑屏或持续花屏，请提供指示灯状态和复现过程给 DJI 支持。",
+    "sources": [
+      {
+        "title": "Osmo Pocket 系列、Osmo Action 系列图传黑屏、花屏、卡顿",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006478&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "连接 DJI Mimo 后的图传问题、产品开机后黑屏花屏卡顿"
+      },
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 11 页快速切换按键，第 17 页开录后熄屏与 LED 设置"
+      },
+      {
+        "title": "Osmo 系列产品固件升级失败",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006480&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "问题原因 2 · 固件升级过程中勿操作设备"
+      }
+    ]
+  },
+  {
+    "id": "J07",
+    "title": "充电绿灯为什么会灭，多久能充满？",
+    "scope": "Osmo Action 4 · 机身关机充电、温度与充电指示",
+    "keywords": [
+      "充不进电",
+      "充电慢",
+      "充电器",
+      "PD 快充",
+      "PPS",
+      "充电温度",
+      "绿灯闪",
+      "充满",
+      "电量不涨"
+    ],
+    "queries": [
+      "接上充电器没反应怎么办",
+      "关机充电绿灯一闪一闪正常吗",
+      "绿灯灭掉是充满了还是坏了",
+      "原装电池多久可以充满",
+      "用什么充电头支持快充",
+      "冬天室外怎么充不进电",
+      "充了好久电量没涨多少",
+      "大疆运动相机要用几瓦充电器"
+    ],
+    "answer": "机身关机充电时绿灯闪烁，充满后熄灭。建议先看充电前后电量变化。鼓包、破损、异味、异常发热或怀疑进液时，停止使用与充电并联系 DJI。",
+    "steps": [
+      "确认设备和接口干燥完好，充电环境在 5–40 ℃，保持通风。",
+      "用随附的 USB-C 转 USB-C PD 线连接机身和充电器。推荐 DJI 30 W USB-C 充电器或支持 PPS/PD 快充的 USB-C 充电器。",
+      "在 25 ℃、DJI 30 W、关机充电的测试条件下，约 18 分钟充至 80%，约 49 分钟充满。其他条件下用时会变化。"
+    ],
+    "check": "在安全条件下补电后检查实际电量。正常线材和电源下仍无变化，请记录灯态、环境温度和充电器型号，联系 DJI 支持。",
+    "sources": [
+      {
+        "title": "Osmo Action 4 新手快速攻略",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400008145&lang=zh-CN&re=CN&spaceId=34",
+        "section": "充电方法 · 连接相机充电及参考条件"
+      },
+      {
+        "title": "DJI Osmo Action 4｜技术参数",
+        "url": "https://www.dji.com/osmo-action-4/specs",
+        "section": "Battery · Charging Temperature"
+      },
+      {
+        "title": "Osmo Action 6/Osmo Action 5 Pro/Osmo Action 4/Osmo Action 3 使用注意事项",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006932&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "使用注意事项第 6、8 条 · 异常电池与充电方式"
+      }
+    ]
+  },
+  {
+    "id": "J08",
+    "title": "可以外接电源一直录像吗？",
+    "scope": "Osmo Action 4 · 干燥环境下外接 USB-C 电源、边充边用",
+    "keywords": [
+      "边充边拍",
+      "边录边充",
+      "外接供电",
+      "充电宝",
+      "不装电池",
+      "拔掉电池",
+      "直供电",
+      "长时间录像"
+    ],
+    "queries": [
+      "能不能边充电边拍摄",
+      "不装电池，只插电能启动吗",
+      "能接充电宝一路录像吗",
+      "长时间直播怎么外接供电",
+      "接上 Type-C 线能不能不放电池用",
+      "为什么边充边录特别热",
+      "边充边拍会一直涨电吗",
+      "接电脑选了文件传输之后不能拍了"
+    ],
+    "answer": "Action 4 支持边充边用，也支持不装电池、通过 USB-C 接入电源使用。外接供电不能保证持续录制或电量一直上涨。",
+    "steps": [
+      "只在设备完好、干燥通风的环境中连接电源。USB-C 保护盖打开时失去防水条件，不要在涉水场景接线使用。",
+      "接电脑进入「文件传输」后，相机暂时不能拍摄。先完成传输并安全断开。再次连接电脑时选择「取消」，电脑将仅向机身充电。",
+      "长时间使用留意机身温度。出现过热提示就结束拍摄、停止边充边用，让机身在通风处自然降温。"
+    ],
+    "check": "先短录并回放，核对供电稳定和实际温度。若电池、接口或线材异常，停止使用并咨询 DJI。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4｜常见问题",
+        "url": "https://www.dji.com/osmo-action-4/faq",
+        "section": "Battery · Can Osmo Action 4 be charged while in use?"
+      },
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 20 页传输文件至电脑，第 26 页 USB-C 保护盖与防水"
+      },
+      {
+        "title": "Osmo 系列产品使用时，怎么避免发热？",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006471&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "充电时发热 · 边充边用的处理"
+      }
+    ]
+  },
+  {
+    "id": "J09",
+    "title": "续航能有多久，冬天掉电快怎么办？",
+    "scope": "Osmo Action 4 · 续航测试条件、低温拍摄与电池存放",
+    "keywords": [
+      "续航",
+      "耗电",
+      "掉电快",
+      "160 分钟",
+      "低温",
+      "耐寒",
+      "零下",
+      "滑雪",
+      "电池寿命"
+    ],
+    "queries": [
+      "为什么我的电池只能拍一个小时",
+      "官方说的 160 分钟续航怎么测的",
+      "4K 一直录像也能拍两个多小时吗",
+      "冬天滑雪掉电特别快怎么办",
+      "大疆 Action 4 零下二十度能用吗",
+      "开着 Wi-Fi 录视频特别耗电",
+      "相机放几个月不用电池怎么保存",
+      "户外低温续航和常温差多少"
+    ],
+    "answer": "官方的 160 分钟来自 25 ℃、1080p/24fps、16:9、开启 RockSteady、关闭 Wi-Fi 且熄屏的测试。高规格录像、常亮屏和无线连接时，实际时间可能不同。",
+    "steps": [
+      "记录电池初始电量、环境温度、拍摄规格和屏幕状态，再比较相同条件下的使用时长。",
+      "官方使用环境为 -20 至 45 ℃。在 -20 ℃ 的同类实验中续航最长约 150 分钟。低温拍摄前先在常温环境充好电，充电温度范围为 5–40 ℃。",
+      "长期闲置建议取下电池，存入官方多功能电池收纳盒，约每三个月检查并充放电一次。"
+    ],
+    "check": "同等条件下续航依然明显异常，可提供测试记录给 DJI 核查。电池有鼓包、破损或异味时不要继续做续航测试或充电。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4｜常见问题",
+        "url": "https://www.dji.com/osmo-action-4/faq",
+        "section": "Battery · How long is the operating time of Osmo Action 4?"
+      },
+      {
+        "title": "DJI Osmo Action 4｜技术参数",
+        "url": "https://www.dji.com/osmo-action-4/specs",
+        "section": "Battery · Operating Temperature、Charging Temperature、Operating Time"
+      },
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 27 页电池使用注意事项第 2–5 项"
+      }
+    ]
+  },
+  {
+    "id": "J10",
+    "title": "机身发热或拍到一半自动停录",
+    "scope": "Osmo Action 4 · 高温提示、长时间录像与意外停录",
+    "keywords": [
+      "发热",
+      "发烫",
+      "温度过高",
+      "高温保护",
+      "过热停录",
+      "录一半",
+      "自动停止",
+      "录制中断",
+      "降温"
+    ],
+    "queries": [
+      "机身烫手是不是坏了",
+      "刚开 4K120 就发热怎么办",
+      "为什么录着录着自己停了",
+      "录了十几分钟提示温度过高",
+      "自动停录到底是卡的问题还是过热",
+      "运动相机怎么降温才能继续录",
+      "相机很热，还能插着电拍吗",
+      "录像经常突然中断，怎么查原因"
+    ],
+    "answer": "先看停录提示。高温保护和卡速不足都会中断录制，处理方式不同。高分辨率、高帧率长时间录制会增加机身热量。",
+    "steps": [
+      "机身明显发烫时暂停使用，停止边充边拍，放在阴凉通风处自然冷却约 30 分钟，再确认是否已回到常温。不要触碰发烫的镜头盖。",
+      "若有高温提示，待完全降温且设备状态正常后，可适当降低分辨率或帧率再短录。不要绕过温控保护。",
+      "若提示存储卡速度不足或卡异常，先备份可读原片，再核对卡型号。没有明确提示时一并记录剩余空间、电量和停录时间。"
+    ],
+    "check": "短时录制仍频繁过热停录，或出现电池异常热、鼓包、异味时，停止使用和充电，联系 DJI 技术支持。",
+    "sources": [
+      {
+        "title": "Osmo Action/Osmo Pocket 系列产品自动停录，如何解决？",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006817&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "解决方案第 1、2 项 · 存储卡异常和过热停录"
+      },
+      {
+        "title": "Osmo 系列产品使用时，怎么避免发热？",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006471&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "充电时发热、使用时发热 · 通风降温与复查"
+      },
+      {
+        "title": "Osmo Action 6/Osmo Action 5 Pro/Osmo Action 4/Osmo Action 3 使用注意事项",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006932&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "镜头保护盖使用第 2 条，电池异常第 6 条"
+      }
+    ]
+  },
+  {
+    "id": "J11",
+    "title": "裸机能潜多深，冲浪需要防水壳吗？",
+    "scope": "Osmo Action 4 · 入水前密封检查、潜水与高冲击水流",
+    "keywords": [
+      "裸机防水",
+      "防水深度",
+      "潜水",
+      "浮潜",
+      "冲浪",
+      "水下拍摄",
+      "18 米",
+      "60 米防水壳",
+      "温泉",
+      "水下触屏"
+    ],
+    "queries": [
+      "大疆 Action 4 裸机能下水几米",
+      "裸机到底防水 16 米还是 18 米",
+      "潜水要不要配防水壳",
+      "冲浪时能直接戴着裸机吗",
+      "防水壳装上就能下到 60 米吗",
+      "温泉里能不能用运动相机拍视频",
+      "镜头保护盖没装好还能下水吗",
+      "水下触摸屏没反应怎么拍摄"
+    ],
+    "answer": "按 Action 4 专属技术规格，在机身完好且密封到位时，裸机最大防水深度 18 米，搭配对应官方防水壳最大 60 米。潜水、长时间水下拍摄或冲浪建议使用防水壳。",
+    "steps": [
+      "检查屏幕、保护盖和胶圈无损、无沙粒。装好电池，锁紧电池仓盖至红标不可见，合紧 USB-C 盖并拧紧镜头保护盖。密封存疑时不要下水。",
+      "使用防水壳前检查密封圈与锁扣，先把空壳单独浸水约 5 分钟测试。壳内应洁净、干燥。",
+      "不要用于温泉、腐蚀性或不明液体，避免高速冲击入水。水下触控可能失效，预先调好参数。裸机超过 10 米深时会自动进入拍摄按键保护状态。"
+    ],
+    "check": "若盖子无法扣紧、胶圈脱落、设备破损或有进液迹象，请勿再下水测试。疑似进液时停止使用及充电，联系 DJI。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4｜技术参数",
+        "url": "https://www.dji.com/osmo-action-4/specs",
+        "section": "General · Waterproof，Action 4 专属深度及密封条件"
+      },
+      {
+        "title": "Osmo Action 4 新手快速攻略",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400008145&lang=zh-CN&re=CN&spaceId=34",
+        "section": "入水使用注意事项 · Action 4 裸机与防水壳"
+      },
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 26–27 页水下使用注意事项、触控和按键保护"
+      }
+    ]
+  },
+  {
+    "id": "J12",
+    "title": "海边拍完怎么冲洗和晾干？",
+    "scope": "Osmo Action 4 · 密封完好、仅外表接触海水时的清洁保养",
+    "keywords": [
+      "海水",
+      "盐渍",
+      "冲洗",
+      "出水",
+      "吹风机",
+      "麦克风孔",
+      "清洁",
+      "晾干",
+      "防水胶圈"
+    ],
+    "queries": [
+      "在海边拍完要用淡水冲吗",
+      "游完泳相机要怎么清洗",
+      "出水后马上可以开电池仓吗",
+      "机身表面有盐渍怎么处理",
+      "麦克风孔有水能不能吹干",
+      "防水壳用过以后怎么保养",
+      "吹风机冷风能加速相机干燥吗",
+      "镜头盖和胶圈上沾了沙子怎么办"
+    ],
+    "answer": "只适用于盖子合紧、密封完好且仅外部沾水的情况。若仓内有水、密封已损坏或怀疑进液，不要继续冲洗、开机或充电，请联系 DJI。",
+    "steps": [
+      "出水后保持保护盖关闭，用淡水清除机身外侧的盐分和异物。用过的防水壳也要以淡水冲洗。",
+      "用干净软布轻拭表面，自然晾至完全干燥。不要用吹风机，也不要用尖物戳拾音孔、扬声器孔或气压平衡孔。",
+      "机身完全晾干后再开盖操作。下次使用前检查电池仓、接口盖和镜头保护盖周边的胶圈，确保没有沙粒和破损。"
+    ],
+    "check": "镜头内持续有水汽、仓内出现水迹或胶圈损伤时停止涉水使用，交由 DJI 检查。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 26 页水下使用注意事项第 7 条、防水壳第 4 条，第 27 页清洁注意事项"
+      },
+      {
+        "title": "Osmo Action 6/Osmo Action 5 Pro/Osmo Action 4/Osmo Action 3 使用注意事项",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006932&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "使用注意事项第 2、3、12 条与镜头保护盖使用第 3 条"
+      }
+    ]
+  },
+  {
+    "id": "J13",
+    "title": "镜头里起雾，能拧开擦吗？",
+    "scope": "Osmo Action 4 · 保护镜表面、镜头盖内部与防水壳内起雾",
+    "keywords": [
+      "起雾",
+      "镜头水汽",
+      "镜头白雾",
+      "结露",
+      "防雾泡棉",
+      "保护盖",
+      "凝露",
+      "防水壳起雾"
+    ],
+    "queries": [
+      "镜头里面一层白雾怎么办",
+      "刚浮潜完能不能把盖子拧开擦干",
+      "保护镜内侧有水汽是漏水吗",
+      "照片白蒙蒙的，好像镜头起雾了",
+      "镜头盖里有雾一直消不掉",
+      "潜水壳内部怎么防起雾",
+      "防雾泡棉要放在什么地方",
+      "镜头上有雾能不能拿吹风机吹"
+    ],
+    "answer": "先分清水汽在镜头保护盖外侧、盖内还是另配的防水壳里。刚出水时不要立即拧开镜头盖，缝隙内的水可能进入盖内。无法排除进液时停止使用及充电。",
+    "steps": [
+      "若只是外表有雾，用干净柔软的布轻拭外侧并让相机自然晾干。不要拧开镜头盖清洗内部或用吹风机吹。",
+      "若是独立防水壳内起雾，检查空壳及密封圈，确认干燥、锁扣正常。下次可在防水壳内按说明放防雾泡棉。",
+      "若保护盖内雾气反复出现、看到水滴或怀疑机身密封失效，不要反复拆盖或浸水验证，联系 DJI 检测。"
+    ],
+    "check": "提供水汽所在位置、是否刚出水以及有无碰撞或换盖记录。仅凭照片无法确认内部是否进液。",
+    "sources": [
+      {
+        "title": "Osmo Action 6/Osmo Action 5 Pro/Osmo Action 4/Osmo Action 3 使用注意事项",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006932&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "镜头保护盖使用第 1–4 条、使用防水壳入水时第 2 条、使用注意事项第 12 条"
+      },
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 26 页防水壳使用及晾干，第 27 页清洁注意事项"
+      }
+    ]
+  },
+  {
+    "id": "J14",
+    "title": "固件怎么更新，卡在升级界面怎么办？",
+    "scope": "Osmo Action 4 · DJI Mimo 官方升级、下载及失败重试",
+    "keywords": [
+      "固件升级",
+      "更新失败",
+      "更新卡住",
+      "固件版本",
+      "下载固件",
+      "设备信息",
+      "红绿灯交替",
+      "升级电量"
+    ],
+    "queries": [
+      "Action 4 的固件去哪里更新",
+      "Mimo 一直提示固件更新失败",
+      "升级进度卡在一个百分比不走",
+      "怎么查我现在相机的固件版本",
+      "红绿灯交替闪是不是坏了",
+      "升级固件前电量至少要多少",
+      "连着相机的 Wi-Fi 下不了固件包",
+      "相机系统升级时可以关机吗"
+    ],
+    "answer": "通过 DJI Mimo 的新固件提示升级。Action 4 专项指南写明电量 15% 以上，通用失败排查建议高于 20%。建议先留足电量再开始。",
+    "steps": [
+      "在相机取景页从顶部下滑，进入「系统设置 → 设备信息」查看版本。使用官方新版 DJI Mimo 连接相机，按首页提示操作。",
+      "若还在下载固件包，手机连接相机 Wi-Fi 后不能上网，可先断开相机，切换到可上网的网络下载，完成后重新连接相机升级。",
+      "安装时不要关机或拔插线缆。红绿灯交替闪烁可表示升级中，官方参考时长约 2 分钟。若明确提示失败，记录报错后重启 App 和设备，检查网络再连接重试。"
+    ],
+    "check": "完成后在设备信息中核对版本。若安装长时间无进展、状态不明或重试仍失败，联系 DJI 支持，不要自行刷机。",
+    "sources": [
+      {
+        "title": "手持系列产品固件升级操作指南",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006836&lang=zh-CN&re=CN&spaceId=34",
+        "section": "Osmo Action 4 所在分节 · DJI Mimo 升级、电量与参考时长"
+      },
+      {
+        "title": "Osmo 系列产品固件升级失败",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006480&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "问题原因 1–3 · 电量、升级期间操作、手机网络及下载"
+      },
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 17 页设备信息、第 19 页 LED、第 26 页固件升级"
+      }
+    ]
+  },
+  {
+    "id": "J15",
+    "title": "怎么恢复出厂设置，会清空卡吗？",
+    "scope": "Osmo Action 4 · 相机设置重置、无线重置与格式化的区别",
+    "keywords": [
+      "恢复出厂",
+      "重置设置",
+      "初始化",
+      "重置相机",
+      "还原默认",
+      "重置连接",
+      "重置密码"
+    ],
+    "queries": [
+      "设置改乱了怎么恢复默认",
+      "相机恢复出厂会把视频清掉吗",
+      "想让所有拍摄参数恢复原样",
+      "出厂设置和格式化是一回事吗",
+      "怎么重置无线连接不用清掉相机设置",
+      "找不到相机初始化的菜单",
+      "恢复出厂之后还要重新设置吗",
+      "恢复默认设置会清掉我的自定义参数吗"
+    ],
+    "answer": "「恢复出厂设置」清除相机当前设置并重启。「格式化」会永久删除 microSD 卡内全部数据。若只想重新配对手机，可先考虑无线连接重置。",
+    "steps": [
+      "先备份重要素材，记下常用拍摄参数。若设备正录制或升级，等待完成。",
+      "仅重置配对时，从取景页顶部下滑，进入「系统设置 → 无线连接 → 重置连接」。已有连接和 Wi-Fi 密码会重置。",
+      "确需恢复整机设置时，进入「系统设置 → 恢复出厂设置」，核对提示再操作。不要选相邻的「格式化」。"
+    ],
+    "check": "重启后检查常用参数并按需重新配对。如果屏幕已完全无响应，请先联系支持，避免盲选菜单。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 17 页无线连接、格式化与恢复出厂设置，第 22 页连接 DJI Mimo 的重置说明"
+      }
+    ]
+  },
+  {
+    "id": "J16",
+    "title": "前屏不亮、触摸失灵，还是开录后自动熄屏？",
+    "scope": "Osmo Action 4 · 双屏切换、锁屏、前屏全屏与录像熄屏",
+    "keywords": [
+      "前屏",
+      "后屏",
+      "单屏预览",
+      "双屏",
+      "锁屏",
+      "解锁",
+      "开录后熄屏",
+      "前屏全屏",
+      "触摸没反应",
+      "自动息屏"
+    ],
+    "queries": [
+      "为什么前后屏不能一起点",
+      "前屏突然不亮了怎么打开",
+      "相机锁屏了要怎么解开",
+      "录了十几秒屏幕就黑了还在录吗",
+      "拍摄的时候怎么让屏幕一直亮着",
+      "怎么切换到自拍前屏",
+      "前置屏幕怎么设成全屏",
+      "单屏预览打开以后另一边点不动"
+    ],
+    "answer": "前后触屏不能同时操作。「单屏预览」会让另一块屏幕熄灭，「开录后熄屏」只影响显示，录像可继续。",
+    "steps": [
+      "在干燥环境轻触要用的一面，向上滑动解锁。若只有一面亮，从取景页顶部下滑进入「系统设置」，检查「单屏预览（锁屏后熄屏）」。",
+      "只在开录后变黑时，在系统设置里调整「开录后熄屏」时长，按当前固件提供的选项选择。",
+      "需要前屏铺满画面，可在下滑控制中心切换前屏全屏开关。调整「屏幕方向锁定」只影响界面是否随机身旋转。"
+    ],
+    "check": "短录后回放，核对屏幕熄灭期间的内容是否保留。两面都不显示、正常重启也无效时请联系 DJI。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 11 页触摸屏操作，第 16–18 页单屏预览、开录后熄屏、方向锁定、锁屏和前屏全屏"
+      },
+      {
+        "title": "Osmo Pocket 系列、Osmo Action 系列图传黑屏、花屏、卡顿",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006478&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "产品开机后画面黑屏、花屏、卡顿"
+      }
+    ]
+  },
+  {
+    "id": "J17",
+    "title": "关机按一下就录像，怎么设置快拍和 QS？",
+    "scope": "Osmo Action 4 · SnapShot、侧面快速切换键与模式提示音",
+    "keywords": [
+      "快拍",
+      "SnapShot",
+      "QS 键",
+      "快速切换",
+      "自定义模式",
+      "一键开录",
+      "自动关机",
+      "高光时刻",
+      "切换模式"
+    ],
+    "queries": [
+      "相机关机时怎么一键开始拍摄",
+      "按顶部快门就直接开录了怎么回事",
+      "停止拍摄三秒后为什么自动关机",
+      "怎么改 SnapShot 默认拍摄模式",
+      "机身侧面的 QS 按键有什么用",
+      "戴着头盔怎么知道切换到哪个模式",
+      "想存几套自定义拍摄参数",
+      "录像时按侧键为什么有高光标记"
+    ],
+    "answer": "顶部是拍摄键，关机或休眠时可用 SnapShot 快速开拍。通过快拍开始拍摄，结束后约 3 秒无操作会自动关机。侧面的 QS 键用于快速切换。",
+    "steps": [
+      "从取景页顶部下滑，进「系统设置 → SnapShot」选择上次设置、视频、运动延时或自定义模式。要先看取景画面，可用侧面 QS 键长按开机。",
+      "下滑控制中心点「QS」设置切换项目和提示语音。待机时短按侧键切换，开启提示语音后可听到模式播报。",
+      "控制中心的「自定义模式」可管理最多 5 组拍摄参数。录制普通或慢动作视频时，短按侧键可在素材里标记高光。"
+    ],
+    "check": "关机状态试一次快拍，再正常开机检查 QS 切换项目。若从普通开机状态也常自动关机，另查自动关机时长、温度与电量。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 11 页按键功能、第 16 页自定义模式和 QS、SnapShot、第 17 页自动关机"
+      },
+      {
+        "title": "DJI Osmo Action 4｜常见问题",
+        "url": "https://www.dji.com/osmo-action-4/faq",
+        "section": "Operation · Snapshot 功能说明"
+      }
+    ]
+  },
+  {
+    "id": "J18",
+    "title": "能用普通话让相机开始录像吗？",
+    "scope": "Osmo Action 4 · 中文语音命令、英语与提示语音",
+    "keywords": [
+      "语音控制",
+      "语音命令",
+      "声控",
+      "口令",
+      "普通话",
+      "听不懂",
+      "语音提示",
+      "喊拍照"
+    ],
+    "queries": [
+      "怎么打开语音控制",
+      "喊开始录像没反应怎么办",
+      "可以用中文控制运动相机吗",
+      "让它拍照要说什么口令",
+      "骑车风大的时候语音识别不了",
+      "我说停止录像相机怎么不听",
+      "切换模式有语音播报为什么不能声控",
+      "可以直接用语音关闭相机吗"
+    ],
+    "answer": "支持普通话和英语。先在取景页顶部下滑，打开「语音控制」。QS 模式播报只是提示当前模式，不能代替语音控制。",
+    "steps": [
+      "从控制中心进入「系统设置 → 语音控制」，核对可用口令和支持的语言。",
+      "使用普通话时按列表说「开始录像」「停止录像」「拍张照片」或「关闭相机」。",
+      "在安静环境中，距相机约 1 米以内先试一次。风噪大或相机较远时，先停到安全的位置再操作。"
+    ],
+    "check": "观察录制计时和相册文件，确认命令确实执行。若近距离仍无响应，请记录固件版本、语音设置与实际口令，联系 DJI 支持。",
+    "sources": [
+      {
+        "title": "Osmo Action 4 新手快速攻略",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400008145&lang=zh-CN&re=CN&spaceId=34",
+        "section": "语音控制 · 开关位置和普通话口令"
+      },
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 16、18 页语音控制与开关，第 16 页 QS 提示语音"
+      },
+      {
+        "title": "DJI Osmo Action 4｜常见问题",
+        "url": "https://www.dji.com/osmo-action-4/faq",
+        "section": "Operation · Voice control 的语言、距离与环境条件"
+      }
+    ]
+  },
+  {
+    "id": "J19",
+    "title": "电池收纳盒为什么只给一块电池充电？",
+    "scope": "Osmo Action 4 · Osmo Action 多功能电池收纳盒、充电顺序与反向供电",
+    "keywords": [
+      "多功能电池收纳盒",
+      "电池盒",
+      "充电盒",
+      "充电管家",
+      "三块电池",
+      "依次充电",
+      "反向充电",
+      "充电顺序"
+    ],
+    "queries": [
+      "大疆三电套装的电池盒怎么充电",
+      "为什么充电盒里三块电池不能同时充",
+      "收纳盒先充电量高的还是低的",
+      "三块电池都充满需要多久",
+      "打开电池盒怎么看剩余电量",
+      "能不能用电池盒当充电宝给手机充电",
+      "电池充电盒反向供电先用哪块",
+      "多功能电池盒防水吗"
+    ],
+    "answer": "Osmo Action 多功能电池收纳盒按剩余电量从高到低依次充电。给手机等设备供电时，则先消耗电量较低的电池。",
+    "steps": [
+      "仅放入适配的 DJI 官方电池。收纳盒不防水，请在干燥通风、平稳的地方使用。发现电池异常请勿装入或充电。",
+      "开盖或按盒上按键查看各槽位电量。使用随附的 USB-C 线，推荐搭配 DJI 30 W 或支持 PPS/PD 协议的 USB-C 充电器。",
+      "官方参考条件下，DJI 30 W 充电器为三块电池充满约需 2 小时。某一槽在等待前一块充满时，电量可能暂时不变。"
+    ],
+    "check": "等先充的电池充好后再看下一槽。若仍无变化，记录各槽指示灯和充电器型号，联系 DJI 支持。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 8 页多功能电池收纳盒 · 指示灯、先后顺序与防水限制"
+      },
+      {
+        "title": "Osmo Action 4 新手快速攻略",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400008145&lang=zh-CN&re=CN&spaceId=34",
+        "section": "充电方法 · 连接多功能电池收纳盒充电及测试环境"
+      },
+      {
+        "title": "Osmo Action 6/Osmo Action 5 Pro/Osmo Action 4/Osmo Action 3 使用注意事项",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006932&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "电池异常第 6 条、多功能电池收纳盒使用"
+      }
+    ]
+  },
+  {
+    "id": "J20",
+    "title": "相机损坏、疑似进液或电池异常，怎么送检？",
+    "scope": "Osmo Action 4 · 需要人工处理的情况与中国大陆自助寄修入口",
+    "keywords": [
+      "维修",
+      "送修",
+      "寄修",
+      "保修",
+      "售后",
+      "机身摔坏",
+      "进液",
+      "鼓包",
+      "电池破损",
+      "大疆客服"
+    ],
+    "queries": [
+      "相机摔坏了还能继续用吗",
+      "镜头外壳裂了怎么联系售后",
+      "运动相机进水了能不能开机试一下",
+      "电池鼓包了能直接快递给大疆吗",
+      "Action 4 怎么申请寄修",
+      "送修前要不要取出内存卡",
+      "大疆售后会不会免费换新",
+      "能直接在 Mimo 里面报修吗"
+    ],
+    "answer": "疑似进液、跌落损坏、电池鼓包、破损、漏液或异味时，请停止使用和充电。不要再次开机、拆修或为了备份给异常设备通电，先联系 DJI 技术支持。",
+    "steps": [
+      "在确保安全的前提下，保留现有报错、受损情况和已备份的文件。损坏严重的电池不要自行邮寄，先向 DJI 说明电池状态。",
+      "在中国大陆，可通过 DJI Mimo「我的 → 自助寄修 → 申请维修」或 DJI 官方维修页面查看申请流程。按官方指引选择产品并说明故障。",
+      "寄修前核对服务页面的部件清单。不要寄出 SD 卡或第三方配件。若无法安全取卡，请先问官方如何处理。"
+    ],
+    "check": "本助手不能提交维修单。费用、保修资格和换机方案需由 DJI 按检测结果和服务条款确认。不要在本页输入账号、设备编号或联系方式。",
+    "sources": [
+      {
+        "title": "Osmo Action 6/Osmo Action 5 Pro/Osmo Action 4/Osmo Action 3 使用注意事项",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006932&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "使用注意事项第 6 条 · 电池异常时停用、勿充电并联系技术支持"
+      },
+      {
+        "title": "手持系列产品碰撞、跌落损坏",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006753&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "碰撞跌落后的异常表现及送检条件"
+      },
+      {
+        "title": "如何申请自助寄修",
+        "url": "https://repair.dji.com/help/content?customId=zh-cn03400006865&lang=zh-CN&re=CN&spaceId=34",
+        "section": "数据备份、通过 DJI Mimo app 申请、通过官网申请"
+      },
+      {
+        "title": "自助寄修需要寄回哪些部件",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006866&lang=zh-CN&re=CN&spaceId=34",
+        "section": "注意事项 · SD 卡及严重破损电池勿寄回"
+      }
+    ]
+  },
+  {
+    "id": "K23",
+    "title": "骑行换机位，磁吸快拆怎样才算装好？",
+    "scope": "Osmo Action 4 · 快拆转接件与横竖拍保护框",
+    "queries": [
+      "骑行换机位怎么装快拆",
+      "磁吸支架怎么拆",
+      "车把支架感觉卡不紧",
+      "挂脖和车把之间怎么切换机位",
+      "快拆转接件两边都要卡上吗",
+      "骑行相机怎么固定",
+      "磁吸就够了吗",
+      "竖拍时快拆卡槽在哪里"
+    ],
+    "keywords": [
+      "快拆",
+      "磁吸",
+      "支架",
+      "挂脖",
+      "车把",
+      "锁扣",
+      "固定",
+      "机位"
+    ],
+    "answer": "磁力帮助对位，还要确认两侧锁扣都卡紧。换机位时先停稳。第三方车把支架和挂脖配件需另查各自的适配说明。",
+    "steps": [
+      "检查快拆卡槽有无沙尘。横拍对准机身底部，竖拍可使用横竖拍保护框左侧的卡槽。",
+      "向下按压相机，确认两侧锁扣都完全嵌入。使用配套底座时拧紧锁紧螺杆。",
+      "要拆下时托住相机，同时按住转接件两侧的锁扣再取下。"
+    ],
+    "check": "出发前逐侧确认卡扣已锁紧，若松动或有损伤，请停止使用这套固定件。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 6–7、27 页 · 快拆转接件、横竖拍保护框与清洁"
+      }
+    ]
+  },
+  {
+    "id": "D21",
+    "title": "Mimo 无线下载原片很慢，是在用蓝牙传视频吗？",
+    "scope": "Osmo Action 4 · 原片无线下载、蓝牙辅助连接与大文件备份",
+    "queries": [
+      "Mimo 无线下载很慢，是用蓝牙传视频吗",
+      "为什么十几分钟的视频传到手机等了半天",
+      "蓝牙传片慢怎么换成 Wi-Fi",
+      "Mimo 下载原片速度特别慢怎么办",
+      "相机连手机传大文件怎么提速",
+      "只开蓝牙能下载相机里的视频吗",
+      "蓝牙配对完 Mimo 没反应怎么传视频",
+      "长视频无线传到手机太慢可以改接电脑吗"
+    ],
+    "keywords": [
+      "无线传片",
+      "蓝牙传视频",
+      "Wi-Fi 下载",
+      "下载太慢",
+      "原片下载",
+      "长视频",
+      "大文件",
+      "传输速度"
+    ],
+    "answer": "Action 4 通过 Wi-Fi 与手机无线连接。Mimo 提示开启蓝牙，是为了方便加入相机 Wi-Fi，不能据此判断长视频在走蓝牙。先确认等的是下载原片，还是剪辑后生成成片。",
+    "steps": [
+      "打开手机 Wi-Fi 和蓝牙，在 DJI Mimo 内连接相机。如果曾从手机蓝牙列表直接配对相机，且 Mimo 无响应，先断开这条直连，再从 Mimo 重新连接。",
+      "打开相机回放，选一段短片点「下载」，完成后在手机本地播放。若原片已在本地，只有剪辑后生成视频时慢，请单独排查导出环节。",
+      "长视频可改用 USB-C 数据线接电脑，在相机上选择「文件传输」。想在 Mimo 内有线下载，先核对设备是否属于官方列出的 USB-C 接口 iPhone 或 iPad。"
+    ],
+    "check": "记录文件大小、下载耗时和是否中断。仅凭成片时长无法判断传输速度。iPad 插线后掉电快也不能直接套用 iPhone 15 的配件耗电报错指引，请保留具体提示和接口信息。",
+    "sources": [
+      {
+        "title": "大疆 · Osmo 360 系列/Osmo Action 系列无线连接功能介绍",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006964&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "无线连接方式 · Wi-Fi、蓝牙辅助加入网络及误直连处理"
+      },
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 20、22–23 页 · 手机与电脑传输媒体文件、连接 DJI Mimo 和管理本地素材"
+      },
+      {
+        "title": "大疆 · DJI Mimo 有线连接与素材导出",
+        "url": "https://repair.dji.com/help/content?customId=01700043547&lang=zh-CN&paperDocType=ARTICLE&re=CN&spaceId=17",
+        "section": "有线下载大文件 · 适用机型、接口与其他导出方式"
+      },
+      {
+        "title": "大疆 · Osmo 系列产品如何使用 OTG 功能连接手机",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400007307&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "iOS 连接顺序及常见问题 · 配件耗电量过大的提示针对 iPhone 15 系列"
+      }
+    ]
+  },
+  {
+    "id": "D22",
+    "title": "三拼 Live 为什么变短，发出去又不动了？",
+    "scope": "Osmo Action 4 · DJI Mimo 实况合成与系统相册预览",
+    "queries": [
+      "三拼实况为什么合起来时间更短",
+      "三拼 Live 的时长按哪张算",
+      "实况发小红书就不动了",
+      "实况在 Mimo 不动相册能动",
+      "三星手机实况照片没声音",
+      "vivo 实况有一张图一个视频能删吗",
+      "三拼实况的图标在哪",
+      "Live 三拼怎么导出"
+    ],
+    "keywords": [
+      "实况照片",
+      "三拼时长",
+      "Live",
+      "系统相册",
+      "静音",
+      "vivo",
+      "三星",
+      "发布后不动"
+    ],
+    "answer": "Mimo 三拼实况的时长跟三张原始实况里最短的一张一致。若只有分享后不动，先在手机系统相册验证本机文件。",
+    "steps": [
+      "更新 DJI Mimo，在相册中打开视频，点「截屏 → 实况照片」，检查右侧是否有 Live 和三拼入口。选择三段前先核对每段的长度。",
+      "在系统相册中预览。大疆说明部分版本的 Mimo 相册不能预览动态效果。三星相册若默认静音，检查播放设置。",
+      "如果 vivo 系统相册里同时生成图片和配套短视频，请保留两者。若本机能动、上传后变静态，再检查接收平台对该手机和系统的实况格式支持。"
+    ],
+    "check": "只有分享后才变静态时，先保留原文件。不能据此断定相机录制异常，也不能保证所有平台都能播放动态效果。",
+    "sources": [
+      {
+        "title": "DJI Mimo App Live 图片导出指引",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400011675&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "适用产品与常见问题 1–4 · 实况照片、动态预览、分享兼容与三拼时长"
+      }
+    ]
+  },
+  {
+    "id": "J21",
+    "title": "长按了还是关不了机，先看哪个键？",
+    "scope": "Osmo Action 4 · 正常关机、误触快拍与待机计时",
+    "queries": [
+      "大疆 Action 4 怎么关不了机呢",
+      "长按怎么关机",
+      "按关机键又录像了",
+      "关不了机是不是只能拔电池",
+      "怎样设置自动关机时间",
+      "长按侧面 QS 无法关机",
+      "关不掉电源",
+      "按了一下怎么只切换模式"
+    ],
+    "keywords": [
+      "关机键",
+      "无法关机",
+      "关不了机",
+      "自动关机",
+      "快速切换",
+      "QS",
+      "误触快拍"
+    ],
+    "answer": "先确认按的是左侧快速切换键（QS）。开机状态下长按约 1 秒可正常关机。短按会切换模式，顶部的拍摄键还能触发快拍。",
+    "steps": [
+      "先看录制计时是否在走。正在录像时，短按顶部拍摄键结束录制，等素材保存。若正在升级固件，请等升级完成。",
+      "在正常取景状态长按左侧 QS 键约 1 秒。若只是屏幕变暗，核对是否仍在计时，屏幕熄灭时仍可能继续录像。",
+      "想让闲置的相机自行关机，可从屏幕顶部下滑，在系统设置里调整「自动关机」时间。「开录后熄屏」只管屏幕显示。"
+    ],
+    "check": "若机身完全卡死、按键无响应或关机后反复重启，暂停拍摄，记录屏幕提示及是否外接供电，联系 DJI 支持。不要在写卡或升级时拔卡、拔电池。",
+    "sources": [
+      {
+        "title": "大疆 · Osmo 系列产品开/关机操作指南",
+        "url": "https://repair.dji.com/help/content?customId=01700006839&documentType=&lang=zh-CN&paperDocType=ARTICLE&re=CN&spaceId=17",
+        "section": "Osmo Action 4 / 3 · 开机、关机"
+      },
+      {
+        "title": "大疆 · Osmo Action 4 新手快速攻略",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400008145&lang=zh-CN&re=CN&spaceId=34",
+        "section": "开机激活 · 机身左侧快速切换按键"
+      },
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 11、16–17、26 页 · 按键功能、SnapShot、自动关机与固件升级"
+      }
+    ]
+  },
+  {
+    "id": "J22",
+    "title": "从没下水，镜头散雾后又起雾，随心换到期能免费修吗？",
+    "scope": "Osmo Action 4 · 反复起雾、排湿建议与中国大陆维修费用",
+    "keywords": [
+      "反复起雾",
+      "水雾复发",
+      "没有下水",
+      "随心换到期",
+      "保外检测",
+      "免费维修",
+      "开仓排湿",
+      "镜组水汽"
+    ],
+    "queries": [
+      "没下过水，镜头雾气散了又起，随心换刚到期能免费修吗",
+      "镜头反复起雾要不要送检",
+      "没下水怎么镜片里总有水雾",
+      "每次录视频都起雾，放着又好了",
+      "镜头里老有水汽，打开电池仓拍二十分钟管用吗",
+      "有人说镜头起雾可以免费换新，是真的吗",
+      "镜片雾气擦不掉，录一会儿又来",
+      "随心换过期后镜头反复起白雾怎么处理"
+    ],
+    "answer": "雾散后反复出现并影响成片，建议暂停拍摄，联系大疆检测。没有下过水也无法凭描述判断水汽在哪一层。随心换到期后，仍需单独核对产品保修状态和故障原因。",
+    "steps": [
+      "如有机内水滴、仓内潮湿或疑似进液，停止使用和充电，不再开机试拍。用干净软布吸干外部可见水分，联系大疆送检。",
+      "若只有保护盖外表面发雾，等相机关机、冷却后用镜头布轻拭。可拆的是玻璃保护盖。外侧擦净后仍有雾，或怀疑在镜组内部时，不要拆镜组、反复拧盖或用吹风机吹。",
+      "未查到适用于 Action 4 的公开官方指引支持打开电池仓高规格录像排湿。保留已有样片和起雾时的环境、持续时间及复发记录，向大疆说明情况，无需重新录制来证明故障。"
+    ],
+    "check": "请向大疆确认检测结论。保修期内符合条件的非人为性能故障可获免费维修或置换，保外维修以检测后报价为准。其他用户的免费经历不能保证本次也免费。",
+    "sources": [
+      {
+        "title": "大疆 · Osmo Action 4 新手快速攻略",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400008145&lang=zh-CN&re=CN&spaceId=34",
+        "section": "入水使用与清洁注意事项、DJI Care 随心换增值服务说明"
+      },
+      {
+        "title": "大疆 · Osmo Action 系列使用注意事项",
+        "url": "https://repair.dji.com/help/content?customId=01700006932&lang=zh-CN&paperDocType=ARTICLE&re=CN&spaceId=17",
+        "section": "适用 Action 4 · 镜头保护盖使用第 1–4 条，关机降温、完全晾干与防尘"
+      },
+      {
+        "title": "大疆 · Osmo Action 系列保护盖安装拆卸方法",
+        "url": "https://support.dji.com/help/content?customId=01700006937&documentType=&lang=zh-CN&paperDocType=ARTICLE&re=CN&spaceId=17",
+        "section": "玻璃镜头保护盖拆装方法，适用产品含 Osmo Action 4"
+      },
+      {
+        "title": "大疆 · 手持系列产品进水、落水",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400006754&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "解决方案 → Osmo Action 系列第 1–3 条，避免再次通电并送检"
+      },
+      {
+        "title": "大疆 · 自助寄修常见问题",
+        "url": "https://repair.dji.com/help/content?customId=01700007668&documentType=&lang=zh-CN&paperDocType=ARTICLE&re=CN&spaceId=17",
+        "section": "第 5 问 · 维修费用怎么收取"
+      }
+    ]
+  },
+  {
+    "id": "J23",
+    "title": "还没激活就显示「在保中」，保修从哪天算？",
+    "scope": "Osmo Action 4 · 中国大陆新购机身的激活时间与保修状态",
+    "keywords": [
+      "预计保修",
+      "在保中",
+      "保修期",
+      "激活时间",
+      "设备信息查询",
+      "签收",
+      "收货次日",
+      "购买凭证"
+    ],
+    "queries": [
+      "还没激活怎么就显示在保中",
+      "新机没开封就有预计保修日期正常吗",
+      "Action 4 的保修期从签收还是激活那天算",
+      "晚一个月激活可以推迟起保时间吗",
+      "保修期是出厂加九十天开始算吗",
+      "在哪查我这台机器的激活时间",
+      "保修到期日和收货时间对不上怎么办",
+      "设备信息查询里保修状态和随心换有效期怎么区分"
+    ],
+    "answer": "「在保中」不能单独证明相机已经激活。按大疆中国大陆的说明，新购机身从收货次日起算保修期，晚激活不会推迟起算日。",
+    "steps": [
+      "进入「DJI 大疆服务」小程序，打开「设备信息查询」，用页面的扫码功能扫描包装上的条码或机身二维码。请勿把序列号或二维码发到这里。",
+      "分别查看「激活时间」和「保修期状态」。另购的 DJI Care 随心换有独立的置换有效期，核对时看清栏目。",
+      "用订单签收记录核对实际收货日，保留发票、付款记录等凭证。若页面标有「预计」，不要根据该日期反推出厂或激活时间。"
+    ],
+    "check": "若日期仍有出入，或新机出现早于收货日的激活记录，请带购买凭证向大疆技术支持核实。仅凭预计日期无法判断新旧，也未查到适用于本机的「出厂加 90 天」预计算法。",
+    "sources": [
+      {
+        "title": "大疆 · 如何查询设备信息",
+        "url": "https://repair.dji.com/help/content?customId=01700006853&lang=zh-CN&paperDocType=ARTICLE&re=CN&spaceId=17",
+        "section": "中国大陆 · 适用产品含手持摄影。查询方法一、三及其后保修说明，设备信息查询可查项目与常见问题"
+      },
+      {
+        "title": "大疆 · Osmo Action 4 新手快速攻略",
+        "url": "https://repair.dji.com/help/content?customId=01700008145&documentType=&lang=zh-CN&paperDocType=ARTICLE&re=CN&spaceId=17",
+        "section": "开箱激活 → 产品激活，DJI Care 随心换增值服务介绍"
+      }
+    ]
+  },
+  {
+    "id": "K24",
+    "title": "演唱会灯光忽明忽暗，照着别人的参数拍却很黑？",
+    "scope": "Osmo Action 4 · 普通视频、变化的舞台灯光与暗场曝光",
+    "queries": [
+      "拍演唱会套了别人的参数还是太暗",
+      "演唱会灯光忽明忽暗用什么曝光",
+      "演唱会拍舞台人脸发黑怎么调",
+      "音乐节大屏幕很亮人却看不清",
+      "演唱会录视频能点一下歌手测光吗",
+      "舞台暗场开了弱光增稳反而更黑",
+      "演唱会用 4K60 还是 4K30",
+      "舞台灯光一直变可以固定快门和 ISO 吗"
+    ],
+    "keywords": [
+      "演唱会",
+      "舞台",
+      "音乐节",
+      "灯光忽明忽暗",
+      "暗场",
+      "评价测光",
+      "弱光增稳",
+      "低光增强"
+    ],
+    "answer": "换座位或换一组舞台灯，照搬的手动曝光就可能不合适。先用自动曝光试拍一段明暗变化。Action 4 会综合画面测光，点歌手的脸无法单独对脸测光。",
+    "steps": [
+      "在「视频」取景页点右侧参数，进入 PRO 的图像设置，把曝光切到自动。固定机位，回看亮灯时脸部有没有白成一片、暗场时还能不能看清人。",
+      "如果开了「弱光增稳」，可在视频普通模式下关掉它，其他设置不变再拍一段。光线很暗时，这项功能可能让画面变暗，或使抗闪烁失效。",
+      "若主要是暗部噪点，可试 4K 16:9、30 帧/秒、超强增稳 RS 和自动「低光增强」。4K 60 帧/秒不在该功能支持的组合里。"
+    ],
+    "check": "对比同一机位的原片。若舞台亮度稳定，画面仍有滚动黑条，再查灯光频闪。现场能否携带相机和录像，请以主办方规定为准。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 14 页 · 视频普通模式的弱光增稳、低光增强及 PRO 曝光"
+      },
+      {
+        "title": "DJI Osmo Action 4 常见问题",
+        "url": "https://www.dji.com/cn/osmo-action-4/faq",
+        "section": "相机 → 评价测光、点测光限制和自动低光增强。操作 → PRO 曝光参数"
+      },
+      {
+        "title": "大疆帮助中心 · Osmo Action 4 低光增强模式",
+        "url": "https://repair.dji.com/help/content?customId=01700008287&lang=zh-CN&paperDocType=ARTICLE&re=CN&spaceId=17",
+        "section": "自动低光增强的作用及 4K 16:9 帧率、增稳组合"
+      }
+    ]
+  },
+  {
+    "id": "K25",
+    "title": "泳池拍自由泳，设成 4K 60 帧就能拍得通透吗？",
+    "scope": "Osmo Action 4 · 密封完好的相机、泳池水下视频与后期调色",
+    "queries": [
+      "泳池里拍自由泳怎么拍得通透",
+      "水下拍视频用 4K60 就会很清楚吗",
+      "游泳池拍出来偏蓝怎么调",
+      "自由泳想拍清划水动作怎么设帧率",
+      "室内游泳馆拍视频发暗怎么办",
+      "下水拍游泳需要固定白平衡吗",
+      "水下视频偏色能在后期调吗",
+      "游泳拍出来灰蒙蒙的怎么对比原片"
+    ],
+    "keywords": [
+      "游泳池",
+      "泳池",
+      "自由泳",
+      "水下画质",
+      "通透",
+      "4K60",
+      "水下偏色",
+      "水下调色",
+      "LightCut"
+    ],
+    "answer": "先确认相机完好、密封可靠。4K 60 帧/秒可用来记录划水动作，但没有保证水下通透的固定参数。先分清是画面偏暗、偏色，还是连池壁线条都看不清。",
+    "steps": [
+      "下水前清洁并拧紧镜头保护盖，检查胶圈，锁好电池仓盖并合紧 USB-C 盖。密封存疑就不要下水。长时间水下拍摄建议用配套防水壳，避免高速冲击入水。",
+      "先在岸上设好普通视频、4K 16:9、60 帧/秒。点右侧参数，在 PRO 中选自动曝光、自动白平衡和普通色彩。别挡住机身正面标识中字母 O 处的色温传感器。",
+      "在同一泳道试拍一小段，比较池壁线条和划水动作。若室内光线暗、噪点多，可在岸上改试 4K 16:9、30 帧/秒、RS 和自动低光增强。",
+      "若轮廓清楚但颜色偏蓝，可用 LightCut 的水下调色功能在副本上对比。若远处都雾蒙蒙，先对比水体能见度、光线和镜头保护盖的洁净程度。"
+    ],
+    "check": "出水后，密封完好时用淡水冲洗外部并自然晾干，再开盖。怀疑进液时停止使用和充电，联系 DJI。",
+    "sources": [
+      {
+        "title": "大疆帮助中心 · Osmo Action 4 新手快速攻略",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400008145&lang=zh-CN&re=CN&spaceId=34",
+        "section": "入水使用注意事项第 1–7 项、清洁注意事项第 1 项"
+      },
+      {
+        "title": "DJI Osmo Action 4 技术参数",
+        "url": "https://www.dji.com/cn/osmo-action-4/specs",
+        "section": "通用 → 防水及长时间水下拍摄。相机 → 普通录像 4K 16:9 帧率"
+      },
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 14 页 · 视频 PRO 曝光、白平衡、色彩和低光增强"
+      },
+      {
+        "title": "DJI Osmo Action 4 常见问题",
+        "url": "https://www.dji.com/cn/osmo-action-4/faq",
+        "section": "相机 → 色温传感器和自动低光增强。LightCut App → 连接 Action 4 后可用的水下调色功能"
+      }
+    ]
+  },
+  {
+    "id": "K26",
+    "title": "视频截帧、实况三拼和相机照片，哪一步变糊了？",
+    "scope": "Osmo Action 4 · 照片清晰度、视频截帧和后期对照",
+    "queries": [
+      "录像看着比拍照清楚是为什么",
+      "实况是直接拍的还是从视频里剪的",
+      "三张实况拼图看起来有点糊",
+      "拍照和截帧哪个清楚",
+      "三拼后放大有涂抹感",
+      "视频截出来做 Live 为啥不清晰",
+      "视频清晰照片不清晰",
+      "三拼图模糊怎么查"
+    ],
+    "keywords": [
+      "三拼显糊",
+      "视频选帧",
+      "画质对比",
+      "照片放大",
+      "实况截帧",
+      "直出",
+      "视频比照片清楚"
+    ],
+    "answer": "先找出最早变糊的文件。Action 4 单张照片最大为 3648×2736，4K 16:9 视频单帧是 3840×2160。画幅不同，不能只看名称就断定视频一定更清楚。",
+    "steps": [
+      "先在光线稳定处拍同一个静止主体。用相机拍一张照片和一段普通视频，在电脑或手机上看原件，尽量让主体显示得一样大。",
+      "若用 Mimo 制作实况图，在相册内打开原视频，点「截屏 → 实况照片」。选一个主体清楚的时刻，先保存单张，再与三拼成片比较。",
+      "若单张清楚、拼图或分享后才糊，保存原件与导出文件，记录成片尺寸和出现变化的环节。若相机原片也虚，回到镜头距离、光线和移动速度排查。"
+    ],
+    "check": "先看手机系统相册，再看分享后的副本。颜色还原能改变呈现效果，无法让失焦的细节重新清晰。没有固定的三拼画质损失比例。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 技术参数",
+        "url": "https://www.dji.com/cn/osmo-action-4/specs",
+        "section": "相机 · 镜头焦点范围、最大照片尺寸、普通录像"
+      },
+      {
+        "title": "DJI Mimo App Live 图片导出指引",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400011675&documentType=artical&lang=zh-CN&paperDocType=paper&re=CN&spaceId=34",
+        "section": "适用产品与常见问题 1–4 · 实况照片、动态预览、分享兼容与三拼时长"
+      },
+      {
+        "title": "DJI Osmo Action 4 用户手册 v1.2",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230906/DJI_Osmo_Action_4_User_Manual_v1.2_chs.pdf",
+        "section": "第 14、19–20 页 · 拍照格式、录像规格与媒体传输"
+      }
+    ]
+  },
+  {
+    "id": "K27",
+    "title": "贴近拍花对不上焦，改 4K50、HDR 或补光有用吗？",
+    "scope": "Osmo Action 4 · 近距离画面发虚与光线、颜色的区分",
+    "queries": [
+      "4K50拍脚下的花怎么对不上焦",
+      "拍花糊了需要买补光灯吗",
+      "贴近花草开HDR能变清晰吗",
+      "近拍糊用D-Log M能解决吗",
+      "拍桌面小东西不能自动对焦",
+      "拍叶子背景清楚花瓣模糊",
+      "相机挨着物体拍摄对不上焦",
+      "拍花调到4K还是看不清"
+    ],
+    "keywords": [
+      "脚下的花",
+      "近拍模糊",
+      "补光灯",
+      "微距",
+      "4K50",
+      "泛焦",
+      "最近对焦距离",
+      "HDR"
+    ],
+    "answer": "先退到离花至少 40 厘米的位置再拍。Action 4 的焦点范围从 0.4 米开始。换帧率、改变色彩或补光，都不能缩短这个最近距离。",
+    "steps": [
+      "在明亮处把镜头保护盖外侧擦净，用 1× 对着静止花朵，分别在约半米和一米处拍。保留两段原片，先不加滤镜。",
+      "如果远处清晰、靠近就虚，先留足距离，再按需要裁剪。若只是花随风动时出现拖影，换静止主体复查，分开判断运动与距离。",
+      "如果边缘已经清晰，只是颜色发灰，再查色彩模式与白平衡。大疆说明 Action 4 视频无需单独开启 HDR，不必寻找 HDR 对焦开关。"
+    ],
+    "check": "若不同距离的静止主体在光线充足时都模糊，检查是否有污渍或起雾，保留原片联系大疆。仅凭这一现象不建议先买配件。",
+    "sources": [
+      {
+        "title": "DJI Osmo Action 4 技术参数",
+        "url": "https://www.dji.com/cn/osmo-action-4/specs",
+        "section": "相机 · 镜头焦点范围、最大照片尺寸、普通录像"
+      },
+      {
+        "title": "DJI Osmo Action 4 常见问题",
+        "url": "https://www.dji.com/cn/osmo-action-4/faq",
+        "section": "相机 · 焦点范围与 HDR 视频（Can I shoot HDR videos）"
+      },
+      {
+        "title": "Osmo Action 4 新手快速攻略",
+        "url": "https://support.dji.com/help/content?customId=zh-cn03400008145&lang=zh-CN&re=CN&spaceId=34",
+        "section": "保养及清洁 · 镜头保护盖"
+      }
+    ]
+  }
+]

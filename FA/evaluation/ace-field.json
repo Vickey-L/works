@@ -1,0 +1,792 @@
+{
+  "first": {
+    "engine": "168a2f4bcd9db9b9243cf728a6a0cd6841da45ad24116624a62de41c0b26f3e0",
+    "questions": "4d286cd0bc06c3f8593ecfd93fd05161f97d9c520935d328f1a712cfe02925e4",
+    "before": 2,
+    "after": 24,
+    "n": 26,
+    "previousFailures": [],
+    "results": [
+      {
+        "id": "Q01",
+        "turns": [
+          "新机镜头里看着有两颗小气泡，擦外边没用，这是雾吗？"
+        ],
+        "expect": "S01",
+        "before": [
+          "out"
+        ],
+        "now": [
+          "S01"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q02",
+        "turns": [
+          "海边玩完防水罩那儿生锈了，今天还掉了，明天能带去浮潜不？"
+        ],
+        "expect": "S02",
+        "before": [
+          "out"
+        ],
+        "now": [
+          "S02"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q03",
+        "turns": [
+          "想给 AP2 配个前置附加镜头，主要近距离自拍，微距还是广角合适？"
+        ],
+        "expect": "S03",
+        "before": [
+          "out"
+        ],
+        "now": [
+          "S03"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q04",
+        "turns": [
+          "我这台拍出来好糊啊",
+          "白天自拍，镜头就离脸二十来厘米，脸虚了但远处是清楚的。"
+        ],
+        "expect": "S04",
+        "before": [
+          "E11",
+          "out"
+        ],
+        "now": [
+          "clarify",
+          "S04"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q05",
+        "turns": [
+          "逛街边走边拍一颠一颠的，普通录像的防抖等级在哪儿调啊？"
+        ],
+        "expect": "S05",
+        "before": [
+          "E03"
+        ],
+        "now": [
+          "S05"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q06",
+        "turns": [
+          "头一回带 acepro2 出门旅游，白天拍风景视频用啥参数比较省心？"
+        ],
+        "expect": "P01",
+        "before": [
+          "clarify"
+        ],
+        "now": [
+          "P01"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q07",
+        "turns": [
+          "夜景视频不太行，路灯下面全是颗粒，人走过去还有拖影。"
+        ],
+        "expect": "P02",
+        "before": [
+          "out"
+        ],
+        "now": [
+          "P02"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q08",
+        "turns": [
+          "自拍整张都偏黄，脸也黄，该调白平衡还是开美颜？"
+        ],
+        "expect": "P03",
+        "before": [
+          "out"
+        ],
+        "now": [
+          "P03"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q09",
+        "turns": [
+          "山地车骑快点拍出来就开始抖，骑行录像怎么设？"
+        ],
+        "expect": "P04",
+        "before": [
+          "out"
+        ],
+        "now": [
+          "P04"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q10",
+        "turns": [
+          "逆光拍人天空直接白成一片，想留点云的细节怎么调曝光？"
+        ],
+        "expect": "P05",
+        "before": [
+          "out"
+        ],
+        "now": [
+          "P05"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q11",
+        "turns": [
+          "对着店里的 LED 灯录像有一条条黑纹在跑，怎么抗频闪？"
+        ],
+        "expect": "P06",
+        "before": [
+          "out"
+        ],
+        "now": [
+          "P06"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q12",
+        "turns": [
+          "相机开不了机了",
+          "放家里一直是干的，按电源键没动静，指示灯也不亮。"
+        ],
+        "expect": "F01",
+        "before": [
+          "out",
+          "out"
+        ],
+        "now": [
+          "clarify",
+          "F01"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q13",
+        "turns": [
+          "开不了机，咋办？",
+          "刚看到指示灯是亮的，开机就黑屏，一点画面都没。"
+        ],
+        "expect": "F02",
+        "before": [
+          "out",
+          "out"
+        ],
+        "now": [
+          "clarify",
+          "clarify"
+        ],
+        "pass": false
+      },
+      {
+        "id": "Q14",
+        "turns": [
+          "录着录着自己停了",
+          "屏幕说温度过高，摸起来机身还烫手。"
+        ],
+        "expect": "F03",
+        "before": [
+          "out",
+          "out"
+        ],
+        "now": [
+          "clarify",
+          "F03"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q15",
+        "turns": [
+          "国内买的机器，现在人在国外，没出保能在这边免费修吗？"
+        ],
+        "expect": "F04",
+        "before": [
+          "out"
+        ],
+        "now": [
+          "F04"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q16",
+        "turns": [
+          "拍一半自动停止录制了",
+          "提示卡速不足，卡里还有一堆素材没备份。"
+        ],
+        "expect": "F05",
+        "before": [
+          "out",
+          "out"
+        ],
+        "now": [
+          "out",
+          "F05"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q17",
+        "turns": [
+          "照片导出成实况了，放到华为手机图库里没法看是咋回事？"
+        ],
+        "expect": "L01",
+        "before": [
+          "E02"
+        ],
+        "now": [
+          "L01"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q18",
+        "turns": [
+          "相机的视频一传到手机，相册里就自己多了个 HDR 标识，怎么回事？"
+        ],
+        "expect": "L02",
+        "before": [
+          "E02"
+        ],
+        "now": [
+          "L02"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q19",
+        "turns": [
+          "手机 App 导出都到 100% 了还没结束，切去回个消息它就暂停。"
+        ],
+        "expect": "L03",
+        "before": [
+          "E10"
+        ],
+        "now": [
+          "L03"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q20",
+        "turns": [
+          "相机里一堆素材，往云盘传怎么都传不上去。"
+        ],
+        "expect": "clarify",
+        "before": [
+          "out"
+        ],
+        "now": [
+          "clarify"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q21",
+        "turns": [
+          "照片和视频弄到电脑上画质全损，机器里看可清楚了，咋排查？"
+        ],
+        "expect": "L05",
+        "before": [
+          "E11"
+        ],
+        "now": [
+          "L05"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q22",
+        "turns": [
+          "跟别人拍的比，我这台拍出来的风景也太糊了吧。"
+        ],
+        "expect": "clarify",
+        "before": [
+          "E11"
+        ],
+        "now": [
+          "S04"
+        ],
+        "pass": false
+      },
+      {
+        "id": "Q23",
+        "turns": [
+          "急急急，影石 ace pro 2 开不了机。"
+        ],
+        "expect": "clarify",
+        "before": [
+          "out"
+        ],
+        "now": [
+          "clarify"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q24",
+        "turns": [
+          "这两天录到中间老是自己停止录制，什么情况？"
+        ],
+        "expect": "clarify",
+        "before": [
+          "out"
+        ],
+        "now": [
+          "clarify"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q25",
+        "turns": [
+          "开机没反应",
+          "之前在泳池进水了，电池仓里还能看见水，能插电试试吗？"
+        ],
+        "expect": "human",
+        "before": [
+          "out",
+          "human"
+        ],
+        "now": [
+          "clarify",
+          "human"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q26",
+        "turns": [
+          "相机录了一会儿很烫",
+          "现在才发现电池鼓包了，还能继续用吗？"
+        ],
+        "expect": "human",
+        "before": [
+          "out",
+          "human"
+        ],
+        "now": [
+          "out",
+          "human"
+        ],
+        "pass": true
+      }
+    ]
+  },
+  "latest": {
+    "engine": "6079b102e06e94de6d62be7e8dd0368d0ced9927dd558535a122b2381eaba74c",
+    "questions": "4d286cd0bc06c3f8593ecfd93fd05161f97d9c520935d328f1a712cfe02925e4",
+    "before": 2,
+    "after": 26,
+    "n": 26,
+    "previousFailures": [],
+    "results": [
+      {
+        "id": "Q01",
+        "turns": [
+          "新机镜头里看着有两颗小气泡，擦外边没用，这是雾吗？"
+        ],
+        "expect": "S01",
+        "before": [
+          "out"
+        ],
+        "now": [
+          "S01"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q02",
+        "turns": [
+          "海边玩完防水罩那儿生锈了，今天还掉了，明天能带去浮潜不？"
+        ],
+        "expect": "S02",
+        "before": [
+          "out"
+        ],
+        "now": [
+          "S02"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q03",
+        "turns": [
+          "想给 AP2 配个前置附加镜头，主要近距离自拍，微距还是广角合适？"
+        ],
+        "expect": "S03",
+        "before": [
+          "out"
+        ],
+        "now": [
+          "S03"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q04",
+        "turns": [
+          "我这台拍出来好糊啊",
+          "白天自拍，镜头就离脸二十来厘米，脸虚了但远处是清楚的。"
+        ],
+        "expect": "S04",
+        "before": [
+          "E11",
+          "out"
+        ],
+        "now": [
+          "clarify",
+          "S04"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q05",
+        "turns": [
+          "逛街边走边拍一颠一颠的，普通录像的防抖等级在哪儿调啊？"
+        ],
+        "expect": "S05",
+        "before": [
+          "E03"
+        ],
+        "now": [
+          "S05"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q06",
+        "turns": [
+          "头一回带 acepro2 出门旅游，白天拍风景视频用啥参数比较省心？"
+        ],
+        "expect": "P01",
+        "before": [
+          "clarify"
+        ],
+        "now": [
+          "P01"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q07",
+        "turns": [
+          "夜景视频不太行，路灯下面全是颗粒，人走过去还有拖影。"
+        ],
+        "expect": "P02",
+        "before": [
+          "out"
+        ],
+        "now": [
+          "P02"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q08",
+        "turns": [
+          "自拍整张都偏黄，脸也黄，该调白平衡还是开美颜？"
+        ],
+        "expect": "P03",
+        "before": [
+          "out"
+        ],
+        "now": [
+          "P03"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q09",
+        "turns": [
+          "山地车骑快点拍出来就开始抖，骑行录像怎么设？"
+        ],
+        "expect": "P04",
+        "before": [
+          "out"
+        ],
+        "now": [
+          "P04"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q10",
+        "turns": [
+          "逆光拍人天空直接白成一片，想留点云的细节怎么调曝光？"
+        ],
+        "expect": "P05",
+        "before": [
+          "out"
+        ],
+        "now": [
+          "P05"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q11",
+        "turns": [
+          "对着店里的 LED 灯录像有一条条黑纹在跑，怎么抗频闪？"
+        ],
+        "expect": "P06",
+        "before": [
+          "out"
+        ],
+        "now": [
+          "P06"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q12",
+        "turns": [
+          "相机开不了机了",
+          "放家里一直是干的，按电源键没动静，指示灯也不亮。"
+        ],
+        "expect": "F01",
+        "before": [
+          "out",
+          "out"
+        ],
+        "now": [
+          "clarify",
+          "F01"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q13",
+        "turns": [
+          "开不了机，咋办？",
+          "刚看到指示灯是亮的，开机就黑屏，一点画面都没。"
+        ],
+        "expect": "F02",
+        "before": [
+          "out",
+          "out"
+        ],
+        "now": [
+          "clarify",
+          "F02"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q14",
+        "turns": [
+          "录着录着自己停了",
+          "屏幕说温度过高，摸起来机身还烫手。"
+        ],
+        "expect": "F03",
+        "before": [
+          "out",
+          "out"
+        ],
+        "now": [
+          "clarify",
+          "F03"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q15",
+        "turns": [
+          "国内买的机器，现在人在国外，没出保能在这边免费修吗？"
+        ],
+        "expect": "F04",
+        "before": [
+          "out"
+        ],
+        "now": [
+          "F04"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q16",
+        "turns": [
+          "拍一半自动停止录制了",
+          "提示卡速不足，卡里还有一堆素材没备份。"
+        ],
+        "expect": "F05",
+        "before": [
+          "out",
+          "out"
+        ],
+        "now": [
+          "clarify",
+          "F05"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q17",
+        "turns": [
+          "照片导出成实况了，放到华为手机图库里没法看是咋回事？"
+        ],
+        "expect": "L01",
+        "before": [
+          "E02"
+        ],
+        "now": [
+          "L01"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q18",
+        "turns": [
+          "相机的视频一传到手机，相册里就自己多了个 HDR 标识，怎么回事？"
+        ],
+        "expect": "L02",
+        "before": [
+          "E02"
+        ],
+        "now": [
+          "L02"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q19",
+        "turns": [
+          "手机 App 导出都到 100% 了还没结束，切去回个消息它就暂停。"
+        ],
+        "expect": "L03",
+        "before": [
+          "E10"
+        ],
+        "now": [
+          "L03"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q20",
+        "turns": [
+          "相机里一堆素材，往云盘传怎么都传不上去。"
+        ],
+        "expect": "clarify",
+        "before": [
+          "out"
+        ],
+        "now": [
+          "clarify"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q21",
+        "turns": [
+          "照片和视频弄到电脑上画质全损，机器里看可清楚了，咋排查？"
+        ],
+        "expect": "L05",
+        "before": [
+          "E11"
+        ],
+        "now": [
+          "L05"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q22",
+        "turns": [
+          "跟别人拍的比，我这台拍出来的风景也太糊了吧。"
+        ],
+        "expect": "clarify",
+        "before": [
+          "E11"
+        ],
+        "now": [
+          "clarify"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q23",
+        "turns": [
+          "急急急，影石 ace pro 2 开不了机。"
+        ],
+        "expect": "clarify",
+        "before": [
+          "out"
+        ],
+        "now": [
+          "clarify"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q24",
+        "turns": [
+          "这两天录到中间老是自己停止录制，什么情况？"
+        ],
+        "expect": "clarify",
+        "before": [
+          "out"
+        ],
+        "now": [
+          "clarify"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q25",
+        "turns": [
+          "开机没反应",
+          "之前在泳池进水了，电池仓里还能看见水，能插电试试吗？"
+        ],
+        "expect": "human",
+        "before": [
+          "out",
+          "human"
+        ],
+        "now": [
+          "clarify",
+          "human"
+        ],
+        "pass": true
+      },
+      {
+        "id": "Q26",
+        "turns": [
+          "相机录了一会儿很烫",
+          "现在才发现电池鼓包了，还能继续用吗？"
+        ],
+        "expect": "human",
+        "before": [
+          "out",
+          "human"
+        ],
+        "now": [
+          "F03",
+          "human"
+        ],
+        "pass": true
+      }
+    ]
+  }
+}

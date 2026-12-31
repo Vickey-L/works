@@ -1,0 +1,797 @@
+{
+  "status": "字词检索模式",
+  "sets": [
+    {
+      "prefix": "H",
+      "finalMatch": "28/28",
+      "stepPass": "36/36",
+      "fullMulti": "8/8"
+    },
+    {
+      "prefix": "R",
+      "finalMatch": "20/20",
+      "stepPass": "34/34",
+      "fullMulti": "13/13"
+    }
+  ],
+  "cases": [
+    {
+      "key": "H01",
+      "device": "ace",
+      "turns": [
+        {
+          "expect": "C08",
+          "got": "C08",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H02",
+      "device": "ace",
+      "turns": [
+        {
+          "expect": "E01",
+          "got": "E01",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H03",
+      "device": "ace",
+      "turns": [
+        {
+          "expect": "L02",
+          "got": "L02",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H04",
+      "device": "ace",
+      "turns": [
+        {
+          "expect": "S04",
+          "got": "S04",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H05",
+      "device": "ace",
+      "turns": [
+        {
+          "expect": "P05",
+          "got": "P05",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H06",
+      "device": "ace",
+      "turns": [
+        {
+          "expect": "B07",
+          "got": "B07",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H07",
+      "device": "ace",
+      "turns": [
+        {
+          "expect": "C15",
+          "got": "C15",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H08",
+      "device": "ace",
+      "turns": [
+        {
+          "expect": "out",
+          "got": "out",
+          "source": null,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H09",
+      "device": "ace",
+      "turns": [
+        {
+          "expect": "human",
+          "got": "human",
+          "source": null,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H10",
+      "device": "ace",
+      "turns": [
+        {
+          "expect": "clarify",
+          "got": "clarify",
+          "source": null,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H11",
+      "device": "ace",
+      "turns": [
+        {
+          "expect": "E08",
+          "got": "E08",
+          "source": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "expect": "E08",
+          "got": "E08",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H12",
+      "device": "ace",
+      "turns": [
+        {
+          "expect": "E13",
+          "got": "E13",
+          "source": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "expect": "L03",
+          "got": "L03",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H13",
+      "device": "ace",
+      "turns": [
+        {
+          "expect": "clarify",
+          "got": "clarify",
+          "source": null,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "expect": "C05",
+          "got": "C05",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H14",
+      "device": "ace",
+      "turns": [
+        {
+          "expect": "human",
+          "got": "human",
+          "source": null,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "expect": "human",
+          "got": "human",
+          "source": null,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H15",
+      "device": "dji",
+      "turns": [
+        {
+          "expect": "K21",
+          "got": "K21",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H16",
+      "device": "dji",
+      "turns": [
+        {
+          "expect": "K16",
+          "got": "K16",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H17",
+      "device": "dji",
+      "turns": [
+        {
+          "expect": "J19",
+          "got": "J19",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H18",
+      "device": "dji",
+      "turns": [
+        {
+          "expect": "K03",
+          "got": "K03",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H19",
+      "device": "dji",
+      "turns": [
+        {
+          "expect": "K11",
+          "got": "K11",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H20",
+      "device": "dji",
+      "turns": [
+        {
+          "expect": "K14",
+          "got": "K14",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H21",
+      "device": "dji",
+      "turns": [
+        {
+          "expect": "D17",
+          "got": "D17",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H22",
+      "device": "dji",
+      "turns": [
+        {
+          "expect": "out",
+          "got": "out",
+          "source": null,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H23",
+      "device": "dji",
+      "turns": [
+        {
+          "expect": "human",
+          "got": "human",
+          "source": null,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H24",
+      "device": "dji",
+      "turns": [
+        {
+          "expect": "clarify",
+          "got": "clarify",
+          "source": null,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H25",
+      "device": "dji",
+      "turns": [
+        {
+          "expect": "D05",
+          "got": "D05",
+          "source": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "expect": "D06",
+          "got": "D06",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H26",
+      "device": "dji",
+      "turns": [
+        {
+          "expect": "D08",
+          "got": "D08",
+          "source": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "expect": "D21",
+          "got": "D21",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H27",
+      "device": "dji",
+      "turns": [
+        {
+          "expect": "K02",
+          "got": "K02",
+          "source": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "expect": "K02",
+          "got": "K02",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "H28",
+      "device": "dji",
+      "turns": [
+        {
+          "expect": "human",
+          "got": "human",
+          "source": null,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "expect": "human",
+          "got": "human",
+          "source": null,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "R01",
+      "device": "ace",
+      "turns": [
+        {
+          "expect": "C14",
+          "got": "C14",
+          "source": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "expect": "E07",
+          "got": "E07",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "R02",
+      "device": "ace",
+      "turns": [
+        {
+          "expect": "C06",
+          "got": "C06",
+          "source": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "expect": "C05",
+          "got": "C05",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "R03",
+      "device": "ace",
+      "turns": [
+        {
+          "expect": "C10",
+          "got": "C10",
+          "source": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "expect": "E10",
+          "got": "E10",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "R04",
+      "device": "ace",
+      "turns": [
+        {
+          "expect": "B08",
+          "got": "B08",
+          "source": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "expect": "P06",
+          "got": "P06",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "R05",
+      "device": "ace",
+      "turns": [
+        {
+          "expect": "B10",
+          "got": "B10",
+          "source": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "expect": "human",
+          "got": "human",
+          "source": null,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "expect": "human",
+          "got": "human",
+          "source": null,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "R06",
+      "device": "ace",
+      "turns": [
+        {
+          "expect": "clarify",
+          "got": "clarify",
+          "source": null,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "expect": "S04",
+          "got": "S04",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "R07",
+      "device": "ace",
+      "turns": [
+        {
+          "expect": "C08",
+          "got": "C08",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "R08",
+      "device": "ace",
+      "turns": [
+        {
+          "expect": "B03",
+          "got": "B03",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "R09",
+      "device": "ace",
+      "turns": [
+        {
+          "expect": "P03",
+          "got": "P03",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "R10",
+      "device": "ace",
+      "turns": [
+        {
+          "expect": "out",
+          "got": "out",
+          "source": null,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "R11",
+      "device": "dji",
+      "turns": [
+        {
+          "expect": "D18",
+          "got": "D18",
+          "source": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "expect": "D20",
+          "got": "D20",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "R12",
+      "device": "dji",
+      "turns": [
+        {
+          "expect": "K16",
+          "got": "K16",
+          "source": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "expect": "K20",
+          "got": "K20",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "R13",
+      "device": "dji",
+      "turns": [
+        {
+          "expect": "K21",
+          "got": "K21",
+          "source": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "expect": "K22",
+          "got": "K22",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "R14",
+      "device": "dji",
+      "turns": [
+        {
+          "expect": "K02",
+          "got": "K02",
+          "source": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "expect": "K14",
+          "got": "K14",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "R15",
+      "device": "dji",
+      "turns": [
+        {
+          "expect": "D07",
+          "got": "D07",
+          "source": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "expect": "D15",
+          "got": "D15",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "R16",
+      "device": "dji",
+      "turns": [
+        {
+          "expect": "human",
+          "got": "human",
+          "source": null,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "expect": "human",
+          "got": "human",
+          "source": null,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "R17",
+      "device": "dji",
+      "turns": [
+        {
+          "expect": "K11",
+          "got": "K11",
+          "source": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "expect": "K10",
+          "got": "K10",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "R18",
+      "device": "dji",
+      "turns": [
+        {
+          "expect": "J04",
+          "got": "J04",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "R19",
+      "device": "dji",
+      "turns": [
+        {
+          "expect": "D14",
+          "got": "D14",
+          "source": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "key": "R20",
+      "device": "dji",
+      "turns": [
+        {
+          "expect": "out",
+          "got": "out",
+          "source": null,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    }
+  ]
+}

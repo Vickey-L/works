@@ -1,0 +1,258 @@
+[
+  {
+    "q": "付款时明明多扣了笔保障费，保单一直没见着，现在快递也找不着了，能帮我查查到底保上没？",
+    "c": {
+      "status": "pending",
+      "shipped": true,
+      "minutes": 20160,
+      "event": "lost",
+      "days": 9
+    },
+    "a": "human",
+    "id": "PC03",
+    "required": "付款|charge|payment"
+  },
+  {
+    "q": "I paid for package protection but never got a policy email. Now my parcel’s gone missing. Can you check if I’m covered?",
+    "c": {
+      "status": "pending",
+      "shipped": true,
+      "minutes": 20160,
+      "event": "lost",
+      "days": 9
+    },
+    "a": "human",
+    "id": "PC03",
+    "required": "付款|charge|payment"
+  },
+  {
+    "q": "我这单快递公司说找不回来了，申请赔付得拿什么证明啊？",
+    "c": {
+      "status": "active",
+      "amount": 189,
+      "shipped": true,
+      "claim": "none",
+      "policyId": "JPUS-TEST",
+      "event": "lost",
+      "days": 8
+    },
+    "a": "claim",
+    "id": "PC05",
+    "required": "截图|screenshot"
+  },
+  {
+    "q": "物流那边口头跟我说件丢了，我要报这个保障的话，得让他们开什么单子吗？",
+    "c": {
+      "status": "active",
+      "amount": 189,
+      "shipped": true,
+      "claim": "none",
+      "policyId": "JPUS-TEST",
+      "event": "lost",
+      "days": 8
+    },
+    "a": "claim",
+    "id": "PC05",
+    "required": "截图|screenshot"
+  },
+  {
+    "q": "显示昨天下午就签收了，可我连快递员电话都没接到，门口也没有啊。",
+    "c": {
+      "status": "active",
+      "amount": 189,
+      "shipped": true,
+      "claim": "none",
+      "policyId": "JPUS-TEST",
+      "event": "delivered",
+      "days": 1
+    },
+    "a": "details",
+    "id": "PC06",
+    "required": "查找|search"
+  },
+  {
+    "q": "Tracking says delivered, but I’ve checked the porch and asked my neighbors. Still no sign of it. What do I do?",
+    "c": {
+      "status": "active",
+      "amount": 189,
+      "shipped": true,
+      "claim": "none",
+      "policyId": "JPUS-TEST",
+      "event": "delivered",
+      "days": 2
+    },
+    "a": "claim",
+    "id": "PC06",
+    "required": "查找|search"
+  },
+  {
+    "q": "刚拆箱就发现相机镜头摔裂了，纸箱也瘪了一角，索赔要拍哪些地方？",
+    "c": {
+      "status": "active",
+      "amount": 189,
+      "shipped": true,
+      "claim": "none",
+      "policyId": "JPUS-TEST",
+      "event": "damaged",
+      "days": 0
+    },
+    "a": "claim",
+    "id": "PC07",
+    "required": "外包装|packaging"
+  },
+  {
+    "q": "相机寄过来磕坏了，没录开箱视频，还能拿什么证明是路上弄坏的？",
+    "c": {
+      "status": "active",
+      "amount": 189,
+      "shipped": true,
+      "claim": "none",
+      "policyId": "JPUS-TEST",
+      "event": "damaged",
+      "days": 0
+    },
+    "a": "claim",
+    "id": "PC07",
+    "required": "外包装|packaging"
+  },
+  {
+    "q": "刚收到短信让我再补几张照片，我在哪儿传呀？",
+    "c": {
+      "status": "active",
+      "amount": 189,
+      "shipped": true,
+      "claim": "supplement",
+      "policyId": "JPUS-TEST",
+      "event": "damaged",
+      "days": 3
+    },
+    "a": "evidence",
+    "id": "PC09",
+    "required": "7"
+  },
+  {
+    "q": "I got an email asking for more proof. Do I just reply with the attachments or is there somewhere to upload them?",
+    "c": {
+      "status": "active",
+      "amount": 189,
+      "shipped": true,
+      "claim": "supplement",
+      "policyId": "JPUS-TEST",
+      "event": "damaged",
+      "days": 3
+    },
+    "a": "evidence",
+    "id": "PC09",
+    "required": "7"
+  },
+  {
+    "q": "说我这单保障没生效，那之前扣的钱是退回微信吗？大概几天能到？",
+    "c": {
+      "status": "failed",
+      "event": "transit",
+      "refundDays": 2,
+      "shipped": true
+    },
+    "a": "details",
+    "id": "PC04",
+    "required": "3–5"
+  },
+  {
+    "q": "I canceled the protection last week and still don’t see a credit on my card. Where should I look for the refund?",
+    "c": {
+      "status": "canceled",
+      "event": "transit",
+      "refundDays": 5,
+      "shipped": false
+    },
+    "a": "details",
+    "id": "PC04",
+    "required": "3–5"
+  },
+  {
+    "q": "我买的灰色，店家给发了个粉色的，这也能走包裹保障吗？还是直接找店家换？",
+    "c": {
+      "status": "active",
+      "amount": 189,
+      "shipped": true,
+      "claim": "none",
+      "policyId": "JPUS-TEST",
+      "event": "transit"
+    },
+    "a": "details",
+    "id": "PC02",
+    "required": "商家|seller"
+  },
+  {
+    "q": "下单选的M，收到的衣服吊牌上写着XL，运过来倒是好好的，这种归你们管吗？",
+    "c": {
+      "status": "active",
+      "amount": 189,
+      "shipped": true,
+      "claim": "none",
+      "policyId": "JPUS-TEST",
+      "event": "transit"
+    },
+    "a": "details",
+    "id": "PC02",
+    "required": "商家|seller"
+  },
+  {
+    "q": "东西还没发货，我想了想用不着那个保障了，能单独帮我去掉吗？",
+    "c": {
+      "status": "active",
+      "amount": 189,
+      "shipped": false,
+      "claim": "none",
+      "policyId": "JPUS-TEST",
+      "event": "transit"
+    },
+    "a": "refund",
+    "id": "PC04",
+    "required": "退|refund"
+  },
+  {
+    "q": "My order hasn’t shipped yet. Can I drop the package protection and keep the rest of the order as is?",
+    "c": {
+      "status": "active",
+      "amount": 189,
+      "shipped": false,
+      "claim": "none",
+      "policyId": "JPUS-TEST",
+      "event": "transit"
+    },
+    "a": "refund",
+    "id": "PC04",
+    "required": "退|refund"
+  },
+  {
+    "q": "你们说证据不足给我驳回了，可快递公司开的丢件证明我都交了，能请人工再看一遍吗？",
+    "c": {
+      "status": "active",
+      "amount": 189,
+      "shipped": true,
+      "claim": "rejected",
+      "policyId": "JPUS-TEST",
+      "event": "lost",
+      "days": 15
+    },
+    "a": "human",
+    "id": "PC10",
+    "required": "复核|review"
+  },
+  {
+    "q": "I don’t agree with the decision on my claim. Could someone take another look at the photos I sent in?",
+    "c": {
+      "status": "active",
+      "amount": 189,
+      "shipped": true,
+      "claim": "rejected",
+      "policyId": "JPUS-TEST",
+      "event": "damaged",
+      "days": 6
+    },
+    "a": "human",
+    "id": "PC10",
+    "required": "复核|review"
+  }
+]

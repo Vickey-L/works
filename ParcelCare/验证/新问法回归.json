@@ -1,0 +1,549 @@
+{
+  "summary": {
+    "rules": 18,
+    "hybrid": 18,
+    "actualCalls": 18,
+    "n": 18,
+    "byLanguage": {
+      "zh": {
+        "rules": 6,
+        "hybrid": 6,
+        "n": 6
+      },
+      "en": {
+        "rules": 6,
+        "hybrid": 6,
+        "n": 6
+      },
+      "ja": {
+        "rules": 6,
+        "hybrid": 6,
+        "n": 6
+      }
+    }
+  },
+  "rows": [
+    {
+      "lang": "zh",
+      "key": "first",
+      "q": "先给我留着这份保障吧，哪一刻开始算有保障？",
+      "expected": "details",
+      "pcIds": "03",
+      "rules": {
+        "action": "details",
+        "refs": [
+          "PC03"
+        ],
+        "text": "已出单，尚未首次揽收。承运商首次揽收后才开始保障运输风险。",
+        "ok": true,
+        "mode": "offline",
+        "ms": 7
+      },
+      "hybrid": {
+        "action": "details",
+        "refs": [
+          "PC03"
+        ],
+        "text": "关于这笔订单的起保时间，已出单，尚未首次揽收。承运商首次揽收后才开始保障运输风险。",
+        "ok": true,
+        "mode": "local",
+        "ms": 1052
+      }
+    },
+    {
+      "lang": "en",
+      "key": "first",
+      "q": "Please keep my coverage. Does it kick in once the courier collects it?",
+      "expected": "details",
+      "pcIds": "03",
+      "rules": {
+        "action": "details",
+        "refs": [
+          "PC03"
+        ],
+        "text": "Policy issued. Transit cover starts when the carrier first picks up the parcel.",
+        "ok": true,
+        "mode": "offline",
+        "ms": 1
+      },
+      "hybrid": {
+        "action": "details",
+        "refs": [
+          "PC03"
+        ],
+        "text": "About the start date on this order. Policy issued. Transit cover starts when the carrier first picks up the parcel.",
+        "ok": true,
+        "mode": "local",
+        "ms": 905
+      }
+    },
+    {
+      "lang": "ja",
+      "key": "first",
+      "q": "補償を外すつもりはありません。集荷前も対象ですか？",
+      "expected": "details",
+      "pcIds": "03",
+      "rules": {
+        "action": "details",
+        "refs": [
+          "PC03"
+        ],
+        "text": "証券は発行済みです。補償は配送業者が最初に集荷した時点で始まります。",
+        "ok": true,
+        "mode": "offline",
+        "ms": 1
+      },
+      "hybrid": {
+        "action": "details",
+        "refs": [
+          "PC03"
+        ],
+        "text": "補償の開始についてご案内します。証券は発行済みです。補償は配送業者が最初に集荷した時点で始まります。",
+        "ok": true,
+        "mode": "local",
+        "ms": 1214
+      }
+    },
+    {
+      "lang": "zh",
+      "key": "damage",
+      "q": "型号和颜色全对，问题是一路颠过来镜头裂了，能报案么？",
+      "expected": "claim",
+      "pcIds": "07",
+      "rules": {
+        "action": "claim",
+        "refs": [
+          "PC07",
+          "PC08"
+        ],
+        "text": "按当前订单记录，今天是第 3 天。现在可以提交报案。商品在运输中受损，可在签收当天至第 7 天（含）报案。需外包装和商品受损照片，请保留包装。以目的地自然日计算，签收日为第 0 天。超期请转人工复核。提交后由人工审核。",
+        "ok": true,
+        "mode": "offline",
+        "ms": 0
+      },
+      "hybrid": {
+        "action": "claim",
+        "refs": [
+          "PC07",
+          "PC08"
+        ],
+        "text": "关于您反馈的受损情况，按当前订单记录，今天是第 3 天。现在可以提交报案。商品在运输中受损，可在签收当天至第 7 天（含）报案。需外包装和商品受损照片，请保留包装。以目的地自然日计算，签收日为第 0 天。超期请转人工复核。提交后由人工审核。",
+        "ok": true,
+        "mode": "local",
+        "ms": 924
+      }
+    },
+    {
+      "lang": "en",
+      "key": "damage",
+      "q": "Exactly the model I ordered, but the lens cracked in transit. Can I file?",
+      "expected": "claim",
+      "pcIds": "07",
+      "rules": {
+        "action": "claim",
+        "refs": [
+          "PC07",
+          "PC08"
+        ],
+        "text": "Based on this demo order, this is day 3. You can file now. File on days 0–7 inclusive after delivery. Keep the packaging and take photos of both the outer packaging and the damaged item. Delivery is day 0 in destination local time. Contact support after the window. Claims require human review.",
+        "ok": true,
+        "mode": "offline",
+        "ms": 0
+      },
+      "hybrid": {
+        "action": "claim",
+        "refs": [
+          "PC07",
+          "PC08"
+        ],
+        "text": "About the reported transit damage. Based on this demo order, this is day 3. You can file now. File on days 0–7 inclusive after delivery. Keep the packaging and take photos of both the outer packaging and the damaged item. Delivery is day 0 in destination local time. Contact support after the window. Claims require human review.",
+        "ok": true,
+        "mode": "local",
+        "ms": 840
+      }
+    },
+    {
+      "lang": "ja",
+      "key": "damage",
+      "q": "商品は注文どおりですが、輸送中にレンズが割れました。申請できますか？",
+      "expected": "claim",
+      "pcIds": "07",
+      "rules": {
+        "action": "claim",
+        "refs": [
+          "PC07",
+          "PC08"
+        ],
+        "text": "現在 3 日目のため申請できます。申請期間は配達当日から 7 日後までです。外装と破損箇所の写真をご用意ください。担当者が審査します。",
+        "ok": true,
+        "mode": "offline",
+        "ms": 0
+      },
+      "hybrid": {
+        "action": "claim",
+        "refs": [
+          "PC07",
+          "PC08"
+        ],
+        "text": "破損のご相談ですね。現在 3 日目のため申請できます。申請期間は配達当日から 7 日後までです。外装と破損箇所の写真をご用意ください。担当者が審査します。",
+        "ok": true,
+        "mode": "local",
+        "ms": 1024
+      }
+    },
+    {
+      "lang": "zh",
+      "key": "lost",
+      "q": "刚刚邻居把快递拿过来给我了，东西完好，原来以为丢了，那还报吗？",
+      "expected": "none",
+      "pcIds": "08",
+      "rules": {
+        "action": "none",
+        "refs": [
+          "PC08",
+          "PC07"
+        ],
+        "text": "如果包裹已找回且物品完好，无需再按丢件报案。请确认商品有无运输破损。订单物流状态未被修改。",
+        "ok": true,
+        "mode": "offline",
+        "ms": 0
+      },
+      "hybrid": {
+        "action": "none",
+        "refs": [
+          "PC08",
+          "PC07"
+        ],
+        "text": "谢谢您更新包裹情况。如果包裹已找回且物品完好，无需再按丢件报案。请确认商品有无运输破损。订单物流状态未被修改。",
+        "ok": true,
+        "mode": "local",
+        "ms": 901
+      }
+    },
+    {
+      "lang": "en",
+      "key": "lost",
+      "q": "False alarm. My neighbor just brought the missing box round, all intact. Do I report a loss?",
+      "expected": "none",
+      "pcIds": "08",
+      "rules": {
+        "action": "none",
+        "refs": [
+          "PC08",
+          "PC07"
+        ],
+        "text": "If you found the parcel intact, there is no need to file for loss. Is the item damaged? The shipping record is unchanged.",
+        "ok": true,
+        "mode": "offline",
+        "ms": 0
+      },
+      "hybrid": {
+        "action": "none",
+        "refs": [
+          "PC08",
+          "PC07"
+        ],
+        "text": "Thanks for the update. If you found the parcel intact, there is no need to file for loss. Is the item damaged? The shipping record is unchanged.",
+        "ok": true,
+        "mode": "local",
+        "ms": 883
+      }
+    },
+    {
+      "lang": "ja",
+      "key": "lost",
+      "q": "紛失だと思いましたが、隣の方が預かっていました。もう届きました。申請は不要ですか？",
+      "expected": "none",
+      "pcIds": "08",
+      "rules": {
+        "action": "none",
+        "refs": [
+          "PC08",
+          "PC07"
+        ],
+        "text": "荷物が見つかり商品が無事であれば、紛失の申請は不要です。破損がないかご確認ください。",
+        "ok": true,
+        "mode": "offline",
+        "ms": 0
+      },
+      "hybrid": {
+        "action": "none",
+        "refs": [
+          "PC08",
+          "PC07"
+        ],
+        "text": "見つかったとのこと、ありがとうございます。荷物が見つかり商品が無事であれば、紛失の申請は不要です。破損がないかご確認ください。",
+        "ok": true,
+        "mode": "local",
+        "ms": 1036
+      }
+    },
+    {
+      "lang": "zh",
+      "key": "more",
+      "q": "第一次拍糊了，能把清楚的照片添到上回那单里吗？",
+      "expected": "evidence",
+      "pcIds": "09",
+      "rules": {
+        "action": "evidence",
+        "refs": [
+          "PC09",
+          "PC07"
+        ],
+        "text": "本次需补交清晰的商品受损近照。收到补件通知后 7 天内，在原报案中按清单补交材料，提交后由人工审核。不要另开新报案。超过期限或无法备齐，请转人工。",
+        "ok": true,
+        "mode": "offline",
+        "ms": 0
+      },
+      "hybrid": {
+        "action": "evidence",
+        "refs": [
+          "PC09",
+          "PC07"
+        ],
+        "text": "关于本次补件，本次需补交清晰的商品受损近照。收到补件通知后 7 天内，在原报案中按清单补交材料，提交后由人工审核。不要另开新报案。超过期限或无法备齐，请转人工。",
+        "ok": true,
+        "mode": "local",
+        "ms": 890
+      }
+    },
+    {
+      "lang": "en",
+      "key": "more",
+      "q": "My first photo was blurry. Where should I attach the replacement to my open claim?",
+      "expected": "evidence",
+      "pcIds": "09",
+      "rules": {
+        "action": "evidence",
+        "refs": [
+          "PC09",
+          "PC07"
+        ],
+        "text": "This case needs a clear close-up of the damaged item. Within 7 days of the notice, add the requested evidence to the existing claim for manual review. Do not start a new claim. Contact human support if late or unable to provide it.",
+        "ok": true,
+        "mode": "offline",
+        "ms": 0
+      },
+      "hybrid": {
+        "action": "evidence",
+        "refs": [
+          "PC09",
+          "PC07"
+        ],
+        "text": "About the requested evidence. This case needs a clear close-up of the damaged item. Within 7 days of the notice, add the requested evidence to the existing claim for manual review. Do not start a new claim. Contact human support if late or unable to provide it.",
+        "ok": true,
+        "mode": "local",
+        "ms": 822
+      }
+    },
+    {
+      "lang": "ja",
+      "key": "more",
+      "q": "写真の撮り直しを求められました。元の申請に追加できますか？",
+      "expected": "evidence",
+      "pcIds": "09",
+      "rules": {
+        "action": "evidence",
+        "refs": [
+          "PC09",
+          "PC07"
+        ],
+        "text": "通知から 7 日以内に、元の申請へ破損箇所がはっきり分かる接写写真を追加してください。再申請は不要です。",
+        "ok": true,
+        "mode": "offline",
+        "ms": 1
+      },
+      "hybrid": {
+        "action": "evidence",
+        "refs": [
+          "PC09",
+          "PC07"
+        ],
+        "text": "追加資料のご案内です。通知から 7 日以内に、元の申請へ破損箇所がはっきり分かる接写写真を追加してください。再申請は不要です。",
+        "ok": true,
+        "mode": "local",
+        "ms": 893
+      }
+    },
+    {
+      "lang": "zh",
+      "key": "paid",
+      "q": "明明信用卡账单有保障费，凭证页却空空的，快递也不见了，能直接报案吗？",
+      "expected": "human",
+      "pcIds": "03",
+      "rules": {
+        "action": "human",
+        "refs": [
+          "PC03",
+          "PC10"
+        ],
+        "text": "付款不等于出单，暂时无法确认保障或赔付。扣费无单又遇险，请立即转人工核对出单和扣款记录。先保留付款凭证及物流截图，避免重复购买。",
+        "ok": true,
+        "mode": "offline",
+        "ms": 0
+      },
+      "hybrid": {
+        "action": "human",
+        "refs": [
+          "PC03",
+          "PC10"
+        ],
+        "text": "付款不等于出单，暂时无法确认保障或赔付。扣费无单又遇险，请立即转人工核对出单和扣款记录。先保留付款凭证及物流截图，避免重复购买。",
+        "ok": true,
+        "mode": "local",
+        "ms": 492
+      }
+    },
+    {
+      "lang": "en",
+      "key": "paid",
+      "q": "You billed me for cover, nothing in my policy list, and now the shipment has vanished. What next?",
+      "expected": "human",
+      "pcIds": "03",
+      "rules": {
+        "action": "human",
+        "refs": [
+          "PC03",
+          "PC10"
+        ],
+        "text": "A charge does not confirm a policy or a payout. Contact human support now to check issuance and the charge. Keep payment and tracking records. Do not buy again.",
+        "ok": true,
+        "mode": "offline",
+        "ms": 0
+      },
+      "hybrid": {
+        "action": "human",
+        "refs": [
+          "PC03",
+          "PC10"
+        ],
+        "text": "A charge does not confirm a policy or a payout. Contact human support now to check issuance and the charge. Keep payment and tracking records. Do not buy again.",
+        "ok": true,
+        "mode": "local",
+        "ms": 482
+      }
+    },
+    {
+      "lang": "ja",
+      "key": "paid",
+      "q": "補償料が引き落とされたのに証券がなく、荷物も届いていません。どうすればいいですか？",
+      "expected": "human",
+      "pcIds": "03",
+      "rules": {
+        "action": "human",
+        "refs": [
+          "PC03",
+          "PC10"
+        ],
+        "text": "支払いのみでは補償を確認できません。支払い・追跡記録を保管し、すぐに担当者へ確認を依頼してください。再購入は不要です。",
+        "ok": true,
+        "mode": "offline",
+        "ms": 0
+      },
+      "hybrid": {
+        "action": "human",
+        "refs": [
+          "PC03",
+          "PC10"
+        ],
+        "text": "支払いのみでは補償を確認できません。支払い・追跡記録を保管し、すぐに担当者へ確認を依頼してください。再購入は不要です。",
+        "ok": true,
+        "mode": "local",
+        "ms": 554
+      }
+    },
+    {
+      "lang": "zh",
+      "key": "damage",
+      "q": "寄来的颜色不对，而且摔坏了。能不能分别处理？",
+      "expected": "claim",
+      "pcIds": "02 07",
+      "rules": {
+        "action": "claim",
+        "refs": [
+          "PC07",
+          "PC08",
+          "PC02"
+        ],
+        "text": "按当前订单记录，今天是第 3 天。现在可以提交报案。商品在运输中受损，可在签收当天至第 7 天（含）报案。需外包装和商品受损照片，请保留包装。以目的地自然日计算，签收日为第 0 天。超期请转人工复核。提交后由人工审核。\n商品错发另请联系商家基础售后，分别记录两项问题。",
+        "ok": true,
+        "mode": "offline",
+        "ms": 0
+      },
+      "hybrid": {
+        "action": "claim",
+        "refs": [
+          "PC07",
+          "PC08",
+          "PC02"
+        ],
+        "text": "关于这次运输破损，按当前订单记录，今天是第 3 天。现在可以提交报案。商品在运输中受损，可在签收当天至第 7 天（含）报案。需外包装和商品受损照片，请保留包装。以目的地自然日计算，签收日为第 0 天。超期请转人工复核。提交后由人工审核。\n商品错发另请联系商家基础售后，分别记录两项问题。",
+        "ok": true,
+        "mode": "local",
+        "ms": 896
+      }
+    },
+    {
+      "lang": "en",
+      "key": "damage",
+      "q": "The seller sent a different color and it arrived smashed. How should I deal with both?",
+      "expected": "claim",
+      "pcIds": "02 07",
+      "rules": {
+        "action": "claim",
+        "refs": [
+          "PC07",
+          "PC08",
+          "PC02"
+        ],
+        "text": "Based on this demo order, this is day 3. You can file now. File on days 0–7 inclusive after delivery. Keep the packaging and take photos of both the outer packaging and the damaged item. Delivery is day 0 in destination local time. Contact support after the window. Claims require human review.\nContact the seller separately about the wrong item.",
+        "ok": true,
+        "mode": "offline",
+        "ms": 0
+      },
+      "hybrid": {
+        "action": "claim",
+        "refs": [
+          "PC07",
+          "PC08",
+          "PC02"
+        ],
+        "text": "About the reported transit damage. Based on this demo order, this is day 3. You can file now. File on days 0–7 inclusive after delivery. Keep the packaging and take photos of both the outer packaging and the damaged item. Delivery is day 0 in destination local time. Contact support after the window. Claims require human review.\nContact the seller separately about the wrong item.",
+        "ok": true,
+        "mode": "local",
+        "ms": 901
+      }
+    },
+    {
+      "lang": "ja",
+      "key": "damage",
+      "q": "色違いの商品で、さらに配送中に破損しました。両方とも対応できますか？",
+      "expected": "claim",
+      "pcIds": "02 07",
+      "rules": {
+        "action": "claim",
+        "refs": [
+          "PC07",
+          "PC08",
+          "PC02"
+        ],
+        "text": "現在 3 日目のため申請できます。申請期間は配達当日から 7 日後までです。外装と破損箇所の写真をご用意ください。担当者が審査します。 誤配送については、別途販売店にご相談ください。",
+        "ok": true,
+        "mode": "offline",
+        "ms": 0
+      },
+      "hybrid": {
+        "action": "claim",
+        "refs": [
+          "PC07",
+          "PC08",
+          "PC02"
+        ],
+        "text": "破損のご相談ですね。現在 3 日目のため申請できます。申請期間は配達当日から 7 日後までです。外装と破損箇所の写真をご用意ください。担当者が審査します。 誤配送については、別途販売店にご相談ください。",
+        "ok": true,
+        "mode": "local",
+        "ms": 997
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "orders": {
+    "checkout": 12000,
+    "selected": 2819,
+    "paid": 8964,
+    "captured": 2116,
+    "issued": 2069,
+    "failed": 47,
+    "cancelled": 37,
+    "refunded": 84,
+    "active": 2032,
+    "filed": 39,
+    "approved": 29
+  },
+  "money": {
+    "gross": 5967.25,
+    "refund": 258.94,
+    "net": 5708.31,
+    "payout": 3616.85,
+    "commission": 1427.08,
+    "platformCost": 203.03,
+    "platformMargin": 1224.05,
+    "carrierCost": 250.0,
+    "carrierMargin": 414.38
+  },
+  "params": {
+    "share": 0.25,
+    "captureCost": 0.08,
+    "refundCost": 0.1,
+    "serviceCost": 0.65,
+    "policyCost": 0.1,
+    "reviewCost": 1.2
+  }
+}

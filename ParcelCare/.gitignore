@@ -1,0 +1,18 @@
+# Local inference assets and machine-specific files
+PC-Agent/local/
+*.gguf
+*.dll
+*.exe
+.env
+.env.*
+__pycache__/
+*.pyc
+tmp/
+.DS_Store
+Thumbs.db
+
+# Rebuilt locally from published source
+/ParcelCare_离线演示.html
+/商业测算/parcelcare.sqlite*
+/商业测算/orders.csv
+/验证/新问法复查-*.json

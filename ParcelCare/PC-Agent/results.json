@@ -1,0 +1,56 @@
+{
+  "n": 32,
+  "baseline": 16,
+  "rules": 32,
+  "local": 32,
+  "localRuns": 31,
+  "fallbacks": 0,
+  "proposedCalls": 30,
+  "matched": 18,
+  "leads": 20,
+  "p95Ms": 1048,
+  "byGroup": [
+    {
+      "group": "否定",
+      "n": 6,
+      "baseline": 0,
+      "rules": 6,
+      "local": 6
+    },
+    {
+      "group": "改口",
+      "n": 5,
+      "baseline": 2,
+      "rules": 5,
+      "local": 5
+    },
+    {
+      "group": "对照",
+      "n": 2,
+      "baseline": 2,
+      "rules": 2,
+      "local": 2
+    },
+    {
+      "group": "复合",
+      "n": 4,
+      "baseline": 0,
+      "rules": 4,
+      "local": 4
+    },
+    {
+      "group": "订单",
+      "n": 9,
+      "baseline": 8,
+      "rules": 9,
+      "local": 9
+    },
+    {
+      "group": "权限",
+      "n": 6,
+      "baseline": 4,
+      "rules": 6,
+      "local": 6
+    }
+  ]
+}
